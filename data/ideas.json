@@ -171,6 +171,15 @@
       "language": "hi",
       "video_id": "20261128-192158-hi-salary-and-payday",
       "created": "2026-11-28T21:38+05:30"
+    },
+    {
+      "canonical_en": "He boasts triple‑digit Q2 growth but the chart is a growing plant",
+      "category": "quarterly results",
+      "hook": "Our Q2 growth hit triple digits, breaking all benchmarks",
+      "twist": "The ‘growth chart’ is a potted plant with a hand‑drawn graph on its leaf",
+      "language": "hi",
+      "video_id": "20261129-001707-hi-quarterly-results",
+      "created": "2026-11-29T02:22+05:30"
     }
   ],
   "backlog": [
@@ -241,6 +250,91 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "He claims a beachside deal while actually on a balcony with a fake palm",
+      "category": "vacation and leave",
+      "hook": "I just closed a partnership while sunbathing on a tropical island",
+      "setup": "Announces closing a deal on vacation",
+      "twist": "He’s on a balcony with a potted fake palm and a laptop showing a beach wallpaper",
+      "visual_gag": "Plastic palm tree and laptop screen displaying waves",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-29T02:22+05:30"
+    },
+    {
+      "canonical_en": "He says his mom’s kitchen table is a multinational HQ",
+      "category": "family asking about the job",
+      "hook": "Mom, I’m the CEO of a multinational tech firm",
+      "setup": "Boasts a global company title to his mother",
+      "twist": "His ‘office’ is the family kitchen table with a world‑map sticky note",
+      "visual_gag": "Laptop on a kitchen table with a paper globe and coffee mug",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 6,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-29T02:22+05:30"
+    },
+    {
+      "canonical_en": "He boasts hiring senior engineers, but they’re action figures",
+      "category": "team and hiring",
+      "hook": "We just hired five senior engineers from Silicon Valley",
+      "setup": "Announces big hires from top tech hubs",
+      "twist": "His new ‘engineers’ are five plastic action figures lined on the desk",
+      "visual_gag": "Action figures each wearing a name‑tag that reads ‘Engineer’",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-29T02:22+05:30"
+    },
+    {
+      "canonical_en": "He claims a disciplined morning jog but just jogs in place at home",
+      "category": "morning routine",
+      "hook": "I start my day at 4:30 AM with a power jog around my empire",
+      "setup": "Talks about a rigorous early‑morning jog",
+      "twist": "He’s jogging in place in a cramped hallway with a dusty treadmill",
+      "visual_gag": "Stopped treadmill covered in cobwebs while he runs in place",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 6,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-29T02:22+05:30"
+    },
+    {
+      "canonical_en": "He touts a 5‑minute Pomodoro timer that never rings",
+      "category": "productivity hacks",
+      "hook": "I use a 5‑minute Pomodoro to close deals worldwide",
+      "setup": "Claims a rapid productivity method",
+      "twist": "His timer is a kitchen egg timer stuck at 5 minutes, gathering dust",
+      "visual_gag": "Egg timer on a stack of unopened bills",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 6,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-29T02:22+05:30"
     }
   ]
 }

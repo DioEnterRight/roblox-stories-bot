@@ -593,6 +593,32 @@
       "ig_link": "https://www.instagram.com/reel/DgS1PCSMs3I/",
       "ig_state": "posted",
       "published_at": "2026-11-28T23:21+05:30"
+    },
+    {
+      "id": "20261129-001707-hi-quarterly-results",
+      "title": "Triple Digit Growth ka Plant 📈",
+      "topic": "Quarterly Results",
+      "canonical_en": "He boasts triple‑digit Q2 growth but the chart is a growing plant",
+      "language": "hi",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "hamari Q2 growth triple digits tak pahunch gayi sab benchmarks ko todte hue",
+      "duration": 30.91,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261129-001707-hi-quarterly-results",
+      "status": "queued",
+      "created": "2026-11-29T02:22+05:30"
     }
   ],
   "missed_slots": [
