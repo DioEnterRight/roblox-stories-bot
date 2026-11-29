@@ -32,7 +32,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -69,7 +69,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -105,7 +105,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -141,7 +141,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -178,7 +178,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -215,7 +215,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -251,7 +251,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -287,7 +287,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -323,7 +323,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -360,7 +360,7 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
@@ -396,11 +396,304 @@
         "ig_saves": 0,
         "ig_avg_watch_ms": 0
       },
-      "last_update": "2026-11-28T04:35+05:30",
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-003855-hi-meetings": {
+      "video_id": "20261128-003855-hi-meetings",
+      "language": "hi",
+      "topic": "meetings",
+      "format": "ceo",
+      "title": "Green CEOs in My Boardroom 🌱",
+      "category": "meetings",
+      "hook_line": "main har subah 5 baje uthta hoon kyunki mere boardroom mein hamesha 10 CEOs hote hain",
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "duration": 28.12,
+      "published_at": "2026-11-28T04:31+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-023451-hi-meetings": {
+      "video_id": "20261128-023451-hi-meetings",
+      "language": "hi",
+      "topic": "meetings",
+      "format": "ceo",
+      "title": "Boardroom Full of Visionaries 🌱",
+      "category": "meetings",
+      "hook_line": "hamari weekly boardroom hamesha full hai visionary leaders se",
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FF9D2E",
+        "locations": [
+          "nook",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "duration": 28.12,
+      "published_at": "2026-11-28T11:33+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-043520-en-salary-and-payday": {
+      "video_id": "20261128-043520-en-salary-and-payday",
+      "language": "en",
+      "topic": "salary and payday",
+      "format": "ceo",
+      "title": "CEO's Bonus: Mission Accomplished? 🐖",
+      "category": "salary and payday",
+      "hook_line": "This quarter we hit two hundred percent of target, bonuses are coming.",
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "duration": 20.31,
+      "published_at": "2026-11-28T08:07+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-060202-en-salary-and-payday": {
+      "video_id": "20261128-060202-en-salary-and-payday",
+      "language": "en",
+      "topic": "salary and payday",
+      "format": "ceo",
+      "title": "CEO's Empty Bonus Bonanza 💸",
+      "category": "salary and payday",
+      "hook_line": "I just closed a two hundred million dollar deal before breakfast.",
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "duration": 19.84,
+      "published_at": "2026-11-28T14:03+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-114028-hi-social-media-flexing": {
+      "video_id": "20261128-114028-hi-social-media-flexing",
+      "language": "hi",
+      "topic": "social media flexing",
+      "format": "ceo",
+      "title": "LinkedIn Followers Ka Jadoo 🚀",
+      "category": "social media flexing",
+      "hook_line": "main paanch baje uthta hoon kyunki empire khud nahi bante",
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "duration": 30.93,
+      "published_at": "2026-11-28T16:59+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-162010-en-linkedin-flex": {
+      "video_id": "20261128-162010-en-linkedin-flex",
+      "language": "en",
+      "topic": "LinkedIn Flex",
+      "format": "ceo",
+      "title": "Live‑Streamed Partnership Flex 📈",
+      "category": "social media flexing",
+      "hook_line": "Just closed a partnership that will double our ARR.",
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "duration": 17.88,
+      "published_at": "2026-11-28T20:26+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-173039-en-linkedin-flex": {
+      "video_id": "20261128-173039-en-linkedin-flex",
+      "language": "en",
+      "topic": "LinkedIn flex",
+      "format": "ceo",
+      "title": "Live partnership reveal ends on a napkin 📈",
+      "category": "social media flexing",
+      "hook_line": "Just closed a partnership that will double our ARR.",
+      "look": {
+        "main": "street",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FF9D2E",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.5,
+      "duration": 21.27,
+      "published_at": "2026-11-29T02:24+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
+      "views": {
+        "ig": 0
+      }
+    },
+    "20261128-192158-hi-salary-and-payday": {
+      "video_id": "20261128-192158-hi-salary-and-payday",
+      "language": "hi",
+      "topic": "salary and payday",
+      "format": "ceo",
+      "title": "Payroll Automation ka Doodle 💸",
+      "category": "salary and payday",
+      "hook_line": "maine apna payroll engine khud banaya, 24/7 bina ruke chal raha hai",
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "duration": 35.31,
+      "published_at": "2026-11-28T23:21+05:30",
+      "metrics": {
+        "ig_views": 0,
+        "ig_reach": 0,
+        "ig_likes": 0,
+        "ig_comments": 0,
+        "ig_shares": 0,
+        "ig_saves": 0,
+        "ig_avg_watch_ms": 0
+      },
+      "last_update": "2026-11-29T05:00+05:30",
       "views": {
         "ig": 0
       }
     }
   },
-  "updated": "2026-11-28T04:35+05:30"
+  "updated": "2026-11-29T05:00+05:30"
 }
