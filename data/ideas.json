@@ -198,6 +198,15 @@
       "language": "hi",
       "video_id": "20261129-100031-hi-vacation-hustle",
       "created": "2026-11-29T11:51+05:30"
+    },
+    {
+      "canonical_en": "He says his mom’s kitchen table is a multinational HQ",
+      "category": "family asking about the job",
+      "hook": "Mom, I’m the CEO of a multinational tech firm",
+      "twist": "His ‘office’ is the family kitchen table with a world‑map sticky note",
+      "language": "en",
+      "video_id": "20261129-115255-en-family-job-question",
+      "created": "2026-11-29T13:31+05:30"
     }
   ],
   "backlog": [
@@ -268,23 +277,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He says his mom’s kitchen table is a multinational HQ",
-      "category": "family asking about the job",
-      "hook": "Mom, I’m the CEO of a multinational tech firm",
-      "setup": "Boasts a global company title to his mother",
-      "twist": "His ‘office’ is the family kitchen table with a world‑map sticky note",
-      "visual_gag": "Laptop on a kitchen table with a paper globe and coffee mug",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": null,
-      "added": "2026-11-29T02:22+05:30"
     },
     {
       "canonical_en": "He boasts hiring senior engineers, but they’re action figures",

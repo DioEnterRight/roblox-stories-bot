@@ -686,6 +686,32 @@
       "tag": "vid-20261129-100031-hi-vacation-hustle",
       "status": "queued",
       "created": "2026-11-29T11:51+05:30"
+    },
+    {
+      "id": "20261129-115255-en-family-job-question",
+      "title": "CEO of a Multinational... in My Kitchen 🍽",
+      "topic": "family job question",
+      "canonical_en": "He says his mom’s kitchen table is a multinational HQ",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "Mom, I’m the CEO of a multinational tech firm.",
+      "duration": 24.0,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261129-115255-en-family-job-question",
+      "status": "queued",
+      "created": "2026-11-29T13:31+05:30"
     }
   ],
   "missed_slots": [
