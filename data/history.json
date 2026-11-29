@@ -717,6 +717,32 @@
       "ig_link": "https://www.instagram.com/reel/DgUaKb0I6vW/",
       "ig_state": "posted",
       "published_at": "2026-11-29T14:03+05:30"
+    },
+    {
+      "id": "20261129-133311-en-family-job",
+      "title": "Multinational Kitchen CEO 🌍",
+      "topic": "family job",
+      "canonical_en": "He says his mom’s kitchen table is a multinational HQ",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "I run a multinational tech firm from my kitchen.",
+      "duration": 22.57,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261129-133311-en-family-job",
+      "status": "queued",
+      "created": "2026-11-29T15:57+05:30"
     }
   ],
   "missed_slots": [
