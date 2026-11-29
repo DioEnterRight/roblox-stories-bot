@@ -660,6 +660,32 @@
       "ig_link": "https://www.instagram.com/reel/DgUJByMhd6D/",
       "ig_state": "posted",
       "published_at": "2026-11-29T11:33+05:30"
+    },
+    {
+      "id": "20261129-100031-hi-vacation-hustle",
+      "title": "Beach Deal Ka CEO 🌴",
+      "topic": "vacation hustle",
+      "canonical_en": "He claims a beachside deal while actually on a balcony with a fake palm",
+      "language": "hi",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "main abhi ek partnership band kiya tropical island par sunbathing karte hue",
+      "duration": 27.07,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261129-100031-hi-vacation-hustle",
+      "status": "queued",
+      "created": "2026-11-29T11:51+05:30"
     }
   ],
   "missed_slots": [
