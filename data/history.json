@@ -748,6 +748,32 @@
       "tag": "vid-20261129-133311-en-family-job",
       "status": "queued",
       "created": "2026-11-29T15:57+05:30"
+    },
+    {
+      "id": "20261129-155911-en-team-hiring",
+      "title": "Hiring the Ultimate Engineers 🚀",
+      "topic": "Team Hiring",
+      "canonical_en": "He boasts hiring senior engineers, but they’re action figures",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "I just closed a $5M seed round with five senior engineers from Silicon Valley.",
+      "duration": 25.77,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261129-155911-en-team-hiring",
+      "status": "queued",
+      "created": "2026-11-29T17:47+05:30"
     }
   ],
   "missed_slots": [

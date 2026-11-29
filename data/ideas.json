@@ -216,6 +216,15 @@
       "language": "en",
       "video_id": "20261129-133311-en-family-job",
       "created": "2026-11-29T15:57+05:30"
+    },
+    {
+      "canonical_en": "He boasts hiring senior engineers, but they’re action figures",
+      "category": "team and hiring",
+      "hook": "We just hired five senior engineers from Silicon Valley",
+      "twist": "His new ‘engineers’ are five plastic action figures lined on the desk",
+      "language": "en",
+      "video_id": "20261129-155911-en-team-hiring",
+      "created": "2026-11-29T17:47+05:30"
     }
   ],
   "backlog": [
@@ -286,23 +295,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He boasts hiring senior engineers, but they’re action figures",
-      "category": "team and hiring",
-      "hook": "We just hired five senior engineers from Silicon Valley",
-      "setup": "Announces big hires from top tech hubs",
-      "twist": "His new ‘engineers’ are five plastic action figures lined on the desk",
-      "visual_gag": "Action figures each wearing a name‑tag that reads ‘Engineer’",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": null,
-      "added": "2026-11-29T02:22+05:30"
     },
     {
       "canonical_en": "He claims a disciplined morning jog but just jogs in place at home",
