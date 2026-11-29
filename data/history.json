@@ -803,8 +803,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261129-175021-hi-team-and-hiring",
-      "status": "queued",
-      "created": "2026-11-29T19:40+05:30"
+      "status": "published",
+      "created": "2026-11-29T19:40+05:30",
+      "slot": "2026-11-29 22:30",
+      "ig_media_id": "18079576808495285",
+      "ig_link": "https://www.instagram.com/reel/DgVaNlVBC6f/",
+      "ig_state": "posted",
+      "published_at": "2026-11-29T23:23+05:30"
     },
     {
       "id": "20261129-194207-hi-morning-routine",
