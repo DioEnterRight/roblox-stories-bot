@@ -629,6 +629,32 @@
       "ig_link": "https://www.instagram.com/reel/DgTeB8MKWh_/",
       "ig_state": "posted",
       "published_at": "2026-11-29T05:17+05:30"
+    },
+    {
+      "id": "20261129-073715-hi-vacation",
+      "title": "Balcony Beach Deal CEO Vibes 🌴",
+      "topic": "Vacation",
+      "canonical_en": "He claims a beachside deal while actually on a balcony with a fake palm",
+      "language": "hi",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "main paanch baje uthta hoon kyunki empires khud nahi bante",
+      "duration": 34.22,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261129-073715-hi-vacation",
+      "status": "queued",
+      "created": "2026-11-29T09:58+05:30"
     }
   ],
   "missed_slots": [
