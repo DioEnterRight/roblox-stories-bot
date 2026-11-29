@@ -1,11 +1,11 @@
 {
   "2026-11": {
-    "calls": 177,
-    "prompt_tokens": 365651,
-    "completion_tokens": 237181,
+    "calls": 185,
+    "prompt_tokens": 379237,
+    "completion_tokens": 242854,
     "by_model": {
       "groq/openai/gpt-oss-120b": 61,
-      "google/gemini-2.5-flash-lite": 79,
+      "google/gemini-2.5-flash-lite": 85,
       "ovh/Meta-Llama-3_3-70B-Instruct": 10,
       "ovh/gpt-oss-120b": 12,
       "groq/qwen/qwen3.8-27b": 5,
