@@ -842,6 +842,32 @@
       "tag": "vid-20261129-194207-hi-morning-routine",
       "status": "queued",
       "created": "2026-11-29T21:42+05:30"
+    },
+    {
+      "id": "20261130-022850-en-productivity-hacks",
+      "title": "5‑Minute Pomodoro That Never Rings 🕔",
+      "topic": "productivity hacks",
+      "canonical_en": "He touts a 5‑minute Pomodoro timer that never rings",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "I run a fiveminute Pomodoro that closes deals worldwide.",
+      "duration": 22.04,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FF9D2E",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261130-022850-en-productivity-hacks",
+      "status": "queued",
+      "created": "2026-11-30T04:01+05:30"
     }
   ],
   "missed_slots": [

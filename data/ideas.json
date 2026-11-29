@@ -243,6 +243,15 @@
       "language": "hi",
       "video_id": "20261129-194207-hi-morning-routine",
       "created": "2026-11-29T21:42+05:30"
+    },
+    {
+      "canonical_en": "He touts a 5‑minute Pomodoro timer that never rings",
+      "category": "productivity hacks",
+      "hook": "I use a 5‑minute Pomodoro to close deals worldwide",
+      "twist": "His timer is a kitchen egg timer stuck at 5 minutes, gathering dust",
+      "language": "en",
+      "video_id": "20261130-022850-en-productivity-hacks",
+      "created": "2026-11-30T04:01+05:30"
     }
   ],
   "backlog": [
@@ -313,23 +322,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He touts a 5‑minute Pomodoro timer that never rings",
-      "category": "productivity hacks",
-      "hook": "I use a 5‑minute Pomodoro to close deals worldwide",
-      "setup": "Claims a rapid productivity method",
-      "twist": "His timer is a kitchen egg timer stuck at 5 minutes, gathering dust",
-      "visual_gag": "Egg timer on a stack of unopened bills",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": null,
-      "added": "2026-11-29T02:22+05:30"
     }
   ]
 }
