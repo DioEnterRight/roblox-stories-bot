@@ -774,6 +774,32 @@
       "tag": "vid-20261129-155911-en-team-hiring",
       "status": "queued",
       "created": "2026-11-29T17:47+05:30"
+    },
+    {
+      "id": "20261129-175021-hi-team-and-hiring",
+      "title": "5 Senior Engineers, 5 Plastic Toys 😂",
+      "topic": "team and hiring",
+      "canonical_en": "He boasts hiring senior engineers, but they’re action figures",
+      "language": "hi",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "humne abhi abhi silicon valley se paanch senior engineers hire kiye hain",
+      "duration": 27.65,
+      "look": {
+        "main": "street",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261129-175021-hi-team-and-hiring",
+      "status": "queued",
+      "created": "2026-11-29T19:40+05:30"
     }
   ],
   "missed_slots": [
