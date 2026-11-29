@@ -234,6 +234,15 @@
       "language": "hi",
       "video_id": "20261129-175021-hi-team-and-hiring",
       "created": "2026-11-29T19:40+05:30"
+    },
+    {
+      "canonical_en": "He claims a disciplined morning jog but just jogs in place at home",
+      "category": "morning routine",
+      "hook": "I start my day at 4:30 AM with a power jog around my empire",
+      "twist": "He’s jogging in place in a cramped hallway with a dusty treadmill",
+      "language": "hi",
+      "video_id": "20261129-194207-hi-morning-routine",
+      "created": "2026-11-29T21:42+05:30"
     }
   ],
   "backlog": [
@@ -304,23 +313,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims a disciplined morning jog but just jogs in place at home",
-      "category": "morning routine",
-      "hook": "I start my day at 4:30 AM with a power jog around my empire",
-      "setup": "Talks about a rigorous early‑morning jog",
-      "twist": "He’s jogging in place in a cramped hallway with a dusty treadmill",
-      "visual_gag": "Stopped treadmill covered in cobwebs while he runs in place",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": null,
-      "added": "2026-11-29T02:22+05:30"
     },
     {
       "canonical_en": "He touts a 5‑minute Pomodoro timer that never rings",

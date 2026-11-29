@@ -805,6 +805,33 @@
       "tag": "vid-20261129-175021-hi-team-and-hiring",
       "status": "queued",
       "created": "2026-11-29T19:40+05:30"
+    },
+    {
+      "id": "20261129-194207-hi-morning-routine",
+      "title": "Morning Power Jog Ka Real Deal 🏃‍♂️",
+      "topic": "morning routine",
+      "canonical_en": "He claims a disciplined morning jog but just jogs in place at home",
+      "language": "hi",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "main 4:30am par power jog karta hoon apne empire ki perimeter ke around",
+      "duration": 28.18,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261129-194207-hi-morning-routine",
+      "status": "queued",
+      "created": "2026-11-29T21:42+05:30"
     }
   ],
   "missed_slots": [
