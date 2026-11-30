@@ -38,7 +38,11 @@ def validate(script, lp, wcfg):
         l["text"] = re.sub(r"\s+", " ", l["text"]).strip()
         if lp["code"] == "hi":
             if not DEVANAGARI.search(l["text"]):
-                problems.append(f"line {i + 1} has no Devanagari: write the Hindi words in Devanagari (English words stay Latin)")
+                problems.append(f"line {i + 1} has no Devanagari: write the whole voice line in Devanagari")
+            latin = sorted(set(re.findall(r"[A-Za-z][A-Za-z']*", l["text"])))
+            if latin:
+                problems.append(f"line {i + 1} voice text has Latin letters {latin}: write English words in Devanagari the way "
+                                "Indians say them (बॉस, मीटिंग, सीईओ) — Latin words get spelled out by the Hindi voice")
             cap = latin_only(l.get("caption", ""))
             if not cap:
                 problems.append(f"line {i + 1} has no Roman caption")

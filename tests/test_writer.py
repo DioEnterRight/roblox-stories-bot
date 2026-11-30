@@ -22,3 +22,14 @@ def test_validate_rejects_devanagari_in_english(cfg):
     lp = languages.profile(cfg, "en")
     s = {"title": "t", "lines": [{"text": "मैं CEO हूँ और meeting है " * 2}] * 5}
     assert any("Devanagari" in p for p in writer.validate(s, lp, cfg["writing"]))
+
+
+def test_validate_rejects_latin_in_hindi_voice_text(cfg):
+    """Latin words inside a Hindi voice line get spelled out / mangled by the Hindi TTS: the writer must redraft."""
+    lp = languages.profile(cfg, "hi")
+    line = {"text": "मैं अपनी company का बॉस हूँ और टीम भी मैं ही हूँ", "caption": "main apni company ka boss hoon aur team bhi main hi hoon"}
+    s = {"title": "t", "lines": [dict(line) for _ in range(5)]}
+    assert any("Latin letters" in p and "company" in p for p in writer.validate(s, lp, cfg["writing"]))
+    for l in s["lines"]:
+        l["text"] = l["text"].replace("company", "कंपनी")
+    assert not any("Latin letters" in p for p in writer.validate(s, lp, cfg["writing"]))

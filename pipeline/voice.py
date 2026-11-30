@@ -151,7 +151,12 @@ def _kokoro():
 
 
 def _phonemes(k, text, tts_lang):
-    return LANG_SWITCH.sub("", k.tokenizer.phonemize(text, tts_lang)).strip()
+    """Hindi phonemes. A language switch like '(en)' means Latin text reached the Hindi voice (the writer rejects
+    that), so stop instead of letting the voice read it as English or spell it out."""
+    ph = k.tokenizer.phonemize(text, tts_lang)
+    if LANG_SWITCH.search(ph):
+        raise RuntimeError(f"Hindi voice line has non-Hindi words (phonemes switch language): {text[:80]}")
+    return ph.strip()
 
 
 def _line_kokoro(k, text, lp):

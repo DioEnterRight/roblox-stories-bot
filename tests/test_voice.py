@@ -15,3 +15,23 @@ def test_caption_words_one_to_one_and_spread():
     assert [w for w, _, _ in voice.caption_words("main CEO hoon", spoken)] == ["main", "CEO", "hoon"]
     spread = voice.caption_words("main to CEO hoon", spoken)
     assert len(spread) == 4 and spread[0][1] == 0.0 and spread[-1][2] <= 0.7
+
+
+def test_hindi_phonemes_stop_on_language_switch():
+    """A '(en)' switch means English words reached the Hindi voice: stop instead of mispronouncing them."""
+    import pytest
+
+    class Tok:
+        def __init__(self, out):
+            self.out = out
+
+        def phonemize(self, text, lang):
+            return self.out
+
+    class K:
+        def __init__(self, out):
+            self.tokenizer = Tok(out)
+
+    assert voice._phonemes(K("mɛ̃ bˈɒs hũ"), "मैं बॉस हूँ", "hi") == "mɛ̃ bˈɒs hũ"
+    with pytest.raises(RuntimeError):
+        voice._phonemes(K("mɛ̃ (en)bˈɒs(hi) hũ"), "मैं boss हूँ", "hi")
