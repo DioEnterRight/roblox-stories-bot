@@ -261,6 +261,15 @@
       "language": "en",
       "video_id": "20261130-040433-en-productivity-hack",
       "created": "2026-11-30T05:20+05:30"
+    },
+    {
+      "canonical_en": "LinkedIn likes are from self‑made bots",
+      "category": "social media flexing",
+      "hook": "My LinkedIn post just broke the internet.",
+      "twist": "The likes were all from my own bot accounts",
+      "language": "hi",
+      "video_id": "20261130-080650-hi-social-media",
+      "created": "2026-11-30T09:50+05:30"
     }
   ],
   "backlog": [
@@ -331,6 +340,91 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "Blockchain solution is a LEGO chain",
+      "category": "startup buzzwords",
+      "hook": "We’re pivoting to a hyper‑scalable, blockchain‑enabled solution.",
+      "setup": "Leveraging decentralization for growth",
+      "twist": "My “blockchain” is a chain of LEGO blocks on the desk",
+      "visual_gag": "LEGO bricks linked together on a workstation",
+      "scores": {
+        "funny": 7,
+        "relatable": 5,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": null,
+      "added": "2026-11-30T09:50+05:30"
+    },
+    {
+      "canonical_en": "Beachside work is a cardboard cutout",
+      "category": "vacation and leave",
+      "hook": "Working from a beachside villa this week.",
+      "setup": "Sun, surf, and closing deals",
+      "twist": "It’s a cardboard cutout of a beach on my balcony",
+      "visual_gag": "cardboard palm tree and blue towel on a small balcony",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-30T09:50+05:30"
+    },
+    {
+      "canonical_en": "Boardroom always packed but only a goldfish attends",
+      "category": "meetings",
+      "hook": "My boardroom is always packed at 9 AM.",
+      "setup": "All senior execs joining the strategy call",
+      "twist": "The only attendee is my goldfish staring at the screen",
+      "visual_gag": "goldfish in a bowl perched on a laptop",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-30T09:50+05:30"
+    },
+    {
+      "canonical_en": "Payroll notification is just a game reward",
+      "category": "salary and payday",
+      "hook": "Payroll just hit my account—big win!",
+      "setup": "Bank notification of huge transfer",
+      "twist": "It was a game app giving me virtual coins",
+      "visual_gag": "phone screen showing game coins and a notification badge",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-30T09:50+05:30"
+    },
+    {
+      "canonical_en": "MVP launch is just a spinning loader",
+      "category": "product launch",
+      "hook": "Launching our MVP today—beta version live!",
+      "setup": "Live demo on the website",
+      "twist": "The website is just a ‘Coming Soon’ page with a spinning loader",
+      "visual_gag": "browser tab showing a large loading spinner",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-30T09:50+05:30"
     }
   ]
 }

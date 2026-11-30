@@ -905,6 +905,33 @@
       "tag": "vid-20261130-040433-en-productivity-hack",
       "status": "queued",
       "created": "2026-11-30T05:20+05:30"
+    },
+    {
+      "id": "20261130-080650-hi-social-media",
+      "title": "Linkedin Ke Liye Bot",
+      "topic": "social media",
+      "canonical_en": "LinkedIn likes are from self‑made bots",
+      "language": "hi",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "mera linkedin post bas internet tod diya hai",
+      "duration": 20.84,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261130-080650-hi-social-media",
+      "status": "queued",
+      "created": "2026-11-30T09:50+05:30"
     }
   ],
   "missed_slots": [
