@@ -1067,6 +1067,32 @@
       "ig_link": "https://www.instagram.com/reel/DgYQt3zN2MO/",
       "ig_state": "posted",
       "published_at": "2026-12-01T01:57+05:30"
+    },
+    {
+      "id": "20261201-005518-en-vacation-hustle",
+      "title": "Beachside CEO... but not really 🌴",
+      "topic": "vacation hustle",
+      "canonical_en": "Beachside work is a cardboard cutout",
+      "language": "en",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "Working from a beachside villa this week.",
+      "duration": 18.47,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261201-005518-en-vacation-hustle",
+      "status": "queued",
+      "created": "2026-12-01T03:02+05:30"
     }
   ],
   "missed_slots": [
