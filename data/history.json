@@ -1093,6 +1093,32 @@
       "tag": "vid-20261201-005518-en-vacation-hustle",
       "status": "queued",
       "created": "2026-12-01T03:02+05:30"
+    },
+    {
+      "id": "20261201-030437-hi-meetings",
+      "title": "Boardroom Packed... but Who's Inside? 🐟",
+      "topic": "meetings",
+      "canonical_en": "Boardroom always packed but only a goldfish attends",
+      "language": "hi",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "meri boardroom har subah 9 baje poori tarah se bhari rehti hai",
+      "duration": 33.07,
+      "look": {
+        "main": "street",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261201-030437-hi-meetings",
+      "status": "queued",
+      "created": "2026-12-01T05:13+05:30"
     }
   ],
   "missed_slots": [
