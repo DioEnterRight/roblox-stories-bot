@@ -937,6 +937,32 @@
       "ig_link": "https://www.instagram.com/reel/DgWsqY6hpBW/",
       "ig_state": "posted",
       "published_at": "2026-11-30T11:23+05:30"
+    },
+    {
+      "id": "20261130-095212-hi-vacation-hustle",
+      "title": "Private Island Deal... Bathtub Edition 🌴",
+      "topic": "Vacation Hustle",
+      "canonical_en": "Deal closed from a bathtub island",
+      "language": "hi",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "maine ek private island par cocktails sip karte hue deal close kiya",
+      "duration": 30.8,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261130-095212-hi-vacation-hustle",
+      "status": "queued",
+      "created": "2026-11-30T11:53+05:30"
     }
   ],
   "missed_slots": [

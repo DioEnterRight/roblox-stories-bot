@@ -270,6 +270,15 @@
       "language": "hi",
       "video_id": "20261130-080650-hi-social-media",
       "created": "2026-11-30T09:50+05:30"
+    },
+    {
+      "canonical_en": "Deal closed from a bathtub island",
+      "category": "vacation and leave",
+      "hook": "Closed a deal while sipping cocktails on a private island.",
+      "twist": "He's in a bathtub with a plastic flamingo",
+      "language": "hi",
+      "video_id": "20261130-095212-hi-vacation-hustle",
+      "created": "2026-11-30T11:53+05:30"
     }
   ],
   "backlog": [
@@ -425,6 +434,125 @@
       },
       "language": null,
       "added": "2026-11-30T09:50+05:30"
+    },
+    {
+      "canonical_en": "He shows a napkin as a $2M term sheet",
+      "category": "investors and funding",
+      "hook": "Just closed a $2M seed round in under five minutes.",
+      "setup": "Got a big seed from a top VC",
+      "twist": "The term sheet is a doodle on a napkin",
+      "visual_gag": "Napkin with scribbled \"$2M\" and a coffee stain",
+      "scores": {
+        "funny": 7,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 6,
+        "twist": 7
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
+    },
+    {
+      "canonical_en": "He thinks his Zoom stand‑up is a Fortune 500 boardroom",
+      "category": "meetings",
+      "hook": "My daily stand‑up runs like a Fortune 500 boardroom.",
+      "setup": "Leads a packed virtual stand‑up with senior execs",
+      "twist": "It's just a Zoom with his own reflection",
+      "visual_gag": "Laptop screen showing only his face in multiple windows",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
+    },
+    {
+      "canonical_en": "LinkedIn followers are actually pet Instagram fans",
+      "category": "social media flexing",
+      "hook": "My LinkedIn follower count just exploded to 10k overnight.",
+      "setup": "Brags about a viral LinkedIn post",
+      "twist": "LinkedIn shows 0, pet Instagram has 10k",
+      "visual_gag": "Phone split: LinkedIn 0 followers, Instagram pet with 10k",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
+    },
+    {
+      "canonical_en": "Tech stack is a stack of pancakes",
+      "category": "startup buzzwords",
+      "hook": "We're disrupting the blockchain‑AI‑IoT synergy with hypergrowth.",
+      "setup": "Spouts buzzwords to sound cutting edge",
+      "twist": "His \"technology stack\" is a stack of pancakes",
+      "visual_gag": "Stack of pancakes labeled \"blockchain\", \"AI\", \"IoT\"",
+      "scores": {
+        "funny": 6,
+        "relatable": 5,
+        "originality": 7,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
+    },
+    {
+      "canonical_en": "His \"panoramic skyline\" is a cardboard cutout",
+      "category": "the office",
+      "hook": "Our HQ has a panoramic skyline view that fuels innovation.",
+      "setup": "Boasts an inspiring city view from the office",
+      "twist": "He’s on a tiny balcony with a cardboard skyline",
+      "visual_gag": "Cardboard skyline backdrop behind a laptop",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 5,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
+    },
+    {
+      "canonical_en": "Bank app shows no payroll credit",
+      "category": "salary and payday",
+      "hook": "Payroll just hit my account—big bonuses for the team!",
+      "setup": "Declares bonuses have been credited",
+      "twist": "Bank app shows empty transaction history",
+      "visual_gag": "Phone screen with empty bank transaction list",
+      "scores": {
+        "funny": 5,
+        "relatable": 7,
+        "originality": 5,
+        "visual": 6,
+        "twist": 5
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
+    },
+    {
+      "canonical_en": "Zero‑latency app is just a loading spinner",
+      "category": "product launch",
+      "hook": "Launching the world's first zero‑latency app today!",
+      "setup": "Hypes a massive product launch event",
+      "twist": "The app is just a static loading spinner screenshot",
+      "visual_gag": "Phone screen showing a frozen loading animation",
+      "scores": {
+        "funny": 5,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 6,
+        "twist": 5
+      },
+      "language": null,
+      "added": "2026-11-30T11:53+05:30"
     }
   ]
 }
