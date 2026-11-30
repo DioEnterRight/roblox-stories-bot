@@ -35,3 +35,18 @@ def test_hindi_phonemes_stop_on_language_switch():
     assert voice._phonemes(K("mɛ̃ bˈɒs hũ"), "मैं बॉस हूँ", "hi") == "mɛ̃ bˈɒs hũ"
     with pytest.raises(RuntimeError):
         voice._phonemes(K("mɛ̃ (en)bˈɒs(hi) hũ"), "मैं boss हूँ", "hi")
+
+
+def test_clock_times_are_spoken_not_read_as_digits():
+    """'6:00' was read as 'six zero zero' / 'छह शून्य शून्य'. The caption keeps 6:00; the voice gets words."""
+    hi = voice.speakable
+    assert hi("मैं सुबह 6:00 बजे उठता हूँ", "hi") == "मैं सुबह 6 बजे उठता हूँ"
+    assert hi("6 : 00 पर", "hi") == "6 बजे पर"
+    assert hi("4:30 बजे", "hi") == "साढ़े 4 बजे"
+    assert hi("1:30", "hi") == "डेढ़ बजे" and hi("2:30", "hi") == "ढाई बजे"
+    assert hi("6:15", "hi") == "सवा 6 बजे" and hi("12:45", "hi") == "पौने 1 बजे"
+    assert hi("18:20 बजे", "hi") == "6 बजकर 20 मिनट"
+    assert hi("I wake up at 6:00", "en") == "I wake up at 6 o'clock"
+    assert hi("at 5:00 am", "en") == "at 5 am"
+    assert hi("6:30 and 6:05", "en") == "6 30 and 6 oh 5"
+    assert hi("score 99:99", "hi") == "score 99:99"

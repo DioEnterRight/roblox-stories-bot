@@ -24,6 +24,38 @@ from .common import MODELS, is_wordchar, log, norm_text, write_json
 
 SR = 24000
 LANG_SWITCH = re.compile(r"\([a-z]{2}(?:-[a-z]{2})?\)")
+CLOCK = re.compile(r"\b(\d{1,2})\s*:\s*(\d{2})\b(\s*बजे)?")
+
+
+def _hindi_time(h, m):
+    nxt = h % 12 + 1
+    if m == 0:
+        return f"{h} बजे"
+    if m == 15:
+        return f"सवा {h} बजे"
+    if m == 30:
+        return {1: "डेढ़ बजे", 2: "ढाई बजे"}.get(h, f"साढ़े {h} बजे")
+    if m == 45:
+        return f"पौने {nxt} बजे"
+    return f"{h} बजकर {m} मिनट"
+
+
+def _english_time(h, m, rest):
+    if m == 0:
+        return f"{h}" if re.match(r"\s*[ap]\.?m\b", rest, re.I) else f"{h} o'clock"
+    return f"{h} oh {m}" if m < 10 else f"{h} {m}"
+
+
+def speakable(text, code):
+    """Clock times the way people say them, for the voice only (the caption keeps "6:00"). Both voices otherwise read
+    "6:00" as "six zero zero" / "छह शून्य शून्य"."""
+    def say(mt):
+        h, m = int(mt.group(1)), int(mt.group(2))
+        if h > 23 or m > 59:
+            return mt.group(0)
+        h = h % 12 or 12
+        return _hindi_time(h, m) if code == "hi" else _english_time(h, m, text[mt.end():])
+    return CLOCK.sub(say, text)
 
 
 def _trim(x, thresh=0.01, pad=0.03):
@@ -195,7 +227,7 @@ def synthesize(cfg, script, lp, project_dir, allow_edge=True):
                 if i:
                     time.sleep(float(vcfg.get("edge_pause", 1.2)))   # spacing requests avoids Microsoft's throttling
                 log(f"voice line {i + 1}/{len(lines)} (edge-tts {lp['edge_voice']})")
-                rendered.append(_line_edge(l["text"], lp, vcfg))
+                rendered.append(_line_edge(speakable(l["text"], lp["code"]), lp, vcfg))
         except Exception as e:  # noqa: BLE001 - any edge failure means Kokoro for the whole video
             log(f"edge-tts failed ({str(e)[:200]}); the whole video uses Kokoro", "WARN")
             engine, rendered = "kokoro", None
@@ -206,7 +238,7 @@ def synthesize(cfg, script, lp, project_dir, allow_edge=True):
         rendered = []
         for i, l in enumerate(lines):
             log(f"voice line {i + 1}/{len(lines)} (Kokoro {lp['kokoro_voice']})")
-            rendered.append(_line_kokoro(k, l["text"], lp))
+            rendered.append(_line_kokoro(k, speakable(l["text"], lp["code"]), lp))
     gap = float(vcfg.get("gap_seconds", 0.2))
     punch_pause = float(vcfg.get("punch_pause", 0.45))
     t = float(vcfg.get("lead_in", 0.12))
