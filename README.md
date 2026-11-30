@@ -43,6 +43,7 @@ tests/                   `python -m pytest`
 ```
 
 ## Credits and licences
+- This repository: all rights reserved — see [LICENSE](LICENSE). No use, copying or redistribution without written permission.
 - 3D models: KayKit by Kay Lousberg (CC0) and Kenney (CC0) — `engine/remotion/public/assets/`.
 - Fonts: Anton and Inter (SIL Open Font License) — `engine/remotion/public/assets/fonts/`.
 - Remotion is free for individuals and companies of up to 3 people; bigger companies need a licence (remotion.dev/license).

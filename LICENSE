@@ -1,0 +1,28 @@
+Copyright (c) 2026 DioEnterRight. All rights reserved.
+
+PROPRIETARY LICENSE
+
+This repository and everything in it (code, prompts, skills, documents, data, designs and generated media) is the
+property of DioEnterRight, except the third-party parts listed below, which keep their own terms.
+
+No license is granted. Without prior written permission from DioEnterRight you may NOT:
+  - use, run, copy or deploy any part of this repository, in whole or in part;
+  - modify it or create derivative works from it;
+  - publish, distribute, sublicense, sell or otherwise make it available to anyone;
+  - use it, or any output made with it, to train or improve any AI model.
+
+The repository is public only so that its automation can run. Being able to see the code, or to fork it with
+GitHub's fork button (which GitHub's Terms of Service allow for public repositories), grants no right to use it.
+Any fork must stay unused and unchanged unless DioEnterRight gives written permission.
+
+To ask for permission, open an issue in this repository.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+Third-party parts (their own terms apply to them only):
+- 3D models: KayKit by Kay Lousberg (CC0) and Kenney (CC0) in engine/remotion/public/assets/ (licence files there).
+- Fonts: Anton and Inter (SIL Open Font License) in engine/remotion/public/assets/fonts/.
+- Engine based on the "Blocky World" reel skill (adapted).
+- Packages installed by npm / pip keep their own licences; Remotion has its own licence terms for companies
+  (https://www.remotion.dev/license).
