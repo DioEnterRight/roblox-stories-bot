@@ -1000,6 +1000,32 @@
       "tag": "vid-20261130-160430-en-startup-buzzwords",
       "status": "queued",
       "created": "2026-11-30T18:05+05:30"
+    },
+    {
+      "id": "20261130-180736-en-startup-buzzwords",
+      "title": "When the blockchain is literally LEGO 🧱",
+      "topic": "startup buzzwords",
+      "canonical_en": "Blockchain solution is a LEGO chain",
+      "language": "en",
+      "format": "ceo",
+      "category": "startup buzzwords",
+      "hook_line": "I wake up at 5 am building empires, because sleep is for the unfunded.",
+      "duration": 28.14,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261130-180736-en-startup-buzzwords",
+      "status": "queued",
+      "created": "2026-11-30T20:01+05:30"
     }
   ],
   "missed_slots": [
