@@ -1060,8 +1060,13 @@
       "critic_score": 7.0,
       "studio_score": 5.4,
       "tag": "vid-20261130-224247-hi-vacation-hustle",
-      "status": "queued",
-      "created": "2026-12-01T00:53+05:30"
+      "status": "published",
+      "created": "2026-12-01T00:53+05:30",
+      "slot": "2026-12-01 01:30",
+      "ig_media_id": "18137504680781255",
+      "ig_link": "https://www.instagram.com/reel/DgYQt3zN2MO/",
+      "ig_state": "posted",
+      "published_at": "2026-12-01T01:57+05:30"
     }
   ],
   "missed_slots": [
