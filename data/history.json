@@ -973,6 +973,33 @@
       "ig_link": "https://www.instagram.com/reel/DgXXthnv2zG/",
       "ig_state": "posted",
       "published_at": "2026-11-30T17:39+05:30"
+    },
+    {
+      "id": "20261130-160430-en-startup-buzzwords",
+      "title": "CEO of Nothing",
+      "topic": "startup buzzwords",
+      "canonical_en": "Blockchain solution is a LEGO chain",
+      "language": "en",
+      "format": "ceo",
+      "category": "startup buzzwords",
+      "hook_line": "I wake up at 5 am because empires don’t build themselves.",
+      "duration": 19.24,
+      "look": {
+        "main": "street",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261130-160430-en-startup-buzzwords",
+      "status": "queued",
+      "created": "2026-11-30T18:05+05:30"
     }
   ],
   "missed_slots": [
