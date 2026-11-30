@@ -297,6 +297,15 @@
       "language": "en",
       "video_id": "20261130-180736-en-startup-buzzwords",
       "created": "2026-11-30T20:01+05:30"
+    },
+    {
+      "canonical_en": "Beachside work is a cardboard cutout",
+      "category": "vacation and leave",
+      "hook": "Working from a beachside villa this week.",
+      "twist": "It’s a cardboard cutout of a beach on my balcony",
+      "language": "hi",
+      "video_id": "20261130-224247-hi-vacation-hustle",
+      "created": "2026-12-01T00:53+05:30"
     }
   ],
   "backlog": [
@@ -367,23 +376,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Beachside work is a cardboard cutout",
-      "category": "vacation and leave",
-      "hook": "Working from a beachside villa this week.",
-      "setup": "Sun, surf, and closing deals",
-      "twist": "It’s a cardboard cutout of a beach on my balcony",
-      "visual_gag": "cardboard palm tree and blue towel on a small balcony",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 8,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": null,
-      "added": "2026-11-30T09:50+05:30"
     },
     {
       "canonical_en": "Boardroom always packed but only a goldfish attends",

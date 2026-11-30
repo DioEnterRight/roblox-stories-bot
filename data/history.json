@@ -1036,6 +1036,32 @@
       "ig_link": "https://www.instagram.com/reel/DgX-CsPAPHX/",
       "ig_state": "posted",
       "published_at": "2026-11-30T23:14+05:30"
+    },
+    {
+      "id": "20261130-224247-hi-vacation-hustle",
+      "title": "Beachside CEO vibes 🌴",
+      "topic": "vacation hustle",
+      "canonical_en": "Beachside work is a cardboard cutout",
+      "language": "hi",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "main har subah paanch baje uthta hoon kyunki empire beach par hi bante hain.",
+      "duration": 31.62,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261130-224247-hi-vacation-hustle",
+      "status": "queued",
+      "created": "2026-12-01T00:53+05:30"
     }
   ],
   "missed_slots": [
