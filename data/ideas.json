@@ -360,6 +360,15 @@
       "language": "en",
       "video_id": "20261201-152341-en-funding-napkin",
       "created": "2026-12-01T16:50+05:30"
+    },
+    {
+      "canonical_en": "He thinks his Zoom stand‑up is a Fortune 500 boardroom",
+      "category": "meetings",
+      "hook": "My daily stand‑up runs like a Fortune 500 boardroom.",
+      "twist": "It's just a Zoom with his own reflection",
+      "language": "en",
+      "video_id": "20261201-235400-en-zoom-boardroom",
+      "created": "2026-12-02T01:16+05:30"
     }
   ],
   "backlog": [
@@ -430,23 +439,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He thinks his Zoom stand‑up is a Fortune 500 boardroom",
-      "category": "meetings",
-      "hook": "My daily stand‑up runs like a Fortune 500 boardroom.",
-      "setup": "Leads a packed virtual stand‑up with senior execs",
-      "twist": "It's just a Zoom with his own reflection",
-      "visual_gag": "Laptop screen showing only his face in multiple windows",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "LinkedIn followers are actually pet Instagram fans",

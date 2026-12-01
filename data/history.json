@@ -1253,6 +1253,32 @@
       "ig_link": "https://www.instagram.com/reel/DgaKkzvhDRo/",
       "ig_state": "posted",
       "published_at": "2026-12-01T19:42+05:30"
+    },
+    {
+      "id": "20261201-235400-en-zoom-boardroom",
+      "title": "Boardroom Zoom? 🤔",
+      "topic": "Zoom boardroom",
+      "canonical_en": "He thinks his Zoom stand‑up is a Fortune 500 boardroom",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "My daily standup runs like a Fortune 500 boardroom.",
+      "duration": 20.54,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261201-235400-en-zoom-boardroom",
+      "status": "queued",
+      "created": "2026-12-02T01:16+05:30"
     }
   ],
   "missed_slots": [
