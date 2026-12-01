@@ -14,14 +14,14 @@
     }
   },
   "2026-12": {
-    "calls": 36,
-    "prompt_tokens": 67281,
-    "completion_tokens": 53192,
+    "calls": 39,
+    "prompt_tokens": 73511,
+    "completion_tokens": 57755,
     "by_model": {
-      "groq/openai/gpt-oss-120b": 18,
+      "groq/openai/gpt-oss-120b": 19,
       "ovh/Meta-Llama-3_3-70B-Instruct": 3,
       "ovh/gpt-oss-120b": 3,
-      "google/gemini-2.5-flash-lite": 12
+      "google/gemini-2.5-flash-lite": 14
     }
   }
 }
