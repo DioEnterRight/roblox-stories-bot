@@ -1217,6 +1217,32 @@
       "tag": "vid-20261201-120200-hi-product-launch",
       "status": "queued",
       "created": "2026-12-01T14:33+05:30"
+    },
+    {
+      "id": "20261201-152341-en-funding-napkin",
+      "title": "Closed a $2M Seed on a Napkin 🗒️",
+      "topic": "Funding Napkin",
+      "canonical_en": "He shows a napkin as a $2M term sheet",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "Just closed a twomillion seed round in under five minutes.",
+      "duration": 21.2,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261201-152341-en-funding-napkin",
+      "status": "queued",
+      "created": "2026-12-01T16:50+05:30"
     }
   ],
   "missed_slots": [

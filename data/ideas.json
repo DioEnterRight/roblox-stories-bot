@@ -351,6 +351,15 @@
       "language": "hi",
       "video_id": "20261201-120200-hi-product-launch",
       "created": "2026-12-01T14:33+05:30"
+    },
+    {
+      "canonical_en": "He shows a napkin as a $2M term sheet",
+      "category": "investors and funding",
+      "hook": "Just closed a $2M seed round in under five minutes.",
+      "twist": "The term sheet is a doodle on a napkin",
+      "language": "en",
+      "video_id": "20261201-152341-en-funding-napkin",
+      "created": "2026-12-01T16:50+05:30"
     }
   ],
   "backlog": [
@@ -421,23 +430,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He shows a napkin as a $2M term sheet",
-      "category": "investors and funding",
-      "hook": "Just closed a $2M seed round in under five minutes.",
-      "setup": "Got a big seed from a top VC",
-      "twist": "The term sheet is a doodle on a napkin",
-      "visual_gag": "Napkin with scribbled \"$2M\" and a coffee stain",
-      "scores": {
-        "funny": 7,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 6,
-        "twist": 7
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "He thinks his Zoom stand‑up is a Fortune 500 boardroom",
