@@ -1215,8 +1215,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261201-120200-hi-product-launch",
-      "status": "queued",
-      "created": "2026-12-01T14:33+05:30"
+      "status": "published",
+      "created": "2026-12-01T14:33+05:30",
+      "slot": "2026-12-01 16:30",
+      "ig_media_id": "18404168962160148",
+      "ig_link": "https://www.instagram.com/reel/DgZ6enHO9io/",
+      "ig_state": "posted",
+      "published_at": "2026-12-01T17:21+05:30"
     },
     {
       "id": "20261201-152341-en-funding-napkin",
