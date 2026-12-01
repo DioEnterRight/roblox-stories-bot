@@ -1124,6 +1124,32 @@
       "ig_link": "https://www.instagram.com/reel/DgYpIZnsh4n/",
       "ig_state": "posted",
       "published_at": "2026-12-01T05:31+05:30"
+    },
+    {
+      "id": "20261201-051616-hi-meetings",
+      "title": "Boardroom ka Goldfish Boss 🐟",
+      "topic": "meetings",
+      "canonical_en": "Boardroom always packed but only a goldfish attends",
+      "language": "hi",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki mera boardroom 9 baje tak poori book rehta hai",
+      "duration": 31.68,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261201-051616-hi-meetings",
+      "status": "queued",
+      "created": "2026-12-01T07:22+05:30"
     }
   ],
   "missed_slots": [

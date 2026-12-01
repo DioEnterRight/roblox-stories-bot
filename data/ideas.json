@@ -324,6 +324,15 @@
       "language": "hi",
       "video_id": "20261201-030437-hi-meetings",
       "created": "2026-12-01T05:13+05:30"
+    },
+    {
+      "canonical_en": "Boardroom always packed but only a goldfish attends",
+      "category": "meetings",
+      "hook": "My boardroom is always packed at 9 AM.",
+      "twist": "The only attendee is my goldfish staring at the screen",
+      "language": "hi",
+      "video_id": "20261201-051616-hi-meetings",
+      "created": "2026-12-01T07:22+05:30"
     }
   ],
   "backlog": [
