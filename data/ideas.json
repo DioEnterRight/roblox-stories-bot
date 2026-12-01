@@ -333,6 +333,15 @@
       "language": "hi",
       "video_id": "20261201-051616-hi-meetings",
       "created": "2026-12-01T07:22+05:30"
+    },
+    {
+      "canonical_en": "Payroll notification is just a game reward",
+      "category": "salary and payday",
+      "hook": "Payroll just hit my account—big win!",
+      "twist": "It was a game app giving me virtual coins",
+      "language": "en",
+      "video_id": "20261201-094234-en-payday",
+      "created": "2026-12-01T11:51+05:30"
     }
   ],
   "backlog": [
@@ -403,23 +412,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Payroll notification is just a game reward",
-      "category": "salary and payday",
-      "hook": "Payroll just hit my account—big win!",
-      "setup": "Bank notification of huge transfer",
-      "twist": "It was a game app giving me virtual coins",
-      "visual_gag": "phone screen showing game coins and a notification badge",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": null,
-      "added": "2026-11-30T09:50+05:30"
     },
     {
       "canonical_en": "MVP launch is just a spinning loader",

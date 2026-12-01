@@ -1155,6 +1155,32 @@
       "tag": "vid-20261201-051616-hi-meetings",
       "status": "queued",
       "created": "2026-12-01T07:22+05:30"
+    },
+    {
+      "id": "20261201-094234-en-payday",
+      "title": "When Payroll Feels Like a Power‑Up 🎮",
+      "topic": "payday",
+      "canonical_en": "Payroll notification is just a game reward",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "Payroll just hit my account—big win!",
+      "duration": 20.48,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261201-094234-en-payday",
+      "status": "queued",
+      "created": "2026-12-01T11:51+05:30"
     }
   ],
   "missed_slots": [
