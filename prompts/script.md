@@ -37,6 +37,7 @@ Reply with ONLY one JSON object, no markdown:
   "canonical_en": "copy from the idea",
   "category": "copy from the idea",
   "punch_line": 0-based index of the twist line,
+  "comment_hook": {"text": "the CEO's question to viewers after the skit, in the voice language/script", "caption": "the same question in Latin letters"},
   "laptop": ["up to 3 short lines shown on his laptop screen in the background (Latin letters)"],
   "lines": [
     {
@@ -51,3 +52,5 @@ Reply with ONLY one JSON object, no markdown:
   ]
 }
 Omit "who", "card", "stamp", "insert" on lines that do not use them.
+comment_hook: 4-8 words ending in "?", about THIS skit, answerable with one word or one opinion (a choice, a guess,
+"would you..."), never a quiz and never "comment below" / "let me know". Example: "Would you hire this CEO?"

@@ -140,7 +140,7 @@ export type ReelMeta = {
   cta?: { keyword: string; line: string };
   creator?: string;
   /** Channel branding: corner handle on every frame + the follow outro (pipeline/branding.py). */
-  brand?: { corner?: string; outro?: { start: number; headline: string; sub: string; minSec: number } };
+  brand?: { corner?: string; outro?: { start: number; headline: string; sub: string; minSec: number; question?: string } };
   /** Free notes from the planner for QA agents. */
   notes?: string;
 };
