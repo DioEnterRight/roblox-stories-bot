@@ -1184,8 +1184,13 @@
       "critic_score": 6.0,
       "studio_score": 7.0,
       "tag": "vid-20261201-094234-en-payday",
-      "status": "queued",
-      "created": "2026-12-01T11:51+05:30"
+      "status": "published",
+      "created": "2026-12-01T11:51+05:30",
+      "slot": "2026-12-01 13:30",
+      "ig_media_id": "18119468294158799",
+      "ig_link": "https://www.instagram.com/reel/DgZoNgIivWv/",
+      "ig_state": "posted",
+      "published_at": "2026-12-01T14:42+05:30"
     },
     {
       "id": "20261201-120200-hi-product-launch",
