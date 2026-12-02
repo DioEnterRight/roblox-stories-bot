@@ -37,3 +37,20 @@ def test_the_voice_step_gets_the_gemini_key_but_test_mode_does_not():
 
 def test_make_and_post_have_separate_queues():
     assert _load("make-video.yml")["concurrency"]["group"] != _load("post-video.yml")["concurrency"]["group"]
+
+
+def test_make_chains_itself_only_while_slots_need_videos():
+    """GitHub's cron fires hours late: a real Make that queued a video starts the next one while the gate still wants
+    one. A chained run is never a test, still passes the gate, and a run that queued nothing never chains."""
+    wf = _load("make-video.yml")
+    assert wf[True]["workflow_dispatch"]["inputs"]["chain"]["default"] is False and wf["permissions"]["actions"] == "write"
+    gate = wf["jobs"]["gate"]
+    assert "!inputs.chain" in gate["outputs"]["make"] and "inputs.chain" in [s for s in gate["steps"] if s.get("id") == "gate"][0]["if"]
+    assert "!inputs.chain" in wf["jobs"]["make"]["env"]["TEST"]
+    st = wf["jobs"]["make"]["steps"]
+    names = [s.get("name", "") for s in st]
+    chain = st[names.index("Chain the next Make while slots still need videos")]
+    assert names.index("Count the ready videos before making") < names.index("Make the video") < names.index(chain["name"])
+    assert names.index("Save memory (history, ideas, stats, model usage)") < names.index(chain["name"])
+    assert chain["if"].startswith("success()") and "env.TEST != 'true'" in chain["if"]
+    assert '-gt "${{ steps.before.outputs.queued }}"' in chain["run"] and "-f chain=true -f test=false" in chain["run"]

@@ -14,6 +14,10 @@ on:
         type: choice
         default: auto
         options: [auto, en, hi]
+      chain:
+        description: "Internal (set by a finished Make while slots still need videos): real run, the gate still decides"
+        type: boolean
+        default: false
 
 concurrency:
   group: dio-make            # one Make at a time; posting has its own queue, so a long render never blocks a post
@@ -22,14 +26,15 @@ concurrency:
 permissions:
   contents: write            # save bot state (data/) and create the Release that queues the video
   issues: write              # "post it by hand" notices
+  actions: write             # a Make that queued a video starts the next one while slots still need videos (chain)
 
 jobs:
   gate:   # cheap: is a video needed for the next upload slots? (most hourly runs stop here in seconds)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      make: ${{ github.event_name == 'workflow_dispatch' || steps.gate.outputs.make == 'true' }}
-      stats: ${{ github.event_name == 'workflow_dispatch' || steps.gate.outputs.stats == 'true' }}
+      make: ${{ (github.event_name == 'workflow_dispatch' && !inputs.chain) || steps.gate.outputs.make == 'true' }}
+      stats: ${{ (github.event_name == 'workflow_dispatch' && !inputs.chain) || steps.gate.outputs.stats == 'true' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -38,7 +43,7 @@ jobs:
         with:
           python-version: "3.12"
       - id: gate
-        if: github.event_name != 'workflow_dispatch'
+        if: github.event_name != 'workflow_dispatch' || inputs.chain
         run: pip install -q pyyaml && python -m pipeline.schedule make
 
   make:
@@ -48,7 +53,7 @@ jobs:
     timeout-minutes: 240     # script ~3 min, stills ~4 min per version, final 3D render on CPU ~40-70 min
     env:
       GH_TOKEN: ${{ github.token }}
-      TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
+      TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test && !inputs.chain }}
       CHROME: /usr/bin/google-chrome    # the runner's Chrome renders the 3D (software WebGL, no GPU)
       REMOTION_GL: swangle
     steps:
@@ -102,6 +107,10 @@ jobs:
           FREELLMAPI_KEYS: ${{ secrets.FREELLMAPI_KEYS }}
         run: bash tools/start_freellmapi.sh
 
+      - name: Count the ready videos before making
+        id: before
+        run: python3 -c "import json; print('queued=%d' % sum(v.get('status') == 'queued' for v in json.load(open('data/history.json'))['videos']))" >> "$GITHUB_OUTPUT"
+
       - name: Make the video
         env:
           # its Google AI Studio key = the Gemini voice (pipeline/gemini_tts.py); test mode gets no key and never calls Gemini
@@ -141,3 +150,18 @@ jobs:
         if: always() && env.TEST != 'true'
         run: |
           bash tools/save_state.sh "bot: data $(date -u +%F)"
+
+      # GitHub's hourly cron often fires hours late (or pauses for hours): while the next slots still need videos, a Make
+      # that just queued one starts the next itself. Stops when the buffer is full, on any failure, or when this run queued
+      # nothing (so it can never loop).
+      - name: Chain the next Make while slots still need videos
+        if: success() && env.TEST != 'true' && needs.gate.outputs.make == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(python3 -c "import json; print(sum(v.get('status') == 'queued' for v in json.load(open('data/history.json'))['videos']))")
+          echo "queued before: ${{ steps.before.outputs.queued }}, now: $now"
+          if [ "$now" -gt "${{ steps.before.outputs.queued }}" ] && python -m pipeline.schedule make | grep -q '^make=true'; then
+            gh workflow run make-video.yml --ref "$GITHUB_REF_NAME" -f chain=true -f test=false
+            echo "Started the next Make (chain)."
+          fi
