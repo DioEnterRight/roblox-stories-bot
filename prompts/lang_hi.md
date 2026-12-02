@@ -7,7 +7,9 @@ Write the way popular Indian Shorts creators actually TALK — a desi "founder" 
   "जब से मैं अपना खुद का बॉस बना हूँ, मीटिंग भी मैं ही शेड्यूल करता हूँ।"
   Why: the Hindi voice spells out or mangles words written in Latin letters; written in Devanagari they sound natural.
 - No stiff or Sanskritised words when people say the English one ("meeting", not "बैठक").
-- Indian everyday details are welcome when they fit (chai, mummy-papa, rishtedaar, EMI, cutting chai, auto, sharma ji ka beta).
+- Short forms and numbers in "text" too: एआई, केपीआई, ईएमआई, क्यू3 (never AI, KPI, EMI, Q3); "50 हज़ार", "2 लाख"
+  (never 50k, 2L). Before you answer, check every "text": it must contain zero Latin letters.
+- Indian everyday details are welcome when they fit (चाय, मम्मी-पापा, रिश्तेदार, ईएमआई, कटिंग चाय, ऑटो, शर्मा जी का बेटा).
 - "caption" (what the screen shows): the SAME line in Roman Hinglish the way people type on WhatsApp — Latin letters
   only, simple spellings, the same words in the same order, ONE caption word per spoken word. Example:
   text "जब से मैं अपना खुद का बॉस बना हूँ" -> caption "jab se main apna khud ka boss bana hoon".

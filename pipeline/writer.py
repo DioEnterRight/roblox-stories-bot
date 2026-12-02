@@ -12,6 +12,15 @@ from .common import PROMPTS, fill, latin_only, log, prompt
 from .compiler import PERSONAS
 
 DEVANAGARI = re.compile(r"[ऀ-ॿ]")
+# English letter names as Indians say them: CEO -> सीईओ, AI -> एआई, KPI -> केपीआई
+LETTERS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "ए बी सी डी ई एफ़ जी एच आई जे के एल एम एन ओ पी क्यू आर एस टी यू वी डब्लू एक्स वाई ज़ेड".split()))
+
+
+def devanagari_leftovers(text):
+    """Fix the Latin bits free models keep leaving in Hindi voice lines: '50k' -> '50 हज़ार', CEO/AI/Q3 -> letter names.
+    Real English words (lowercase) stay, so the writer still has to redraft them."""
+    text = re.sub(r"(?<=\d)\s?[kK](?![A-Za-z])", " हज़ार", text)
+    return re.sub(r"(?<![A-Za-z])[A-Z]{1,5}(?![A-Za-z])", lambda m: "".join(LETTERS[c] for c in m.group()), text)
 
 
 def _scores_overall(res):
@@ -37,6 +46,7 @@ def validate(script, lp, wcfg):
     for i, l in enumerate(lines):
         l["text"] = re.sub(r"\s+", " ", l["text"]).strip()
         if lp["code"] == "hi":
+            l["text"] = devanagari_leftovers(l["text"])
             if not DEVANAGARI.search(l["text"]):
                 problems.append(f"line {i + 1} has no Devanagari: write the whole voice line in Devanagari")
             latin = sorted(set(re.findall(r"[A-Za-z][A-Za-z']*", l["text"])))
