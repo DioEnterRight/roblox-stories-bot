@@ -104,6 +104,8 @@ jobs:
 
       - name: Make the video
         env:
+          # its Google AI Studio key = the Gemini voice (pipeline/gemini_tts.py); test mode gets no key and never calls Gemini
+          FREELLMAPI_KEYS: ${{ env.TEST != 'true' && secrets.FREELLMAPI_KEYS || '' }}
           LANGUAGE: ${{ github.event_name == 'workflow_dispatch' && inputs.language || 'auto' }}
         run: |
           ARGS=""

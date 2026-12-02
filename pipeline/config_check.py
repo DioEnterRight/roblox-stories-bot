@@ -37,7 +37,14 @@ def validate(cfg):
     for l in s["languages"]:
         _need(l in enabled, f"schedule.languages uses {l!r}, which is not in languages.enabled")
     v = cfg.get("voice") or {}
-    _need(v.get("engine") in ("edge", "kokoro"), "voice.engine must be edge or kokoro")
+    _need(v.get("engine") in ("gemini", "edge", "kokoro"), "voice.engine must be gemini, edge or kokoro")
+    if v["engine"] == "gemini":
+        g = v.get("gemini") or {}
+        for k in ("model", "voice"):
+            _need(isinstance(g.get(k), str) and g[k], f"voice.gemini.{k} is missing")
+        style = g.get("style") or {}
+        for l in enabled:
+            _need(isinstance(style.get(l), str) and style[l].strip(), f"voice.gemini.style.{l} is missing")
     for k, lo, hi in (("gap_seconds", 0, 2), ("punch_pause", 0, 2), ("edge_pause", 0, 10), ("lead_in", 0, 2)):
         _num(v, k, lo, hi, "voice")
     i = cfg.get("ideas") or {}

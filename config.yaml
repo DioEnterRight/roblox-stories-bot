@@ -20,7 +20,8 @@ schedule:
   make_per_run: 1             # each Make run makes at most this many videos
 
 # ------------------------------------------------------------
-#  LANGUAGES — voices. edge-tts (Microsoft, free) is the main voice; Kokoro (offline, free) the backup.
+#  LANGUAGES — voices. Gemini Flash TTS (voice.gemini, free AI Studio key) is the main voice; edge-tts (Microsoft,
+#  free) the first backup, Kokoro (offline, free) the last.
 # ------------------------------------------------------------
 languages:
   enabled: [en, hi]
@@ -44,7 +45,13 @@ languages:
     words_per_second: 2.4
 
 voice:
-  engine: edge                # edge (falls back to Kokoro by itself) or kokoro (always Kokoro)
+  engine: gemini              # gemini (falls back to edge, then Kokoro), edge (falls back to Kokoro) or kokoro (always Kokoro)
+  gemini:                     # the whole script in ONE request per video (free tier ~10/day, shared with the other bots)
+    model: gemini-3.1-flash-tts-preview
+    voice: Puck               # one voice for the CEO in English and Hindi (the skit has a single speaker)
+    style:                    # one short instruction before the script (never read aloud: the pace check catches it)
+      en: "Speak as a jobless man who acts like a big startup CEO: deadpan, dead serious, confident and dry, never laughing at his own jokes."
+      hi: "इसे एक बेरोज़गार आदमी की तरह बोलिए जो खुद को बड़ी कंपनी का सीईओ समझता है: बिल्कुल गंभीर चेहरा, आत्मविश्वास से भरा, सूखा मज़ाकिया अंदाज़, अपने ही चुटकुलों पर कभी नहीं हँसता।"
   edge_retries: 6             # tries per line before the whole video switches to Kokoro
   edge_pause: 1.2             # seconds between lines (Microsoft throttles fast requests)
   gap_seconds: 0.22           # pause between lines

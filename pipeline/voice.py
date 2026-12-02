@@ -1,4 +1,8 @@
-"""VOICE: Microsoft edge-tts (free, real per-word timestamps) with Kokoro (free, offline) as the fallback.
+"""VOICE: Gemini Flash TTS (primary, voice.gemini: the whole script in ONE request, free AI Studio key), then Microsoft
+edge-tts (free, real per-word timestamps), then Kokoro (free, offline). If Gemini fails in any way (quota used up, no
+key, a line split that does not add up) the WHOLE video falls to edge-tts -> Kokoro, exactly as before. The skit has
+one voice, the CEO's (every line is speaker NARRATOR), so Gemini speaks it with one prebuilt voice too. Gemini gives no
+timestamps: its word times are estimated like Kokoro's (see _estimate_words). Test mode never calls Gemini.
 
 Each script line is spoken separately, so every line's start is exact. edge-tts streams a WordBoundary per spoken word;
 align_words() maps those onto the line's words. The screen shows the line's CAPTION words (Roman Hinglish for Hindi),
@@ -191,6 +195,18 @@ def _phonemes(k, text, tts_lang):
     return ph.strip()
 
 
+def _estimate_words(words, dur, sizes):
+    """Word times for audio without timestamps (Kokoro, Gemini): each word gets a share of the line by its size
+    (phonemes or letters), plus a little for the breath after a comma / full stop."""
+    weights = np.array([1.2 + s * 0.55 + (2.0 if re.search(r"[,;:]$", w) else 2.6 if re.search(r"[.!?।]$", w) else 0) for s, w in zip(sizes, words)])
+    bounds = np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * dur
+    return [(w, bounds[j], bounds[j + 1]) for j, w in enumerate(words)]
+
+
+def _letters(words):
+    return [max(1, sum(1 for ch in w if is_wordchar(ch))) for w in words]
+
+
 def _line_kokoro(k, text, lp):
     if lp["tts_lang"].startswith("en"):
         samples, sr = k.create(text, voice=lp["kokoro_voice"], speed=float(lp.get("kokoro_speed", 1.0)), lang=lp["tts_lang"])
@@ -207,19 +223,47 @@ def _line_kokoro(k, text, lp):
     try:
         sizes = [max(1, len(_phonemes(k, w, lp["tts_lang"]).replace(" ", ""))) for w in words]
     except Exception:  # noqa: BLE001
-        sizes = [max(1, sum(1 for ch in w if is_wordchar(ch))) for w in words]
-    weights = np.array([1.2 + s * 0.55 + (2.0 if re.search(r"[,;:]$", w) else 2.6 if re.search(r"[.!?।]$", w) else 0) for s, w in zip(sizes, words)])
-    bounds = np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * dur
-    return samples, [(w, bounds[j], bounds[j + 1]) for j, w in enumerate(words)]
+        sizes = _letters(words)
+    return samples, _estimate_words(words, dur, sizes)
+
+
+# ---------------------------------------------------------------- Gemini Flash TTS (primary)
+def _render_gemini(vcfg, texts, lp):
+    """texts = the exact (speakable) lines edge-tts / Kokoro would speak -> [(samples, [(word, s, e)])], ONE request"""
+    from . import gemini_tts
+
+    g = vcfg.get("gemini") or {}
+    key = gemini_tts.api_key()
+    if not key:
+        raise gemini_tts.GeminiError("no Google AI Studio key (FREELLMAPI_KEYS / GEMINI_API_KEY)")
+    voice_name, model = g.get("voice", "Puck"), g.get("model", "gemini-3.1-flash-tts-preview")
+    style = (g.get("style") or {}).get(lp["code"]) or "Speak like a deadpan, self-serious startup CEO."
+    log(f"voice: Gemini {model} {voice_name}, {len(texts)} lines in one request")
+    segs = gemini_tts.speak_script(texts, voice_name, model, style, key)
+    out = []
+    for i, (text, seg) in enumerate(zip(texts, segs)):
+        samples = _trim(np.asarray(seg, dtype=np.float32))
+        if len(samples) < SR * 0.2:
+            raise gemini_tts.GeminiError(f"line {i + 1} came out empty")
+        words = text.split()
+        out.append((samples, _estimate_words(words, len(samples) / SR, _letters(words))))
+    return out
 
 
 # ---------------------------------------------------------------- the whole voice-over
 def synthesize(cfg, script, lp, project_dir, allow_edge=True):
     """-> (words.json dict, seconds, engine name). Writes voice.wav + words.json into the project folder."""
     vcfg = cfg["voice"]
-    engine = "edge" if allow_edge and vcfg.get("engine", "edge") == "edge" and lp.get("edge_voice") else "kokoro"
+    want = vcfg.get("engine", "edge")
     lines = script["lines"]
     rendered = None
+    if allow_edge and want == "gemini":   # test mode (allow_edge=False) stays offline
+        try:
+            rendered = _render_gemini(vcfg, [speakable(l["text"], lp["code"]) for l in lines], lp)
+        except Exception as e:  # noqa: BLE001 - quota used up / no key / split failed: the whole video uses edge-tts
+            log(f"Gemini TTS failed ({str(e)[:300]}); the whole video uses edge-tts", "WARN")
+    engine = "gemini" if rendered is not None else (
+        "edge" if allow_edge and want in ("gemini", "edge") and lp.get("edge_voice") else "kokoro")
     if engine == "edge":
         try:
             rendered = []
