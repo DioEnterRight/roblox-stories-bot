@@ -126,6 +126,7 @@ class Session:
         self.f = settings(cfg)
         self.seed = int(seed)
         self.used = {}
+        self.gone = set()   # models FreeLLMAPI answered 404 for (not in the catalog / removed upstream): skipped from then on
         if not configured(cfg):
             raise LLMUnavailable("FREELLM_BASE_URL / FREELLM_API_KEY are not set (the 'Start FreeLLMAPI' step did not run)")
         self.budget = Budget(cfg)
@@ -157,6 +158,8 @@ class Session:
         temperature = float(rc.get("temperature", 0.7))
         errors = []
         for model in self.candidates.get(role, []):
+            if model in self.gone:   # a 404 will not heal within one video; asking again only burns the request budget
+                continue
             jm = json_mode
             i = 0
             while i < attempts:
@@ -185,6 +188,8 @@ class Session:
                     errors.append(f"{model}: HTTP {e.code} {detail[:120]}")
                     if e.code in (401, 403):
                         raise LLMUnavailable(f"FreeLLMAPI refused the key (HTTP {e.code})") from None
+                    if e.code == 404:
+                        self.gone.add(model)
                     if e.code not in RETRY or "quota" in detail.lower():
                         break
                 except (urllib.error.URLError, TimeoutError, KeyError, IndexError, ValueError, json.JSONDecodeError) as e:

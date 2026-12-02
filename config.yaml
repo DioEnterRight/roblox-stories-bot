@@ -15,7 +15,8 @@ schedule:
   every_minutes: 180          # one upload every 3 h = 8 a day (240 = 6 a day, 360 = 4, 1440 = 1)
   first: "01:30"              # the first upload of the day; the rest follow every_minutes (01:30, 04:30, 07:30 ...)
   languages: [en, hi]         # slot by slot: English, Hindi, English, Hindi ... (use [en] or [hi] for one language)
-  make_ahead: 2               # keep the next 2 uploads ready (raise to 3 if posts ever go out late)
+  make_ahead: 3               # keep the next 3 uploads ready (a 40-70 min render + late GitHub crons)
+  strict_languages: true      # a slot only ever gets its own language; nothing ready in it = missed slot, never the other language
   make_per_run: 1             # each Make run makes at most this many videos
 
 # ------------------------------------------------------------
@@ -90,7 +91,7 @@ studio:
   revise_rounds: 1            # director revisions from the judge's fixes (each costs ~2 min of stills + 2 model calls)
   good_enough: 7.5            # judge score (1-10) at which no revision is made
   max_stills: 12              # stills the judge looks at
-  render_timeout_minutes: 150 # one final render; the Make job stops at 240 min
+  render_timeout_minutes: 200 # one final render (slow ones took ~165 min); the Make job stops at 240 min
 
 # ------------------------------------------------------------
 #  FREE MODELS (FreeLLMAPI, started inside each run from the FREELLMAPI_KEYS secret — see SETUP.md)

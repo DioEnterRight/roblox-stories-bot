@@ -579,7 +579,8 @@ def compile_plan(shots, words, script, look, punch=None, cfg=None):
                  "camera": camera, "props": props, "anchors": anchors}
         if outro_line is not None and s["start"]["line"] == outro_line + 1:
             scene["captions"] = {"hidden": True}   # the big FOLLOW card carries the words
-            add_sfx("ding", shot_ref, t0, -10)
+            if not any(sc.get("captions", {}).get("hidden") for sc in scenes):   # one ding when the card comes in
+                add_sfx("ding", start, t0, -10)   # the plan.mjs ref ("l7"), not the raw shot ref
         scenes.append(scene)
 
     music = {"file": "music.wav", "gainDb": look["music"]["gain_db"], "fadeInSec": 0.02, "fadeOutSec": 0.4, "duckDb": -4}

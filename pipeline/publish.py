@@ -167,7 +167,7 @@ def pick(cfg, history, now, force=False):
             return None
         slot, lang = hit
     same = [v for v in queued if lang is None or v.get("language", "en") == lang]
-    if not same and queued:
+    if not same and queued and not cfg["schedule"].get("strict_languages", False):
         log(f"No {lang} video ready for {slot}; posting the oldest ready one instead", "WARN")
         same = queued
     if not same:

@@ -28,6 +28,9 @@
     "@types/web": "0.0.367",
     "typescript": "5.9.3"
   },
+  "overrides": {
+    "ws": "8.23.1"
+  },
   "scripts": {
     "dev": "remotion studio",
     "typecheck": "tsc --noEmit"

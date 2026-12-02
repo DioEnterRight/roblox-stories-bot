@@ -27,3 +27,31 @@ def test_session_critic_differs_from_writer(cfg, monkeypatch):
         s = llm.Session(cfg, seed)
         assert s.candidates["writer"][0] != s.candidates["critic"][0]
         assert all("gemini" in m or "vl" in m or "llama-4" in m for m in s.candidates["judge"])
+
+
+def test_a_404_model_is_not_asked_again(cfg, monkeypatch):
+    """kimi-k2.6 answered 404 on every call of a video and used up max_calls_per_video (run 46678565698)."""
+    import io
+    import urllib.error
+    monkeypatch.setenv("FREELLM_BASE_URL", "http://x/v1")
+    monkeypatch.setenv("FREELLM_API_KEY", "k" * 10)
+    monkeypatch.setattr(llm, "ready_models", lambda c: ["kimi-k2.6", "deepseek-v3"])
+    monkeypatch.setattr(llm, "month_usage", lambda: {})
+    monkeypatch.setattr(llm, "_record", lambda routed, usage: None)
+    asked = []
+
+    def fake_http(f, path, body=None, timeout=60):
+        asked.append(body["model"])
+        if body["model"] == "kimi-k2.6":
+            raise urllib.error.HTTPError(path, 404, "nf", {}, io.BytesIO(b'{"error":"not in the catalog"}'))
+        return {"choices": [{"message": {"content": "{}"}}]}, body["model"]
+
+    monkeypatch.setattr(llm, "_http", fake_http)
+    s = llm.Session(cfg, 0)
+    s.candidates["writer"] = ["kimi-k2.6", "deepseek-v3"]
+    s.candidates["critic"] = ["kimi-k2.6", "deepseek-v3"]
+    left = s.budget.left
+    s.chat("writer", [])
+    s.chat("critic", [])
+    assert asked == ["kimi-k2.6", "deepseek-v3", "deepseek-v3"]
+    assert s.budget.left == left - 3

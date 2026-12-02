@@ -17,10 +17,11 @@ def test_languages_alternate_across_midnight(cfg):
 
 def test_to_make_counts_ready_videos(cfg):
     now = dt.datetime(2026, 11, 26, 2, 0, tzinfo=IST)
-    nxt = [l for _, l in schedule.upcoming(cfg, now, 2)]
+    ahead = int(cfg["schedule"]["make_ahead"])
+    nxt = [l for _, l in schedule.upcoming(cfg, now, ahead)]
     assert schedule.to_make(cfg, [], now) == nxt[:1]
     assert schedule.to_make(cfg, [{"language": nxt[0]}], now) == nxt[1:2]
-    assert schedule.to_make(cfg, [{"language": nxt[0]}, {"language": nxt[1]}], now) == []
+    assert schedule.to_make(cfg, [{"language": l} for l in nxt], now) == []   # all make_ahead slots covered
 
 
 def test_due_window(cfg):
