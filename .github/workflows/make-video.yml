@@ -165,3 +165,5 @@ jobs:
             gh workflow run make-video.yml --ref "$GITHUB_REF_NAME" -f chain=true -f test=false
             echo "Started the next Make (chain)."
           fi
+          # a slot may have come due while this video rendered and the cron is late: let Post check (it posts only if due)
+          gh workflow run post-video.yml --ref "$GITHUB_REF_NAME" -f scheduled=true

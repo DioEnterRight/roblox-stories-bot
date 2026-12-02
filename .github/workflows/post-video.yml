@@ -3,7 +3,12 @@ name: Post video
 on:
   schedule:
     - cron: "7,37 * * * *"   # every 30 min; posts only when a config.yaml schedule slot is due (change times THERE)
-  workflow_dispatch: {}      # the button: posts the oldest ready video right now
+  workflow_dispatch:         # the button: posts the oldest ready video right now
+    inputs:
+      scheduled:
+        description: "Behave like the timer: post only if a schedule slot is due (set by Make, and for cover when GitHub's cron stalls)"
+        type: boolean
+        default: false
 
 concurrency:
   group: dio-post
@@ -33,7 +38,7 @@ jobs:
         id: gate
         run: |
           pip install -q pyyaml
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python -m pipeline.schedule; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scheduled }}" != "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; else python -m pipeline.schedule; fi
 
       - name: Install
         if: steps.gate.outputs.due == 'true'
@@ -49,7 +54,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python -m pipeline.publish ${{ github.event_name == 'workflow_dispatch' && '--now' || '' }}
+        run: python -m pipeline.publish ${{ github.event_name == 'workflow_dispatch' && !inputs.scheduled && '--now' || '' }}
 
       - name: Save memory
         if: always() && steps.gate.outputs.due == 'true'
