@@ -40,20 +40,24 @@ def test_make_and_post_have_separate_queues():
 
 
 def test_make_chains_itself_only_while_slots_need_videos():
-    """GitHub's cron fires hours late: a real Make that queued a video starts the next one while the gate still wants
-    one. A chained run is never a test, still passes the gate, and a run that queued nothing never chains."""
+    """GitHub's cron fires hours late: a real Make that queued a NEW video starts the next one while the gate still wants
+    one. A chained run is never a test and still passes the gate. The chain is its own job: actions: write never sits on
+    the runner that ran third-party code."""
     wf = _load("make-video.yml")
-    assert wf[True]["workflow_dispatch"]["inputs"]["chain"]["default"] is False and wf["permissions"]["actions"] == "write"
+    assert wf[True]["workflow_dispatch"]["inputs"]["chain"]["default"] is False and "actions" not in wf["permissions"]
     gate = wf["jobs"]["gate"]
     assert "!inputs.chain" in gate["outputs"]["make"] and "inputs.chain" in [s for s in gate["steps"] if s.get("id") == "gate"][0]["if"]
-    assert "!inputs.chain" in wf["jobs"]["make"]["env"]["TEST"]
-    st = wf["jobs"]["make"]["steps"]
-    names = [s.get("name", "") for s in st]
-    chain = st[names.index("Chain the next Make while slots still need videos")]
-    assert names.index("Count the ready videos before making") < names.index("Make the video") < names.index(chain["name"])
-    assert names.index("Save memory (history, ideas, stats, model usage)") < names.index(chain["name"])
-    assert chain["if"].startswith("success()") and "env.TEST != 'true'" in chain["if"]
-    assert '-gt "${{ steps.before.outputs.queued }}"' in chain["run"] and "-f chain=true -f test=false" in chain["run"]
+    make = wf["jobs"]["make"]
+    assert "!inputs.chain" in make["env"]["TEST"] and "actions" not in make.get("permissions", {})
+    names = [s.get("name", "") for s in make["steps"]]
+    assert names.index("Count the ready videos before making") < names.index("Make the video")
+    chain = wf["jobs"]["chain"]
+    assert chain["needs"] == "make" and chain["permissions"] == {"contents": "read", "actions": "write"}
+    assert "needs.make.result == 'success'" in chain["if"] and "needs.make.outputs.test != 'true'" in chain["if"]
+    assert chain["steps"][0]["with"]["persist-credentials"] is False
+    run = chain["steps"][-1]["run"]
+    assert chain["steps"][-1]["env"]["BEFORE"] == "${{ needs.make.outputs.before }}" and "not in b" in run
+    assert "-f chain=true -f test=false" in run and "-f scheduled=true" in run and "::warning::" in run
 
 
 def test_post_can_be_started_like_the_timer():
@@ -65,5 +69,4 @@ def test_post_can_be_started_like_the_timer():
     gate = [s for s in st if s.get("id") == "gate"][0]["run"]
     assert 'inputs.scheduled }}" != "true"' in gate and "python -m pipeline.schedule" in gate
     assert "!inputs.scheduled && '--now'" in [s for s in st if "pipeline.publish" in s.get("run", "")][0]["run"]
-    chain = [s for s in _load("make-video.yml")["jobs"]["make"]["steps"] if s.get("name") == "Chain the next Make while slots still need videos"][0]
-    assert "-f scheduled=true" in chain["run"]
+    assert "-f scheduled=true" in _load("make-video.yml")["jobs"]["chain"]["steps"][-1]["run"]

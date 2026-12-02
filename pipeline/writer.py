@@ -14,13 +14,20 @@ from .compiler import PERSONAS
 DEVANAGARI = re.compile(r"[ऀ-ॿ]")
 # English letter names as Indians say them: CEO -> सीईओ, AI -> एआई, KPI -> केपीआई
 LETTERS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "ए बी सी डी ई एफ़ जी एच आई जे के एल एम एन ओ पी क्यू आर एस टी यू वी डब्लू एक्स वाई ज़ेड".split()))
+# short forms Indians SAY letter by letter (an all-caps English word like NO / WAIT / BOSS is not one: it gets a redraft)
+ACRONYMS = set("""CEO CFO CTO COO MD VP HR IT AI KPI EMI UPI GST ATM OK TV AC PG PF CA MBA IIT IIM IAS IPS UPSC SBI RBI PM CM
+    USA UK EV GDP NRI SUV ID PR CV OTP QR SMS DM USB LED""".split())
+# number suffixes free models write in Hindi lines: 50k, 10L, 5Cr, 3M, 2B (a digit right after, as in 2k25, is left alone)
+SUFFIX = [(r"[kK]", "हज़ार"), (r"(?:L|[Ll]akh|[Ll]ac)", "लाख"), (r"(?:Cr|cr|[Cc]rore)", "करोड़"), (r"(?:M|mn)", "मिलियन"), (r"(?:B|bn)", "बिलियन")]
 
 
 def devanagari_leftovers(text):
-    """Fix the Latin bits free models keep leaving in Hindi voice lines: '50k' -> '50 हज़ार', CEO/AI/Q3 -> letter names.
-    Real English words (lowercase) stay, so the writer still has to redraft them."""
-    text = re.sub(r"(?<=\d)\s?[kK](?![A-Za-z])", " हज़ार", text)
-    return re.sub(r"(?<![A-Za-z])[A-Z]{1,5}(?![A-Za-z])", lambda m: "".join(LETTERS[c] for c in m.group()), text)
+    """Fix the Latin bits free models keep leaving in Hindi voice lines: '50k' -> '50 हज़ार', '10L' -> '10 लाख',
+    CEO / AI / Q3 / 5G -> letter names. Real English words (and all-caps ones like NO) stay, so the writer redrafts them."""
+    for pat, word in SUFFIX:
+        text = re.sub(rf"(?<=\d)\s?{pat}(?![A-Za-z0-9])", " " + word, text)
+    return re.sub(r"(?<![A-Za-z])[A-Z]{1,5}(?![A-Za-z])",
+                  lambda m: "".join(LETTERS[c] for c in m.group()) if m.group() in ACRONYMS or len(m.group()) == 1 else m.group(), text)
 
 
 def _scores_overall(res):

@@ -26,7 +26,6 @@ concurrency:
 permissions:
   contents: write            # save bot state (data/) and create the Release that queues the video
   issues: write              # "post it by hand" notices
-  actions: write             # a Make that queued a video starts the next one while slots still need videos (chain)
 
 jobs:
   gate:   # cheap: is a video needed for the next upload slots? (most hourly runs stop here in seconds)
@@ -48,6 +47,9 @@ jobs:
 
   make:
     needs: gate
+    outputs:
+      before: ${{ steps.before.outputs.ids }}
+      test: ${{ steps.before.outputs.test }}
     if: needs.gate.outputs.make == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 240     # script ~3 min, stills ~4 min per version, final 3D render on CPU ~40-70 min
@@ -109,7 +111,9 @@ jobs:
 
       - name: Count the ready videos before making
         id: before
-        run: python3 -c "import json; print('queued=%d' % sum(v.get('status') == 'queued' for v in json.load(open('data/history.json'))['videos']))" >> "$GITHUB_OUTPUT"
+        run: |
+          python3 -c "import json; print('ids=' + ' '.join(v['id'] for v in json.load(open('data/history.json'))['videos'] if v.get('status') == 'queued'))" >> "$GITHUB_OUTPUT"
+          echo "test=$TEST" >> "$GITHUB_OUTPUT"
 
       - name: Make the video
         env:
@@ -151,19 +155,36 @@ jobs:
         run: |
           bash tools/save_state.sh "bot: data $(date -u +%F)"
 
-      # GitHub's hourly cron often fires hours late (or pauses for hours): while the next slots still need videos, a Make
-      # that just queued one starts the next itself. Stops when the buffer is full, on any failure, or when this run queued
-      # nothing (so it can never loop).
+  # GitHub's hourly cron often fires hours late (or pauses for hours): a Make that queued a NEW video starts the next one
+  # while slots still need videos, and lets Post check for a due slot. Its own job: actions: write never sits on the
+  # runner that ran pip / npm / Chrome. Stops when the buffer is full, on any failure, or when the run queued nothing.
+  chain:
+    needs: make
+    if: needs.make.result == 'success' && needs.make.outputs.test != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref }}   # the tip now: includes the data/ this Make just saved
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
       - name: Chain the next Make while slots still need videos
-        if: success() && env.TEST != 'true' && needs.gate.outputs.make == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ needs.make.outputs.before }}
         run: |
-          now=$(python3 -c "import json; print(sum(v.get('status') == 'queued' for v in json.load(open('data/history.json'))['videos']))")
-          echo "queued before: ${{ steps.before.outputs.queued }}, now: $now"
-          if [ "$now" -gt "${{ steps.before.outputs.queued }}" ] && python -m pipeline.schedule make | grep -q '^make=true'; then
-            gh workflow run make-video.yml --ref "$GITHUB_REF_NAME" -f chain=true -f test=false
-            echo "Started the next Make (chain)."
+          pip install -q pyyaml
+          # a NEW queued id (not a count: a Post during the Make moves another video from queued to published)
+          new=$(python3 -c "import json, os; b = set(os.environ['BEFORE'].split()); print(sum(v.get('status') == 'queued' and v['id'] not in b for v in json.load(open('data/history.json'))['videos']))")
+          echo "new queued videos: $new"
+          [ "$new" -gt 0 ] || exit 0
+          if python -m pipeline.schedule make | grep -q '^make=true'; then
+            gh workflow run make-video.yml --ref "$GITHUB_REF_NAME" -f chain=true -f test=false || echo "::warning::could not start the next Make (the cron will)"
           fi
-          # a slot may have come due while this video rendered and the cron is late: let Post check (it posts only if due)
-          gh workflow run post-video.yml --ref "$GITHUB_REF_NAME" -f scheduled=true
+          gh workflow run post-video.yml --ref "$GITHUB_REF_NAME" -f scheduled=true || echo "::warning::could not start Post"

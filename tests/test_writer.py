@@ -43,3 +43,15 @@ def test_validate_spells_acronyms_and_k_numbers_in_devanagari(cfg):
     assert not any("Latin letters" in p for p in writer.validate(s, lp, cfg["writing"]))
     assert s["lines"][0]["text"] == "मेरा सीईओ बोला एआई से क्यू3 में 50 हज़ार और 2 हज़ार बचेंगे भाई"
     assert s["lines"][0]["caption"] == line["caption"]   # the screen keeps the Roman words
+
+
+def test_only_known_short_forms_become_letter_names(cfg):
+    """an all-caps English word (NO, WAIT) is not an acronym: spelling it out letter by letter is wrong, so it still
+    gets a redraft; money suffixes are spoken (10L -> लाख, 5Cr -> करोड़); 2k25 is not touched"""
+    fix = writer.devanagari_leftovers
+    assert fix("NO यार WAIT करो") == "NO यार WAIT करो"
+    assert fix("10L की गाड़ी 5Cr का घर 3M views") == "10 लाख की गाड़ी 5 करोड़ का घर 3 मिलियन views"
+    assert fix("2k25 में 5G और EMI") == "2k25 में 5जी और ईएमआई"
+    lp = languages.profile(cfg, "hi")
+    s = {"title": "t", "lines": [{"text": "NO यार मैं ही बॉस हूँ और टीम भी मैं ही हूँ", "caption": "NO yaar main hi boss hoon aur team bhi main hi hoon"}] * 5}
+    assert any("Latin letters ['NO']" in p for p in writer.validate(s, lp, cfg["writing"]))
