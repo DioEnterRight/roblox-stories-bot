@@ -5,7 +5,7 @@
 set -euo pipefail
 
 if [ -z "${FREELLMAPI_KEYS:-}" ]; then
-  echo "::notice::FREELLMAPI_KEYS secret not set: FreeLLMAPI not started (free 3D builder off). See FREELLM_SETUP.md."
+  echo "::notice::FREELLMAPI_KEYS secret not set: FreeLLMAPI not started (free 3D builder off). See SETUP.md (FREELLMAPI_KEYS)."
   exit 0
 fi
 LOCK="$(dirname "$0")/../freellmapi.lock"
