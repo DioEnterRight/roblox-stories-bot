@@ -174,12 +174,13 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
+      - name: Install the gate's one package (no token here)
+        run: pip install -q pyyaml
       - name: Chain the next Make while slots still need videos
         env:
           GH_TOKEN: ${{ github.token }}
           BEFORE: ${{ needs.make.outputs.before }}
         run: |
-          pip install -q pyyaml
           # a NEW queued id (not a count: a Post during the Make moves another video from queued to published)
           new=$(python3 -c "import json, os; b = set(os.environ['BEFORE'].split()); print(sum(v.get('status') == 'queued' and v['id'] not in b for v in json.load(open('data/history.json'))['videos']))")
           echo "new queued videos: $new"
