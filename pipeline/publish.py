@@ -174,7 +174,7 @@ def pick(cfg, history, now, force=False):
         history.setdefault("missed_slots", []).append(slot)
         history["missed_slots"] = history["missed_slots"][-30:]
         save_history(history)
-        open_issue_once(f"⚠️ No video ready on {now:%d %b}",
+        open_issue_once(f"⚠️ No video ready on {dt.date.fromisoformat(slot[:10]):%d %b}",   # the slot's day (late runs cross midnight)
                         f"Nothing was ready for the {slot} slot. Check the latest 'Make video' run under the Actions tab.")
         sys.exit(f"No video ready for {slot}.")
     v = same[0]
