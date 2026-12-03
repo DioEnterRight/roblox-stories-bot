@@ -1310,6 +1310,32 @@
       "tag": "vid-20261203-165324-en-social-media-flex",
       "status": "queued",
       "created": "2026-12-03T18:43+05:30"
+    },
+    {
+      "id": "20261203-184528-hi-the-founder-cancels-his-own",
+      "title": "Mera calendar full hai 📅",
+      "topic": "the founder cancels his own meetings (Hindi)",
+      "canonical_en": "A desi CEO's calendar is full of meetings with himself that he cancels himself",
+      "language": "hi",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "jab se main apni company ka CEO bana hoon, calendar poora full hai.",
+      "duration": 35.71,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": null,
+      "studio_score": 6.5,
+      "tag": "vid-20261203-184528-hi-the-founder-cancels-his-own",
+      "status": "queued",
+      "created": "2026-12-03T21:05+05:30"
     }
   ],
   "missed_slots": [
