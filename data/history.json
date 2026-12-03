@@ -1284,6 +1284,32 @@
       "ig_link": "https://www.instagram.com/reel/Dga4U5bJmyr/",
       "ig_state": "posted",
       "published_at": "2026-12-02T02:22+05:30"
+    },
+    {
+      "id": "20261203-165324-en-social-media-flex",
+      "title": "LinkedIn Followers Are Actually Cats 😸",
+      "topic": "Social Media Flex",
+      "canonical_en": "LinkedIn followers are actually pet Instagram fans",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "My LinkedIn exploded to ten thousand followers overnight.",
+      "duration": 26.6,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261203-165324-en-social-media-flex",
+      "status": "queued",
+      "created": "2026-12-03T18:43+05:30"
     }
   ],
   "missed_slots": [

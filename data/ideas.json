@@ -369,6 +369,15 @@
       "language": "en",
       "video_id": "20261201-235400-en-zoom-boardroom",
       "created": "2026-12-02T01:16+05:30"
+    },
+    {
+      "canonical_en": "LinkedIn followers are actually pet Instagram fans",
+      "category": "social media flexing",
+      "hook": "My LinkedIn follower count just exploded to 10k overnight.",
+      "twist": "LinkedIn shows 0, pet Instagram has 10k",
+      "language": "en",
+      "video_id": "20261203-165324-en-social-media-flex",
+      "created": "2026-12-03T18:43+05:30"
     }
   ],
   "backlog": [
@@ -439,23 +448,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "LinkedIn followers are actually pet Instagram fans",
-      "category": "social media flexing",
-      "hook": "My LinkedIn follower count just exploded to 10k overnight.",
-      "setup": "Brags about a viral LinkedIn post",
-      "twist": "LinkedIn shows 0, pet Instagram has 10k",
-      "visual_gag": "Phone split: LinkedIn 0 followers, Instagram pet with 10k",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "Tech stack is a stack of pancakes",
