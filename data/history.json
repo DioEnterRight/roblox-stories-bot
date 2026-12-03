@@ -1367,6 +1367,33 @@
       "tag": "vid-20261203-210717-en-startup-buzzwords",
       "status": "queued",
       "created": "2026-12-03T22:52+05:30"
+    },
+    {
+      "id": "20261203-225408-en-office",
+      "title": "CEO's Cardboard Skyline 🌆",
+      "topic": "office",
+      "canonical_en": "His \"panoramic skyline\" is a cardboard cutout",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "I run a skyline-view HQ that fuels every breakthrough.",
+      "duration": 26.22,
+      "look": {
+        "main": "street",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261203-225408-en-office",
+      "status": "queued",
+      "created": "2026-12-04T00:40+05:30"
     }
   ],
   "missed_slots": [

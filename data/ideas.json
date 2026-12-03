@@ -396,6 +396,15 @@
       "language": "en",
       "video_id": "20261203-210717-en-startup-buzzwords",
       "created": "2026-12-03T22:52+05:30"
+    },
+    {
+      "canonical_en": "His \"panoramic skyline\" is a cardboard cutout",
+      "category": "the office",
+      "hook": "Our HQ has a panoramic skyline view that fuels innovation.",
+      "twist": "He’s on a tiny balcony with a cardboard skyline",
+      "language": "en",
+      "video_id": "20261203-225408-en-office",
+      "created": "2026-12-04T00:40+05:30"
     }
   ],
   "backlog": [
@@ -466,23 +475,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His \"panoramic skyline\" is a cardboard cutout",
-      "category": "the office",
-      "hook": "Our HQ has a panoramic skyline view that fuels innovation.",
-      "setup": "Boasts an inspiring city view from the office",
-      "twist": "He’s on a tiny balcony with a cardboard skyline",
-      "visual_gag": "Cardboard skyline backdrop behind a laptop",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 5,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "Bank app shows no payroll credit",
