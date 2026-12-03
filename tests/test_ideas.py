@@ -41,6 +41,14 @@ def test_spare_ideas_stay_in_their_language(cfg, monkeypatch):
     assert "Sharma" in seen["user"] and "morning routine" not in seen["user"]
 
 
+def test_old_spares_without_a_language_are_english(monkeypatch):
+    """spares saved before 12-03 have language None and came from the English situations: only English takes them"""
+    led = {"backlog": [{"canonical_en": "a cafe he calls his office", "hook": "h", "twist": "t", "scores": {"funny": 8},
+                        "language": None, "added": "2099-01-01T00:00+05:30"}]}
+    assert ideas.from_backlog(led, "hi", [], 0.5) is None
+    assert ideas.from_backlog(led, "en", [], 0.5)["canonical_en"] == "a cafe he calls his office"
+
+
 def test_choose_ranks_and_rejects():
     cands = [{"canonical_en": "office is a cafe", "hook": "h", "twist": "t", "scores": {"funny": 9}},
              {"canonical_en": "office is a cafe again", "hook": "h", "twist": "t", "scores": {"funny": 5}},

@@ -123,7 +123,8 @@ def choose(candidates, past, threshold, keep=None):
 
 def from_backlog(ledger, language, past, threshold):
     cut = (now_ist() - dt.timedelta(days=BACKLOG_DAYS)).isoformat(timespec="minutes")
-    fresh = [i for i in ledger.get("backlog", []) if i.get("added", "") >= cut and i.get("language") in (None, language)]
+    # each language pitches from its own niche; spares saved before that (language None) came from the English one
+    fresh = [i for i in ledger.get("backlog", []) if i.get("added", "") >= cut and (i.get("language") or "en") == language]
     best, _ = choose(fresh, past, threshold)
     return best
 
