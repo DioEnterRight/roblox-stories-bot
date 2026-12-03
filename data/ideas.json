@@ -405,6 +405,15 @@
       "language": "en",
       "video_id": "20261203-225408-en-office",
       "created": "2026-12-04T00:40+05:30"
+    },
+    {
+      "canonical_en": "Bank app shows no payroll credit",
+      "category": "salary and payday",
+      "hook": "Payroll just hit my account—big bonuses for the team!",
+      "twist": "Bank app shows empty transaction history",
+      "language": "en",
+      "video_id": "20261204-015931-en-payday",
+      "created": "2026-12-04T04:11+05:30"
     }
   ],
   "backlog": [
@@ -475,23 +484,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Bank app shows no payroll credit",
-      "category": "salary and payday",
-      "hook": "Payroll just hit my account—big bonuses for the team!",
-      "setup": "Declares bonuses have been credited",
-      "twist": "Bank app shows empty transaction history",
-      "visual_gag": "Phone screen with empty bank transaction list",
-      "scores": {
-        "funny": 5,
-        "relatable": 7,
-        "originality": 5,
-        "visual": 6,
-        "twist": 5
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "Zero‑latency app is just a loading spinner",

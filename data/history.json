@@ -1399,6 +1399,33 @@
       "tag": "vid-20261203-225408-en-office",
       "status": "queued",
       "created": "2026-12-04T00:40+05:30"
+    },
+    {
+      "id": "20261204-015931-en-payday",
+      "title": "When Bonuses Meet an Empty Bank App 💸",
+      "topic": "payday",
+      "canonical_en": "Bank app shows no payroll credit",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "Payroll just hit my account—big bonuses for the team!",
+      "duration": 26.99,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261204-015931-en-payday",
+      "status": "queued",
+      "created": "2026-12-04T04:11+05:30"
     }
   ],
   "missed_slots": [
