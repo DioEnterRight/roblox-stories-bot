@@ -39,7 +39,8 @@ engine/remotion/         the 3D video engine (Remotion + three.js): 5 places × 
 engine/remotion/src/niches/ceo/locations.json   the world as the director sees it (spots, cameras)
 engine/scripts/          engine commands: plan check, render, motion QA
 data/                    the bot's memory (history, ideas used, model usage, stats) — committed by the bot
-tools/                   FreeLLMAPI start-up, state saving, YouTube token helper, preview_world.py (dev)
+tools/                   FreeLLMAPI start-up, state saving, YouTube token helper, preview_world.py (dev), ticker.py
+                         (stand-in for a stalled GitHub cron: .github/workflows/ticker.yml, see shorts-bot MANUAL_RUNS.md)
 tests/                   `python -m pytest`
 .github/workflows/       Make video (hourly gate), Post video (every 30 min), Clear queue, Test free models, Checks
 ```
