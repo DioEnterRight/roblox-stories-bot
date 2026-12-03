@@ -1308,8 +1308,13 @@
       "critic_score": 7.0,
       "studio_score": 6.5,
       "tag": "vid-20261203-165324-en-social-media-flex",
-      "status": "queued",
-      "created": "2026-12-03T18:43+05:30"
+      "status": "published",
+      "created": "2026-12-03T18:43+05:30",
+      "slot": "2026-12-04 01:30",
+      "ig_media_id": "17962614843292546",
+      "ig_link": "https://www.instagram.com/reel/Dgf-GEoOQmX/",
+      "ig_state": "posted",
+      "published_at": "2026-12-04T01:49+05:30"
     },
     {
       "id": "20261203-184528-hi-the-founder-cancels-his-own",
