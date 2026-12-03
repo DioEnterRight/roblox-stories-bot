@@ -1334,8 +1334,13 @@
       "critic_score": null,
       "studio_score": 6.5,
       "tag": "vid-20261203-184528-hi-the-founder-cancels-his-own",
-      "status": "queued",
-      "created": "2026-12-03T21:05+05:30"
+      "status": "published",
+      "created": "2026-12-03T21:05+05:30",
+      "slot": "2026-12-03 22:30",
+      "ig_media_id": "18043111370889620",
+      "ig_link": "https://www.instagram.com/reel/DgfpqFdBty_/",
+      "ig_state": "posted",
+      "published_at": "2026-12-03T22:50+05:30"
     }
   ],
   "missed_slots": [
