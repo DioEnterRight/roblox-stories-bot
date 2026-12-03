@@ -387,6 +387,15 @@
       "language": "hi",
       "video_id": "20261203-184528-hi-the-founder-cancels-his-own",
       "created": "2026-12-03T21:05+05:30"
+    },
+    {
+      "canonical_en": "Tech stack is a stack of pancakes",
+      "category": "startup buzzwords",
+      "hook": "We're disrupting the blockchain‑AI‑IoT synergy with hypergrowth.",
+      "twist": "His \"technology stack\" is a stack of pancakes",
+      "language": "en",
+      "video_id": "20261203-210717-en-startup-buzzwords",
+      "created": "2026-12-03T22:52+05:30"
     }
   ],
   "backlog": [
@@ -457,23 +466,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Tech stack is a stack of pancakes",
-      "category": "startup buzzwords",
-      "hook": "We're disrupting the blockchain‑AI‑IoT synergy with hypergrowth.",
-      "setup": "Spouts buzzwords to sound cutting edge",
-      "twist": "His \"technology stack\" is a stack of pancakes",
-      "visual_gag": "Stack of pancakes labeled \"blockchain\", \"AI\", \"IoT\"",
-      "scores": {
-        "funny": 6,
-        "relatable": 5,
-        "originality": 7,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "His \"panoramic skyline\" is a cardboard cutout",

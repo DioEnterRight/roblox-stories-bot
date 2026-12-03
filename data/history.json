@@ -1341,6 +1341,32 @@
       "ig_link": "https://www.instagram.com/reel/DgfpqFdBty_/",
       "ig_state": "posted",
       "published_at": "2026-12-03T22:50+05:30"
+    },
+    {
+      "id": "20261203-210717-en-startup-buzzwords",
+      "title": "Scaling Pancakes Like a Startup 🚀",
+      "topic": "Startup Buzzwords",
+      "canonical_en": "Tech stack is a stack of pancakes",
+      "language": "en",
+      "format": "ceo",
+      "category": "startup buzzwords",
+      "hook_line": "I wake up at 5 am because empires don’t build themselves.",
+      "duration": 19.82,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261203-210717-en-startup-buzzwords",
+      "status": "queued",
+      "created": "2026-12-03T22:52+05:30"
     }
   ],
   "missed_slots": [
