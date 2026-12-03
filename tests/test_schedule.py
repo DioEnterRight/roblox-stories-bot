@@ -8,11 +8,33 @@ def test_slots_every_3h(cfg):
     assert schedule.times(cfg) == ["01:30", "04:30", "07:30", "10:30", "13:30", "16:30", "19:30", "22:30"]
 
 
-def test_languages_alternate_across_midnight(cfg):
+def test_each_slot_gets_the_language_whose_audience_is_awake(cfg):
+    """language_at: English slots while the US/UK audience is up (01:30-10:30 IST), Hindi slots in India's day and
+    7-11 PM prime time (13:30-22:30 IST); still 4 + 4 a day, the same every day"""
+    by_time = {t: schedule.language_of(cfg, dt.date(2026, 12, 3), t) for t in schedule.times(cfg)}
+    assert by_time == {"01:30": "en", "04:30": "en", "07:30": "en", "10:30": "en",
+                       "13:30": "hi", "16:30": "hi", "19:30": "hi", "22:30": "hi"}
+    assert by_time == {t: schedule.language_of(cfg, dt.date(2026, 12, 4), t) for t in schedule.times(cfg)}
+
+
+def test_languages_alternate_without_a_time_map(cfg):
+    import copy
+    c = copy.deepcopy(cfg)
+    c["schedule"].pop("language_at")
+    c["schedule"]["languages"] = ["en", "hi"]
     now = dt.datetime(2026, 11, 26, 0, 0, tzinfo=IST)
-    langs = [l for _, l in schedule.upcoming(cfg, now, 20)]
-    assert langs[:4] in (["en", "hi", "en", "hi"], ["hi", "en", "hi", "en"])
+    langs = [l for _, l in schedule.upcoming(c, now, 20)]
     assert all(a != b for a, b in zip(langs, langs[1:])), "two slots in a row share a language"
+
+
+def test_language_at_must_name_real_slots(cfg):
+    import copy
+
+    import pytest
+    c = copy.deepcopy(cfg)
+    c["schedule"]["language_at"] = {"12:00": "hi"}
+    with pytest.raises(ValueError):
+        schedule.times(c)
 
 
 def test_to_make_counts_ready_videos(cfg):

@@ -7,6 +7,14 @@ from pipeline import config_check
 
 def test_repo_config_is_valid(cfg):
     assert cfg["schedule"]["languages"] == ["en", "hi"]
+    assert sorted(cfg["schedule"]["language_at"].values()) == ["en"] * 4 + ["hi"] * 4
+
+
+def test_missing_niche_file_fails_fast(cfg):
+    bad = copy.deepcopy(cfg)
+    bad["languages"]["hi"]["niche"] = "nope/NICHE.md"
+    with pytest.raises(config_check.ConfigError):
+        config_check.validate(bad)
 
 
 @pytest.mark.parametrize("path,value", [

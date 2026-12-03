@@ -9,6 +9,7 @@ import math
 import re
 from collections import Counter
 
+from . import languages
 from .common import DATA, fill, log, now_ist, prompt, read_json, write_json
 
 PATH = DATA / "ideas.json"
@@ -154,7 +155,8 @@ def generate(cfg, session, history, lp, performance):
         log(f"Idea from the backlog (no model call): {saved['canonical_en']}")
         return saved
     recent = set(recent_categories(ledger))
-    cats = [c for c in icfg["categories"] if c not in recent] or icfg["categories"]
+    niche = languages.categories(cfg, lp["code"])   # the channel skill's niche for this language (Hindi: Indian life)
+    cats = [c for c in niche if c not in recent] or niche
     base = fill(prompt("ideas.md"), count=int(icfg.get("candidates", 8)), format=prompt("format.md"), language_name=lp["name"],
                 categories="\n".join(f"- {c}" for c in cats), avoid_list="\n".join(f"- {t}" for t in past[-150:]) or "(nothing yet)",
                 performance=performance or "(no data yet)")
@@ -172,7 +174,7 @@ def generate(cfg, session, history, lp, performance):
         rejected_all += rejected
         if best:
             for s in spare:
-                s["language"] = None
+                s["language"] = lp["code"]   # each language has its own niche: a spare waits for its own language
             log(f"Idea: {best['canonical_en']} ({best.get('category')}); {len(spare)} more kept for later")
             return {**best, "_spare": spare}
         log(f"Brainstorm {attempt}: every pitch was a repeat", "WARN")

@@ -1,7 +1,11 @@
 """Fail fast on a broken config.yaml: every value the pipeline reads is checked once, at load, with a message that says
 which line to fix. (Only the standard library: the cheap workflow gates import this too.)"""
 
+import pathlib
+import re
+
 LANGS = ("en", "hi")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 class ConfigError(ValueError):
@@ -47,8 +51,16 @@ def validate(cfg):
             _need(isinstance(style.get(l), str) and style[l].strip(), f"voice.gemini.style.{l} is missing")
     for k, lo, hi in (("gap_seconds", 0, 2), ("punch_pause", 0, 2), ("edge_pause", 0, 10), ("lead_in", 0, 2)):
         _num(v, k, lo, hi, "voice")
+    for l in enabled:   # the niche lives in the channel skill: languages.<l>.niche -> a NICHE.md with >= 3 situations
+        rel = (langs.get(l) or {}).get("niche")
+        f = ROOT / str(rel or "")
+        _need(isinstance(rel, str) and rel and f.is_file(), f"languages.{l}.niche must point at the channel skill's NICHE.md (got {rel!r})")
+        block = re.search(r"<!-- packet:niche -->\n(.*?)<!-- /packet -->", f.read_text(encoding="utf-8"), re.S)
+        _need(block and sum(x.startswith("- ") for x in block.group(1).splitlines()) >= 3,
+              f"{rel}: needs a <!-- packet:niche --> block with at least 3 '- situation' lines")
+    lat = s.get("language_at") or {}
+    _need(isinstance(lat, dict) and all(v in enabled for v in lat.values()), "schedule.language_at must map \"HH:MM\" to an enabled language")
     i = cfg.get("ideas") or {}
-    _need(isinstance(i.get("categories"), list) and len(i["categories"]) >= 3, "ideas.categories needs at least 3 situations")
     _num(i, "candidates", 3, 15, "ideas")
     _num(i, "similarity_threshold", 0.2, 0.95, "ideas")
     w = cfg.get("writing") or {}

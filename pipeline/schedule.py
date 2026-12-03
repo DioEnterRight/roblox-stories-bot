@@ -4,6 +4,7 @@
     every_minutes: 180        # one upload every 3 h = 8 a day
     first: "01:30"            # the first upload of the day; the rest follow every_minutes
     languages: [en, hi]       # slot by slot in this order: en, hi, en, hi ... (continues across midnight)
+    language_at: {"19:30": hi}   # optional: these slot times always get this language (the rest follow `languages`)
     make_ahead: 2             # keep the next 2 uploads ready
     make_per_run: 1           # each Make run makes at most this many
 
@@ -47,13 +48,30 @@ def times(cfg):
     while m < 1440:
         out.append(f"{m // 60:02d}:{m % 60:02d}")
         m += every
+    special = language_at(cfg)
+    if set(special) - set(out):
+        raise ValueError(f"schedule language_at {sorted(set(special) - set(out))}: not upload times ({', '.join(out)})")
     return out
 
 
+def language_at(cfg):
+    """{"HH:MM": lang} slot times that always get one language (by audience activity), {} if not set"""
+    special = {str(k): v for k, v in ((cfg.get("schedule") or {}).get("language_at") or {}).items()}
+    enabled = cfg["languages"]["enabled"]
+    for t, l in special.items():
+        _hm(t, "language_at")
+        if l not in enabled:
+            raise ValueError(f"schedule language_at {t}: {l!r} is not in languages.enabled {enabled}")
+    return special
+
+
 def language_of(cfg, day, t):
-    """The language of the slot on `day` at "HH:MM": the languages list repeats slot after slot, across days."""
+    """The language of the slot on `day` at "HH:MM": its language_at entry, else the languages list repeats slot after
+    slot, across days."""
     _, _, langs = settings(cfg)
     day_times = times(cfg)
+    if t in language_at(cfg):
+        return language_at(cfg)[t]
     k = (day - EPOCH).days * len(day_times) + day_times.index(t)
     return langs[k % len(langs)]
 

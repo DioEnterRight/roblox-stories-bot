@@ -94,7 +94,8 @@ To post the oldest ready video right now: **Post video** > Run workflow.
 | Other times | `schedule.first` |
 | Only English or only Hindi | `schedule.languages: [en]` or `[hi]` |
 | Another voice | `languages.en.edge_voice` / `languages.hi.edge_voice`, speed with `edge_rate` |
-| New joke situations | add lines under `ideas.categories` |
+| New joke situations | add `- situation` lines in `.claude/skills/dios-stories/channels/<english or hindi>/NICHE.md` |
+| Which language a slot gets | `schedule.language_at` (India time) |
 | Different preferred models | `freellm.roles.<writer/critic/director/judge>.prefer` (name fragments, best first) |
 | YouTube | `publish.youtube_mode`: `off` (default), `manual` (a GitHub issue per video with the file + title), `api` (auto upload; only after Google approves your API audit, before that uploads stay private) |
 | Throw away the ready videos | **Actions** > **Clear queue** > Run workflow |

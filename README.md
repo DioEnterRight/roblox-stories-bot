@@ -1,6 +1,8 @@
 # Dio's Stories bot — the jobless CEO
 
-Makes and posts a 20-30 second comedy Short every 3 hours, alternating **English** and **Hindi (Hinglish)**, fully on
+Makes and posts a 20-30 second comedy Short every 3 hours: **English** while the US/UK audience is awake, **Hindi
+(Hinglish)** in India's day and evening prime time (`schedule.language_at`). What each language jokes about lives in the
+channel skill `.claude/skills/dios-stories/` (English: office/startup life; Hindi: the same CEO in Indian everyday life). Fully on
 GitHub's free machines, with free AI models only (your FreeLLMAPI keys). No paid service anywhere.
 
 The format (in the spirit of @outrichguy): a box-headed "CEO" in a tie talks like a serious hustle-culture founder,

@@ -15,6 +15,10 @@ schedule:
   every_minutes: 180          # one upload every 3 h = 8 a day (240 = 6 a day, 360 = 4, 1440 = 1)
   first: "01:30"              # the first upload of the day; the rest follow every_minutes (01:30, 04:30, 07:30 ...)
   languages: [en, hi]         # slot by slot: English, Hindi, English, Hindi ... (use [en] or [hi] for one language)
+  # Each slot gets the language whose audience is most awake then (still 4 + 4 a day). Defaults from a typical
+  # phone-activity curve (same model as shorts-bot pipeline/audience.py): US/UK evening = 01:30-10:30 IST -> English;
+  # India lunch + 7-11 PM prime time -> Hindi. Our own Instagram stats were all 0 views (12-03), so not data-driven yet.
+  language_at: {"01:30": en, "04:30": en, "07:30": en, "10:30": en, "13:30": hi, "16:30": hi, "19:30": hi, "22:30": hi}
   make_ahead: 3               # keep the next 3 uploads ready (a 40-70 min render + late GitHub crons)
   strict_languages: true      # a slot only ever gets its own language; nothing ready in it = missed slot, never the other language
   make_per_run: 1             # each Make run makes at most this many videos
@@ -27,6 +31,7 @@ languages:
   enabled: [en, hi]
   en:
     name: English
+    niche: .claude/skills/dios-stories/channels/english/NICHE.md   # what the jokes are about (the skill, not config)
     prompt: lang_en.md
     edge_voice: en-US-AndrewNeural       # the CEO's voice. Others: en-US-BrianNeural, en-US-ChristopherNeural, en-GB-RyanNeural
     edge_rate: "+6%"                      # a confident, slightly brisk founder; "+0%" calmer, "+12%" faster
@@ -36,6 +41,7 @@ languages:
     words_per_second: 2.6
   hi:
     name: Hindi (natural Hinglish)
+    niche: .claude/skills/dios-stories/channels/hindi/NICHE.md     # Hindi theme: the same CEO in Indian everyday life
     prompt: lang_hi.md
     edge_voice: hi-IN-MadhurNeural        # male Hindi voice (the other one is hi-IN-SwaraNeural, female)
     edge_rate: "+4%"
@@ -64,23 +70,8 @@ voice:
 ideas:
   candidates: 8               # ideas pitched per brainstorm (the unused good ones are kept for later)
   similarity_threshold: 0.5   # 0-1: higher = allow more similar ideas
-  categories:                 # the situations the jokes come from (delete a line to drop it, add your own)
-    - morning routine
-    - meetings
-    - team and hiring
-    - investors and funding
-    - the office
-    - salary and payday
-    - family asking about the job
-    - social media flexing
-    - productivity hacks
-    - product launch
-    - vacation and leave
-    - startup buzzwords
-    - rent and the landlord
-    - networking events
-    - the AI startup trend
-    - quarterly results
+  # the situations the jokes come from live in the channel skill (languages.<lang>.niche): English office/startup life,
+  # Hindi = Indian everyday life. Edit .claude/skills/dios-stories/channels/<language>/NICHE.md
 
 writing:
   min_lines: 4
