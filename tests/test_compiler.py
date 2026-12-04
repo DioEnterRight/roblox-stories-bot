@@ -29,7 +29,7 @@ def test_auto_director_compiles_for_every_bank_script(cfg):
             s = _script(cfg, code, k)
             w = fake_words(s)
             look = _look(seed=k)
-            shots, repairs = compiler.check_shots(compiler.auto_director(s, w, look), w, look)
+            shots, _repairs = compiler.check_shots(compiler.auto_director(s, w, look), w, look)
             plan = compiler.compile_plan(shots, w, s, look, compiler.punchline_ref(s, w))
             assert plan["scenes"][0]["start"] == {"sec": 0}
             assert len(plan["scenes"]) >= 5
@@ -57,7 +57,7 @@ def test_repairs_merge_split_and_jump_cuts(cfg):
     end = compiler.reel_end(w) + 0.35
     for a, b in zip(shots, shots[1:] + [{"_t": end}]):
         assert compiler.MIN_SHOT - 1e-6 <= b["_t"] - a["_t"] <= compiler.MAX_SHOT + 1e-6
-    for a, b in zip(shots, shots[1:]):
+    for a, b in itertools.pairwise(shots):
         assert (a["location"], a["spot"], a["framing"]) != (b["location"], b["spot"], b["framing"])
     assert all(s_["framing"] != "low" for s_ in shots if s_["spot"] == "desk")
 

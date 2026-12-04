@@ -164,6 +164,7 @@ def stats(videos):
             }
     try:
         import datetime as dt
+
         from googleapiclient.discovery import build
 
         ya = build("youtubeAnalytics", "v2", credentials=_creds(), cache_discovery=False)
@@ -172,7 +173,7 @@ def stats(videos):
             .query(
                 ids="channel==MINE",
                 startDate="2020-01-01",
-                endDate=dt.date.today().isoformat(),
+                endDate=dt.datetime.now(dt.UTC).date().isoformat(),
                 metrics="averageViewPercentage,averageViewDuration,subscribersGained",
                 dimensions="video",
                 filters="video==" + ",".join(ids[:200]),

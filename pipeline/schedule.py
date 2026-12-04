@@ -31,7 +31,7 @@ def _hm(t, what):
 def settings(cfg):
     s = cfg.get("schedule")
     if not isinstance(s, dict):
-        raise ValueError("config.yaml schedule: must be the every_minutes / first / languages block (see SETUP.md)")
+        raise TypeError("config.yaml schedule: must be the every_minutes / first / languages block (see SETUP.md)")
     every = int(s.get("every_minutes", 180))
     if not 30 <= every <= 1440:
         raise ValueError("schedule every_minutes must be 30-1440")

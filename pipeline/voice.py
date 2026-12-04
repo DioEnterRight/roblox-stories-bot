@@ -47,7 +47,7 @@ def _hindi_time(h, m):
 
 def _english_time(h, m, rest):
     if m == 0:
-        return f"{h}" if re.match(r"\s*[ap]\.?m\b", rest, re.I) else f"{h} o'clock"
+        return f"{h}" if re.match(r"\s*[ap]\.?m\b", rest, re.IGNORECASE) else f"{h} o'clock"
     return f"{h} oh {m}" if m < 10 else f"{h} {m}"
 
 
@@ -162,7 +162,7 @@ def edge_line(text, voice, rate, retries):
         try:
             data, marks = asyncio.run(_edge_stream(text, voice, rate))
             return _decode_mp3(data), marks
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             if attempt == retries:
                 raise
             w = waits[min(attempt, len(waits)) - 1]

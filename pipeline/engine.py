@@ -51,7 +51,7 @@ def check_plan(slug):
 
 
 def _guards(text):
-    return sorted({m.group(1).strip() for m in re.finditer(r"^GUARD (.+)$", text, re.M)})
+    return sorted({m.group(1).strip() for m in re.finditer(r"^GUARD (.+)$", text, re.MULTILINE)})
 
 
 def stills(slug, seconds, scale=0.5, timeout=1800):

@@ -18,6 +18,7 @@ Shot list (one object per shot, in order):
 
 import copy
 import math
+from itertools import pairwise
 
 from . import branding
 from .common import latin_only, locations, log, stable_seed
@@ -35,11 +36,11 @@ COLORS = ["red", "green", "gold", "blue", "orange"]
 
 # member framings: camera relative to the CEO's head (metres): dist in front, height above, side offset, fov, look height
 MEMBER = {  # the box cast is ~1 m wide: in a 9:16 frame these put it at ~45 % / 60 % / 80 % of the width
-    "medium": dict(dist=5.6, height=0.55, side=0.9, fov=40, lookY=0.55),
-    "close": dict(dist=4.0, height=0.35, side=0.6, fov=36, lookY=0.58),
-    "face": dict(dist=3.4, height=0.16, side=0.35, fov=34, lookY=0.6),
-    "low": dict(dist=4.2, height=-0.32, side=0.8, fov=44, lookY=0.72),
-    "high": dict(dist=4.4, height=2.6, side=0.5, fov=42, lookY=0.4),
+    "medium": {"dist": 5.6, "height": 0.55, "side": 0.9, "fov": 40, "lookY": 0.55},
+    "close": {"dist": 4.0, "height": 0.35, "side": 0.6, "fov": 36, "lookY": 0.58},
+    "face": {"dist": 3.4, "height": 0.16, "side": 0.35, "fov": 34, "lookY": 0.6},
+    "low": {"dist": 4.2, "height": -0.32, "side": 0.8, "fov": 44, "lookY": 0.72},
+    "high": {"dist": 4.4, "height": 2.6, "side": 0.5, "fov": 42, "lookY": 0.4},
 }
 MIN_SHOT, MAX_SHOT = 0.8, 4.2
 CAPTION_SAFE_TOP = 330  # card centre y (px): top band, clear of faces in close-ups and of the captions
@@ -268,7 +269,7 @@ def fix_timing(shots, words, repairs):
 def fix_cuts(shots, repairs):
     """No jump cuts: the same location + spot + framing twice in a row becomes a different framing."""
     cycle = ["medium", "close", "wide", "face", "high"]
-    for prev, s in zip(shots, shots[1:]):
+    for prev, s in pairwise(shots):
         if (prev["location"], prev["spot"], prev["framing"]) == (s["location"], s["spot"], s["framing"]) and s["framing"] != "wide":
             new = next(f for f in cycle if f != s["framing"])
             repairs.note(f"jump cut at {s['_t']:.2f}s ({s['location']}/{s['spot']}/{s['framing']} twice): now {new}")
@@ -316,7 +317,7 @@ def _move_params(move, dur, wide):
 
 # ---------------------------------------------------------------- the camera solver (mirrors three.js projection)
 W_PX, H_PX = 1080, 1920
-SAFE = dict(x0=150, x1=930, top=170, center_max=1130, center_min=420)
+SAFE = {"x0": 150, "x1": 930, "top": 170, "center_max": 1130, "center_min": 420}
 
 
 def _sub(a, b):
