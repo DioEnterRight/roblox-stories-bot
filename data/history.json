@@ -1586,8 +1586,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261204-185919-hi-beating-sharma-ji-s-son-on-w",
-      "status": "queued",
-      "created": "2026-12-04T21:28+05:30"
+      "status": "published",
+      "created": "2026-12-04T21:28+05:30",
+      "slot": "2026-12-04 22:30",
+      "ig_media_id": "18157642306531765",
+      "ig_link": "https://www.instagram.com/reel/DgiMaOeK97o/",
+      "ig_state": "posted",
+      "published_at": "2026-12-04T22:32+05:30"
     }
   ],
   "missed_slots": [
