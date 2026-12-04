@@ -423,6 +423,15 @@
       "language": "hi",
       "video_id": "20261204-050004-hi-salary-day",
       "created": "2026-12-04T08:09+05:30"
+    },
+    {
+      "canonical_en": "Relatives think I'm a high‑paid CEO.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My phone lights up with 10+ calls at 9 am.",
+      "twist": "I'm actually closing the fridge door for a snack.",
+      "language": "hi",
+      "video_id": "20261204-081122-hi-the-jobless-ceo",
+      "created": "2026-12-04T09:58+05:30"
     }
   ],
   "backlog": [
@@ -510,23 +519,6 @@
       },
       "language": null,
       "added": "2026-11-30T11:53+05:30"
-    },
-    {
-      "canonical_en": "Relatives think I'm a high‑paid CEO.",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "My phone lights up with 10+ calls at 9 am.",
-      "setup": "I tell them I'm closing a multi‑crore deal.",
-      "twist": "I'm actually closing the fridge door for a snack.",
-      "visual_gag": "Phone screen crowded with missed calls, fridge open with a snack inside.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-04T08:09+05:30"
     },
     {
       "canonical_en": "Practicing pitch in my room, audience is my ceiling fan.",

@@ -1462,6 +1462,32 @@
       "tag": "vid-20261204-050004-hi-salary-day",
       "status": "queued",
       "created": "2026-12-04T08:09+05:30"
+    },
+    {
+      "id": "20261204-081122-hi-the-jobless-ceo",
+      "title": "रिश्तेदार सोचते हैं मैं CEO हूँ!",
+      "topic": "The Jobless CEO",
+      "canonical_en": "Relatives think I'm a high‑paid CEO.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "mera phone subah 9 baje hi 10+ calls se baj uthta hai.",
+      "duration": 23.79,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.8,
+      "tag": "vid-20261204-081122-hi-the-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-04T09:58+05:30"
     }
   ],
   "missed_slots": [
