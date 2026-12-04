@@ -1436,6 +1436,32 @@
       "tag": "vid-20261204-015931-en-payday",
       "status": "queued",
       "created": "2026-12-04T04:11+05:30"
+    },
+    {
+      "id": "20261204-050004-hi-salary-day",
+      "title": "Payday Victory Lap? 🏁",
+      "topic": "salary day",
+      "canonical_en": "Salary day is a loan repayment marathon.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki empire khud nahi bante.",
+      "duration": 28.18,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261204-050004-hi-salary-day",
+      "status": "queued",
+      "created": "2026-12-04T08:09+05:30"
     }
   ],
   "missed_slots": [
