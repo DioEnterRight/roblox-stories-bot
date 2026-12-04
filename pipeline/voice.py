@@ -315,3 +315,27 @@ def synthesize(cfg, script, lp, project_dir, allow_edge=True):
     n = len(flat)
     log(f"voice: {seconds:.1f}s, {n} words, {n / max(1e-6, flat[-1]['e'] - flat[0]['s']) * 60:.0f} wpm ({engine})")
     return words, seconds, engine
+
+
+# ---------------------------------------------------------------- fitting a long voice into the video
+def scale_words(words, f):
+    """words.json timings of the same voice played f times faster"""
+
+    def sc(t):
+        return round(t / f, 3)
+
+    lines = [
+        {**l, "start": sc(l["start"]), "end": sc(l["end"]), "words": [{**w, "s": sc(w["s"]), "e": sc(w["e"])} for w in l["words"]]} for l in words["lines"]
+    ]
+    return {"duration": sc(words["duration"]), "lines": lines, "words": [w for l in lines for w in l["words"]]}
+
+
+def speed_up(project_dir, words, f):
+    """Play voice.wav f times faster (ffmpeg atempo keeps the pitch) and rewrite words.json to match."""
+    wav, tmp = project_dir / "voice.wav", project_dir / "voice_fast.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-filter:a", f"atempo={f:.4f}", "-ar", "48000", "-ac", "1", str(tmp)], check=True)
+    tmp.replace(wav)
+    words = scale_words(words, f)
+    words["duration"] = round(sf.info(str(wav)).duration, 3)
+    write_json(project_dir / "words.json", words)
+    return words

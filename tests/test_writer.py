@@ -7,7 +7,7 @@ from pipeline import languages, writer
 def test_bank_scripts_are_valid(cfg, code):
     lp = languages.profile(cfg, code)
     for s in writer.bank(lp):
-        problems = writer.validate(s, lp, cfg["writing"])
+        problems = writer.validate(s, lp, writer.word_rules(cfg, lp))
         assert not problems, (s["title"], problems)
         for l in s["lines"]:
             assert l["caption"] and l["caption"].isascii(), l
@@ -55,3 +55,12 @@ def test_only_known_short_forms_become_letter_names(cfg):
     lp = languages.profile(cfg, "hi")
     s = {"title": "t", "lines": [{"text": "NO यार मैं ही बॉस हूँ और टीम भी मैं ही हूँ", "caption": "NO yaar main hi boss hoon aur team bhi main hi hoon"}] * 5}
     assert any("Latin letters ['NO']" in p for p in writer.validate(s, lp, cfg["writing"]))
+
+
+def test_hindi_scripts_get_their_own_word_cap(cfg):
+    """Hindi is read slower: two 12-04 Hindi videos ran 36-39 s on the shared 80-word cap (video max 36 s)."""
+    hi, en = (writer.word_rules(cfg, languages.profile(cfg, c)) for c in ("hi", "en"))
+    assert en["max_words"] == cfg["writing"]["max_words"]
+    assert cfg["writing"]["min_words"] < hi["max_words"] == cfg["languages"]["hi"]["max_words"] < en["max_words"]
+    script = {"lines": [{"text": " ".join(["शब्द"] * 15), "caption": " ".join(["shabd"] * 15)} for _ in range(5)]}
+    assert any("75 spoken words" in p for p in writer.validate(script, languages.profile(cfg, "hi"), hi))

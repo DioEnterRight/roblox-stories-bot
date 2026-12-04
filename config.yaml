@@ -50,6 +50,7 @@ languages:
     kokoro_speed: 1.05
     tts_lang: hi
     words_per_second: 2.4
+    max_words: 72                         # under writing.max_words: Hindi is read slower (108-161 wpm seen), two 12-04 videos ran 36-39 s
 
 voice:
   engine: gemini              # gemini (falls back to edge, then Kokoro), edge (falls back to Kokoro) or kokoro (always Kokoro)
