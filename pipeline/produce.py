@@ -25,7 +25,7 @@ def performance_summary(stats, language):
     if len(rows) < 4:
         return "(not enough data yet)"
     rows.sort(key=lambda r: sum(r["views"].values()), reverse=True)
-    fmt = lambda r: f"- {r.get('topic') or r.get('title')}: {sum(r['views'].values())} views"  # noqa: E731
+    fmt = lambda r: f"- {r.get('topic') or r.get('title')}: {sum(r['views'].values())} views"
     return "Did best:\n" + "\n".join(fmt(r) for r in rows[:3]) + "\nDid worst:\n" + "\n".join(fmt(r) for r in rows[-3:])
 
 
@@ -190,7 +190,7 @@ def main():
             if args.release:
                 queue(history, work, meta, idea)
             log(f"Done: {work / 'final.mp4'}")
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             failed.append(language)
             log(f"FAILED ({language}): {str(e)[:600]}", "ERROR")
             if args.test:

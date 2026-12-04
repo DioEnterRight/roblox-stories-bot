@@ -9,7 +9,7 @@ import re
 
 from .common import ROOT
 
-PACKET = re.compile(r"<!-- packet:(\w+) -->\n(.*?)<!-- /packet -->", re.S)
+PACKET = re.compile(r"<!-- packet:(\w+) -->\n(.*?)<!-- /packet -->", re.DOTALL)
 
 
 def profile(cfg, code):

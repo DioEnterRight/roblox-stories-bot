@@ -22,7 +22,7 @@ def test_session_critic_differs_from_writer(cfg, monkeypatch):
     monkeypatch.setenv("FREELLM_BASE_URL", "http://x/v1")
     monkeypatch.setenv("FREELLM_API_KEY", "k" * 10)
     monkeypatch.setattr(llm, "ready_models", lambda c: ["gemini-2.5-pro", "deepseek-v3", "qwen3-235b", "gemini-2.5-flash"])
-    monkeypatch.setattr(llm, "month_usage", lambda: {})
+    monkeypatch.setattr(llm, "month_usage", dict)
     for seed in range(12):
         s = llm.Session(cfg, seed)
         assert s.candidates["writer"][0] != s.candidates["critic"][0]
@@ -41,7 +41,7 @@ def test_models_that_404_never_lead_a_role(cfg, monkeypatch, ready):
     monkeypatch.setenv("FREELLM_BASE_URL", "http://x/v1")
     monkeypatch.setenv("FREELLM_API_KEY", "k" * 10)
     monkeypatch.setattr(llm, "ready_models", lambda c: list(ready))
-    monkeypatch.setattr(llm, "month_usage", lambda: {})
+    monkeypatch.setattr(llm, "month_usage", dict)
     for seed in range(12):
         s = llm.Session(cfg, seed)
         for role in ("writer", "critic", "director"):
