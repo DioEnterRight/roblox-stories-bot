@@ -1624,6 +1624,32 @@
       "tag": "vid-20261204-213127-en-hiring-process",
       "status": "queued",
       "created": "2026-12-04T23:36+05:30"
+    },
+    {
+      "id": "20261204-233912-en-networking-breakfast",
+      "title": "How to network with top CEOs 🥐",
+      "topic": "Networking Breakfast",
+      "canonical_en": "He boasts about attending an exclusive executive breakfast summit, but he snuck into a hotel lobby for free continental muffins.",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "High net worth networking requires showing up where industry leaders eat.",
+      "duration": 29.72,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FF9D2E",
+        "locations": [
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261204-233912-en-networking-breakfast",
+      "status": "queued",
+      "created": "2026-12-05T01:37+05:30"
     }
   ],
   "missed_slots": [

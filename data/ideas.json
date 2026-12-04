@@ -468,6 +468,15 @@
       "language": "en",
       "video_id": "20261204-213127-en-hiring-process",
       "created": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He boasts about attending an exclusive executive breakfast summit, but he snuck into a hotel lobby for free continental muffins.",
+      "category": "networking events",
+      "hook": "High-net-worth networking requires showing up where the industry movers and shakers eat.",
+      "twist": "He is filling a briefcase with free croissants at a hotel lobby buffet.",
+      "language": "en",
+      "video_id": "20261204-233912-en-networking-breakfast",
+      "created": "2026-12-05T01:37+05:30"
     }
   ],
   "backlog": [
@@ -538,23 +547,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He boasts about attending an exclusive executive breakfast summit, but he snuck into a hotel lobby for free continental muffins.",
-      "category": "networking events",
-      "hook": "High-net-worth networking requires showing up where the industry movers and shakers eat.",
-      "setup": "Attending a private VIP breakfast meeting with top regional founders.",
-      "twist": "He is filling a briefcase with free croissants at a hotel lobby buffet.",
-      "visual_gag": "Popping open a leather briefcase stuffed to the brim with loose mini muffins and orange juice boxes.",
-      "scores": {
-        "funny": 9,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 9,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-04T23:36+05:30"
     },
     {
       "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
