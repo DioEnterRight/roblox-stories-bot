@@ -1527,8 +1527,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261204-142937-hi-startup-pitch",
-      "status": "queued",
-      "created": "2026-12-04T16:32+05:30"
+      "status": "published",
+      "created": "2026-12-04T16:32+05:30",
+      "slot": "2026-12-04 19:30",
+      "ig_media_id": "17967163338258042",
+      "ig_link": "https://www.instagram.com/reel/Dgh3wUDq_9F/",
+      "ig_state": "posted",
+      "published_at": "2026-12-04T19:32+05:30"
     },
     {
       "id": "20261204-163455-en-product-launch",
