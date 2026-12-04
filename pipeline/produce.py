@@ -161,7 +161,7 @@ def main():
     history = load_history()
     stats = analytics.load()
     queued = [v for v in history["videos"] if v.get("status") == "queued"]
-    todo = [args.language or "en"] if args.test else [args.language] if args.language else schedule.to_make(cfg, queued, now_ist())
+    todo = [args.language or "en"] if args.test else [args.language] if args.language else schedule.make_list(cfg, history, now_ist())
     if not todo:
         log(f"The next uploads are covered ({len(queued)} ready). Nothing to make now.")
         return

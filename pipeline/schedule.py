@@ -96,14 +96,18 @@ def upcoming(cfg, now, n):
     return out
 
 
-def to_make(cfg, queued, now):
-    """languages to make now: the next `make_ahead` slots minus what ready videos already cover, at most `make_per_run`"""
+def to_make(cfg, queued, now, done=None):
+    """languages to make now: the next `make_ahead` slots minus what ready videos already cover, at most `make_per_run`.
+    done: slot ids already used (done_slots). Given, a due slot that is not done yet comes first: the ready video about
+    to be posted there must not also count as cover for a later slot. None = no due check."""
     s, _, _ = settings(cfg)
     have = {}
     for v in queued:
         have[v.get("language", "en")] = have.get(v.get("language", "en"), 0) + 1
     need = []
-    for _, lang in upcoming(cfg, now, int(s.get("make_ahead", 2))):
+    ahead = upcoming(cfg, now, int(s.get("make_ahead", 2)))
+    hit = due(cfg, done, now) if done is not None else None
+    for _, lang in ([hit] if hit else []) + ahead:
         if have.get(lang, 0) > 0:
             have[lang] -= 1
         else:
@@ -139,13 +143,24 @@ def work_now(cfg, history, now):
     the wait for one)."""
     if any(v.get("status") == "queued" and v.get("slot") for v in history["videos"]):
         return True
-    done = {v.get("slot") for v in history["videos"]} | set(history.get("missed_slots", []))
-    hit = due(cfg, done, now)
+    hit = due(cfg, done_slots(history), now)
     return hit is not None and not waiting(cfg, history, hit[0], hit[1], now)
 
 
+def done_slots(history):
+    """slot ids already used: every video tied to a slot (posted or half-posted) + the slots reported missed"""
+    return {v["slot"] for v in history["videos"] if v.get("slot")} | set(history.get("missed_slots", []))
+
+
+def make_list(cfg, history, now):
+    """languages a Make run makes now (to_make on the history): ready videos not tied to a slot are the cover, and a
+    due slot not done yet takes one of them first"""
+    free = [v for v in history["videos"] if v.get("status") == "queued" and not v.get("slot")]
+    return to_make(cfg, free, now, done_slots(history))
+
+
 def make_now(cfg, history, now):
-    return bool(to_make(cfg, [v for v in history["videos"] if v.get("status") == "queued"], now))
+    return bool(make_list(cfg, history, now))
 
 
 if __name__ == "__main__":  # workflow gates, cheap (only pyyaml): post -> due=true|false, make -> make=true|false stats=true|false
