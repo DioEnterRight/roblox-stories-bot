@@ -12,8 +12,10 @@ import json
 import sys
 import time
 
-from . import analytics, branding, engine, ideas, languages, llm, qc, schedule, studio, variety, voice, writer
+from . import analytics, branding, compiler, engine, ideas, languages, llm, qc, schedule, studio, variety, voice, writer
 from .common import OUT, load_config, load_history, log, now_ist, run, save_history, slugify
+
+LENGTH_MARGIN = 0.25  # seconds kept under video.max_seconds for the mp4 container (measured +0.00-0.02 s, 48 videos)
 
 
 def performance_summary(stats, language):
@@ -57,7 +59,7 @@ def produce_one(cfg, history, stats, language, test, preview=False):
         except llm.LLMUnavailable as e:
             log(f"no free models this run ({e}); offline script bank + auto director", "WARN")
     script, idea = get_script(cfg, history, stats, lp, session, test)
-    script = branding.add_outro(cfg, script, language)  # last ~3 s: the CEO says "Follow @outrichguy"
+    script = branding.add_outro(cfg, script, language)  # last ~4 s: the CEO says "Follow @outrichguy"
     if script.get("laptop"):
         look["laptop"] = script["laptop"]
     vid_id = f"{stamp}-{language}-{slugify(script.get('topic') or script['title'], 28)}"
@@ -67,10 +69,13 @@ def produce_one(cfg, history, stats, language, test, preview=False):
     (work / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")
     (work / "look.json").write_text(json.dumps(look, indent=2), encoding="utf-8")
     try:
-        words, seconds, voice_engine = voice.synthesize(cfg, script, lp, engine.project_dir(slug), allow_edge=not test)
-        vmin, vmax = cfg["video"]["min_seconds"], cfg["video"]["max_seconds"] - 1.5
+        words, _, voice_engine = voice.synthesize(cfg, script, lp, engine.project_dir(slug), allow_edge=not test)
+        # the length gate, before the director, stills and the hours-long render (config_check ties max_seconds to the
+        # render timeout); the mp4 runs ~0.02 s past the composition, the margin keeps qc.check's max_seconds safe
+        seconds = compiler.reel_seconds(cfg, script, words)
+        vmin, vmax = cfg["video"]["min_seconds"], cfg["video"]["max_seconds"] - LENGTH_MARGIN
         if not vmin <= seconds <= vmax:
-            raise RuntimeError(f"voice-over is {seconds:.1f}s (allowed {vmin}-{vmax}s): the script is too {'short' if seconds < vmin else 'long'}")
+            raise RuntimeError(f"the video would be {seconds:.1f}s (allowed {vmin}-{vmax:g}s): the script is too {'short' if seconds < vmin else 'long'}")
         final, report = studio.make(cfg, script, words, look, slug, work, session, preview)
         if preview:
             log(f"Preview ready: {work / 'versions'} (v{report['version']}, score {report['score']:.1f})")

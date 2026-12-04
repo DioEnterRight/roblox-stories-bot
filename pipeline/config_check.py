@@ -7,6 +7,13 @@ import re
 LANGS = ("en", "hi")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
+# The final 1080x1920 render on GitHub's free 4-core runners (Make logs 26 Nov - 4 Dec, 57 renders): ~8 s per frame on
+# the fast machines (AWS us-east-1, Azure southcentralus), 9-15 s on the other Azure ones. The slowest run averaged
+# 15.3 s per frame and its slowest tenth 17.1 s (run 47273986445, timed out at 200 min). The length cap and the render
+# timeout are checked against this worst case, so a Make never runs into its timeout. 30 fps = engine plan.mjs default.
+RENDER_FPS = 30
+WORST_SECONDS_PER_FRAME = 17.5
+
 
 class ConfigError(ValueError):
     pass
@@ -77,7 +84,7 @@ def validate(cfg):
         _num(w, k, lo, hi, "writing")
     _need(w["min_lines"] <= w["max_lines"] and w["min_words"] < w["max_words"], "writing: min must be below max")
     st = cfg.get("studio") or {}
-    for k, lo, hi in (("revise_rounds", 0, 3), ("good_enough", 1, 10), ("max_stills", 4, 20), ("render_timeout_minutes", 20, 230)):
+    for k, lo, hi in (("revise_rounds", 0, 3), ("good_enough", 1, 10), ("max_stills", 4, 20), ("render_timeout_minutes", 20, 330)):
         _num(st, k, lo, hi, "studio")
     f = cfg.get("freellm") or {}
     roles = f.get("roles") or {}
@@ -95,4 +102,16 @@ def validate(cfg):
     vid = cfg.get("video") or {}
     _num(vid, "min_seconds", 5, 60, "video")
     _num(vid, "max_seconds", 15, 89, "video")
+    worst = render_minutes(vid["max_seconds"])
+    _need(
+        worst <= st["render_timeout_minutes"],
+        f"video.max_seconds {vid['max_seconds']} can take {worst:.0f} min to render on a slow runner, more than "
+        f"studio.render_timeout_minutes {st['render_timeout_minutes']}: lower max_seconds (or raise the timeout, and the "
+        "Make job's timeout-minutes in .github/workflows/make-video.yml with it)",
+    )
     return cfg
+
+
+def render_minutes(seconds):
+    """Worst-case minutes for the final render of a video this long (the slowest runner measured)."""
+    return seconds * RENDER_FPS * WORST_SECONDS_PER_FRAME / 60

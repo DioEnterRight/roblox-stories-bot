@@ -22,7 +22,7 @@ and a record scratch on the twist.
 | 5. Director turns the timed voice-over into a shot list (place, spot, framing, move, gags) | director model | FreeLLMAPI |
 | 6. Compiler checks it against the world, solves every camera so he is never cut off or hidden, fixes timing | `compiler.py` | code |
 | 7. Stills of every shot → a vision judge scores them → one revision from its fixes → the better cut wins | judge model | FreeLLMAPI |
-| 8. Final 1080×1920 render (3D on CPU, ~40-70 min), music bed + sound effects, loudness to -14 LUFS, quality gate | engine | free |
+| 8. Final 1080×1920 render (3D on CPU, ~1.5-2.5 h; up to ~5 h on a slow runner), music bed + sound effects, loudness to -14 LUFS, quality gate | engine | free |
 | 9. Queued as a GitHub Release; the Post run publishes it to Instagram (and YouTube) at its slot | `publish.py` | free |
 
 Every role (writer, critic, director, judge) ranks the models that are ready **and rotates them between videos**,

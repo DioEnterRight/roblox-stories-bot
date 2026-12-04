@@ -65,7 +65,7 @@ and Instagram downloads the video from it).
 1. **Actions** tab > **Test free models** > **Run workflow**. Green in ~2 min = your keys work. The log shows which
    models each role will use. Red: the last lines say why (usually a typo in the `FREELLMAPI_KEYS` JSON).
 2. **Actions** > **Make video** > **Run workflow** > keep **Test mode** ticked > language **en** > **Run workflow**.
-   It takes about 40-70 minutes (the 3D render runs on a CPU). When it is green, open the run, scroll down to
+   It takes about 1.5-3 hours (the 3D render runs on a CPU). When it is green, open the run, scroll down to
    **Artifacts**, download **test-video** and watch it. **versions** has the contact sheets the judge looked at.
 3. Same again with language **hi** for the Hindi version.
 
@@ -90,7 +90,7 @@ To post the oldest ready video right now: **Post video** > Run workflow.
 | You want | Change |
 |---|---|
 | Stop everything | `paused: true` |
-| More / fewer posts | `schedule.every_minutes` (180 = 8 a day, 240 = 6, 360 = 4). Keep it ≥ 120: a video takes ~1 h to make |
+| More / fewer posts | `schedule.every_minutes` (180 = 8 a day, 240 = 6, 360 = 4). Keep it ≥ 120: a video takes ~2 h to make |
 | Other times | `schedule.first` |
 | Only English or only Hindi | `schedule.languages: [en]` or `[hi]` |
 | Another voice | `languages.en.edge_voice` / `languages.hi.edge_voice`, speed with `edge_rate` |

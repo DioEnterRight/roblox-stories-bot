@@ -26,7 +26,30 @@ def test_session_critic_differs_from_writer(cfg, monkeypatch):
     for seed in range(12):
         s = llm.Session(cfg, seed)
         assert s.candidates["writer"][0] != s.candidates["critic"][0]
-        assert all("gemini" in m or "vl" in m or "llama-4" in m for m in s.candidates["judge"])
+        assert all("gemini" in m or "vl" in m for m in s.candidates["judge"])
+
+
+# ready ids FreeLLMAPI listed in the 12-04 Make runs (47253294304, 47273986445) + ids of the pinned catalog that routed OK
+DEAD = ["gemini-2.5-flash", "kimi-k2.6", "llama-4-maverick", "llama-4-scout"]  # HTTP 404 / "not in the catalog" / 503 there
+LIVE = ["gemini-2.5-flash-lite", "gpt-oss-120b", "llama-3.3-70b", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.1-flash-lite-preview"]
+
+
+@pytest.mark.parametrize("ready", [DEAD[:1] + LIVE[:3] + DEAD[1:], DEAD + LIVE])
+def test_models_that_404_never_lead_a_role(cfg, monkeypatch, ready):
+    """12-04: writer=['llama-3.3-70b', 'gemini-2.5-flash', 'kimi-k2.6'], judge=['gemini-2.5-flash-lite', 'gemini-2.5-flash',
+    'llama-4-maverick']: dead ids led the lists and the judge ran out of the per-video request budget."""
+    monkeypatch.setenv("FREELLM_BASE_URL", "http://x/v1")
+    monkeypatch.setenv("FREELLM_API_KEY", "k" * 10)
+    monkeypatch.setattr(llm, "ready_models", lambda c: list(ready))
+    monkeypatch.setattr(llm, "month_usage", lambda: {})
+    for seed in range(12):
+        s = llm.Session(cfg, seed)
+        for role in ("writer", "critic", "director"):
+            order = s.candidates[role]
+            preferred = [m for m in order if any(p in m for p in cfg["freellm"]["roles"][role]["prefer"])]
+            assert preferred and not set(preferred) & set(DEAD), (role, order)
+            assert max(order.index(m) for m in preferred) < min(order.index(m) for m in DEAD), (role, order)  # dead = last resort
+        assert s.candidates["judge"] and not set(s.candidates["judge"]) & set(DEAD)
 
 
 def test_a_404_model_is_not_asked_again(cfg, monkeypatch):
@@ -37,7 +60,7 @@ def test_a_404_model_is_not_asked_again(cfg, monkeypatch):
     monkeypatch.setenv("FREELLM_BASE_URL", "http://x/v1")
     monkeypatch.setenv("FREELLM_API_KEY", "k" * 10)
     monkeypatch.setattr(llm, "ready_models", lambda c: ["kimi-k2.6", "deepseek-v3"])
-    monkeypatch.setattr(llm, "month_usage", lambda: {})
+    monkeypatch.setattr(llm, "month_usage", dict)
     monkeypatch.setattr(llm, "_record", lambda routed, usage: None)
     asked = []
 

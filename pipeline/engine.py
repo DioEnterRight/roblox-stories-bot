@@ -6,6 +6,7 @@ renders go to engine/renders/<slug>/.
 """
 
 import json
+import math
 import os
 import re
 import shutil
@@ -15,6 +16,7 @@ import threading
 from PIL import Image, ImageDraw
 
 from .common import ENGINE, PROJECTS, RENDERS, log, run, write_json
+from .config_check import RENDER_FPS, WORST_SECONDS_PER_FRAME
 
 SCRIPTS = ENGINE / "scripts"
 NODE = shutil.which("node") or "node"
@@ -83,8 +85,21 @@ def _stream(cmd, timeout_s):
     return code, "".join(lines)
 
 
-def render_final(slug, timeout_min=150):
-    """The 1080x1920 master with the mixed, loudness-normalised sound. -> (mp4 path, guard warnings)."""
+def frames(slug):
+    """Frames the final render will make: the engine's own rule (core/Reel.tsx: ceil(reel.durationSec * fps))."""
+    reel = json.loads((PROJECTS / slug / "reel.json").read_text(encoding="utf-8"))
+    return max(1, math.ceil(reel["durationSec"] * (reel.get("fps") or RENDER_FPS)))
+
+
+def render_final(slug, timeout_min):
+    """The 1080x1920 master with the mixed, loudness-normalised sound. -> (mp4 path, guard warnings).
+    Refuses up front when the slowest runner could not finish it within timeout_min (never a render that times out)."""
+    n, cap = frames(slug), int(timeout_min * 60 // WORST_SECONDS_PER_FRAME)
+    if n > cap:
+        raise RuntimeError(
+            f"too long to render: {n} frames ({n / RENDER_FPS:.1f}s) can take {n * WORST_SECONDS_PER_FRAME / 60:.0f} min on a slow "
+            f"runner; studio.render_timeout_minutes {timeout_min} allows {cap} frames"
+        )
     conc = str(max(1, min(4, (os.cpu_count() or 2))))
     code, text = _stream([NODE, SCRIPTS / "render.mjs", slug, "--hq", "--concurrency", conc], timeout_min * 60)
     if code != 0:

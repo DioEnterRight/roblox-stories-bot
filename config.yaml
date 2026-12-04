@@ -9,7 +9,8 @@ paused: false
 # ------------------------------------------------------------
 #  SCHEDULE — India time (24 h). One language per video.
 #  The Make run (hourly) keeps the next uploads ready; the Post run (every 30 min) posts each slot at its time.
-#  A video takes ~50-70 min to make on GitHub's free machines, so keep every_minutes >= 120.
+#  A video takes ~2 h to make on GitHub's free machines (the final render: ~8 s per frame on a fast runner, up to
+#  ~17 s on a slow one, so a 36 s video can take ~5.5 h there), so keep every_minutes >= 120.
 # ------------------------------------------------------------
 schedule:
   every_minutes: 180          # one upload every 3 h = 8 a day (240 = 6 a day, 360 = 4, 1440 = 1)
@@ -19,7 +20,7 @@ schedule:
   # phone-activity curve (same model as shorts-bot pipeline/audience.py): US/UK evening = 01:30-10:30 IST -> English;
   # India lunch + 7-11 PM prime time -> Hindi. Our own Instagram stats were all 0 views (12-03), so not data-driven yet.
   language_at: {"01:30": en, "04:30": en, "07:30": en, "10:30": en, "13:30": hi, "16:30": hi, "19:30": hi, "22:30": hi}
-  make_ahead: 3               # keep the next 3 uploads ready (a 40-70 min render + late GitHub crons)
+  make_ahead: 3               # keep the next 3 uploads ready (a ~2 h Make, up to ~5.5 h, + late GitHub crons)
   strict_languages: true      # a slot only ever gets its own language; nothing ready in it = missed slot, never the other language
   make_per_run: 1             # each Make run makes at most this many videos
 
@@ -76,7 +77,7 @@ ideas:
 writing:
   min_lines: 4
   max_lines: 8
-  min_words: 38               # 20-32 seconds of voice
+  min_words: 38               # 20-32 seconds of voice, + the ~4 s outro (the whole video is capped by video.max_seconds)
   max_words: 80
   hashtags_max: 5
   good_enough: 7.5            # critic score (1-10) at which the rewrite is skipped
@@ -89,7 +90,9 @@ studio:
   revise_rounds: 1            # director revisions from the judge's fixes (each costs ~2 min of stills + 2 model calls)
   good_enough: 7.5            # judge score (1-10) at which no revision is made
   max_stills: 12              # stills the judge looks at
-  render_timeout_minutes: 200 # one final render (slow ones took ~165 min); the Make job stops at 240 min
+  # one final render. Must cover video.max_seconds on the slowest runner measured (17.5 s per frame: 36 s = 1080 frames
+  # = 315 min; checked at load) and stay ~30 min under the Make job's timeout-minutes (345, make-video.yml)
+  render_timeout_minutes: 315
 
 # ------------------------------------------------------------
 #  FREE MODELS (FreeLLMAPI, started inside each run from the FREELLMAPI_KEYS secret — see SETUP.md)
@@ -97,21 +100,27 @@ studio:
 #  between videos, so every video is written, directed and judged by a different mix of models.
 # ------------------------------------------------------------
 freellm:
+  # Only ids in the pinned FreeLLMAPI image's catalog (freellmapi.lock) that also answered in our own runs (Make logs,
+  # data/freellm_usage.json, 12-04). Removed: gemini-2.5-flash, kimi-k2(.6) (HTTP 404 "removed upstream" on every call),
+  # llama-4 (maverick: "not in the catalog"; scout: no usable key), gemini-2.5-pro (disabled in the catalog),
+  # deepseek-r1/v3 and qwen3-235b (free routes removed or deprecated there), gemini-2.0-flash, qwen2.5-vl, pixtral (not
+  # in it), gpt-4o (its GitHub provider was removed).
+  # A fragment also matches longer ids: "gemini-3.5-flash" picks gemini-3.5-flash-lite too. Check: Test free models.
   roles:
     writer:
-      prefer: ["gemini-2.5-pro", "deepseek-r1", "deepseek-v3", "qwen3-235b", "kimi-k2", "gpt-oss-120b", "llama-3.3-70b", "gemini-2.5-flash"]
+      prefer: ["gemini-3.5-flash", "gpt-oss-120b", "llama-3.3-70b", "gemini-3-flash-preview", "gemini-2.5-flash-lite"]
       rotate_top: 4
       temperature: 0.95
     critic:
-      prefer: ["gemini-2.5-pro", "deepseek-r1", "qwen3-235b", "gpt-oss-120b", "kimi-k2", "llama-3.3-70b", "gemini-2.5-flash"]
+      prefer: ["gemini-3.5-flash", "gpt-oss-120b", "llama-3.3-70b", "gemini-3-flash-preview", "gemini-2.5-flash-lite"]
       rotate_top: 3
       temperature: 0.3
     director:
-      prefer: ["gemini-2.5-pro", "gemini-2.5-flash", "deepseek-v3", "qwen3-235b", "gpt-oss-120b", "kimi-k2", "llama-3.3-70b"]
+      prefer: ["gemini-3.5-flash", "gemini-3-flash-preview", "gpt-oss-120b", "llama-3.3-70b", "gemini-2.5-flash-lite"]
       rotate_top: 3
       temperature: 0.6
     judge:                    # needs a model that can see images (Gemini through a Google AI Studio key is the usual one)
-      prefer: ["gemini-2.5-flash", "gemini-2.5-pro", "gemini-2.0-flash", "llama-4", "qwen2.5-vl", "pixtral", "gpt-4o"]
+      prefer: ["gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
       rotate_top: 2
       temperature: 0.2
   max_tokens: 8000
@@ -135,9 +144,10 @@ brand:
 # ------------------------------------------------------------
 #  RENDER
 # ------------------------------------------------------------
-video:
+video:                        # the whole video, outro included (checked right after the voice, before any rendering)
   min_seconds: 12
-  max_seconds: 60
+  max_seconds: 36             # 32 s of skit + the 4 s outro. Every extra second costs up to ~9 render minutes on a slow
+                              # runner; above 36 the render no longer fits the timeout (config_check refuses it)
 
 # ------------------------------------------------------------
 #  AI DISCLOSURE (decided from the real content)

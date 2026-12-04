@@ -146,7 +146,7 @@ class Session:
             rc = roles.get(role) or {}
             prefer = rc.get("prefer") or []
             if role == "judge" and not prefer:
-                prefer = ["gemini", "llama-4", "gpt-4o", "vl", "pixtral", "vision"]
+                prefer = ["gemini", "vl", "vision"]  # every Gemini sees images; llama-4 / gpt-4o / pixtral left the catalog
             order = rank(ready, prefer, self.seed + i * 7, int(rc.get("rotate_top", 4)))
             if role == "judge":  # never send images to a model that is not known to see
                 order = [m for m in order if any(p.lower() in m.lower() for p in prefer)]

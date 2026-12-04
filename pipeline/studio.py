@@ -106,7 +106,7 @@ def make(cfg, script, words, look, slug, work, session, preview=False):
         raise RuntimeError(f"engine refused the chosen plan: {problems[:4]}")
     if preview:
         return None, {"version": best["n"], "score": best["score"], "director": best["director"]}
-    master, guards = engine.render_final(slug, int(st.get("render_timeout_minutes", 150)))
+    master, guards = engine.render_final(slug, int(st["render_timeout_minutes"]))
     qa = engine.qa(slug)
     final = work / "final.mp4"
     shutil.copy(master, final)
