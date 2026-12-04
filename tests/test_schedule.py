@@ -47,6 +47,18 @@ def test_to_make_counts_ready_videos(cfg):
     assert schedule.to_make(cfg, [{"language": l} for l in nxt], now) == []  # all make_ahead slots covered
 
 
+def test_a_due_slot_takes_its_ready_video_before_it_covers_a_later_one(cfg):
+    """shorts-bot 12-04: a ready video waiting for its due slot's Post was also counted for a later slot -> no Make"""
+    now = dt.datetime(2026, 11, 26, 4, 35, tzinfo=IST)
+    sid, lang = schedule.due(cfg, set(), now)
+    done = {"2026-11-26 " + t for t in schedule.times(cfg) if t < sid[-5:]} | {"2026-11-25 " + t for t in schedule.times(cfg)}
+    past = [{"status": "published", "slot": s} for s in sorted(done)]
+    ready = [{"status": "queued", "language": l} for _, l in schedule.upcoming(cfg, now, int(cfg["schedule"]["make_ahead"]))]
+    assert schedule.make_list(cfg, {"videos": past + ready}, now) == [lang]  # the due slot takes a ready video
+    assert schedule.make_list(cfg, {"videos": past + ready, "missed_slots": [sid]}, now) == []
+    assert schedule.make_now(cfg, {"videos": past + ready}, now) is True
+
+
 def test_due_window(cfg):
     at = dt.datetime(2026, 11, 26, 4, 40, tzinfo=IST)
     sid, _ = schedule.due(cfg, set(), at)
