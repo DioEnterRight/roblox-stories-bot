@@ -76,7 +76,7 @@ Test mode uses no keys and a hand-written script, so it shows the look and the e
 ## PART 5: Go live
 
 Nothing to do: the **Make video** run starts every hour and makes a video whenever one of the next 2 upload slots has
-none ready; **Post video** runs every 30 minutes and posts each slot at its time. Default: every 3 hours from 01:30
+none ready; **Post video** runs on the slot minutes and posts each slot at its time. Default: every 3 hours from 01:30
 India time (01:30, 04:30, 07:30 ... 22:30), English and Hindi taking turns. The first post goes out 1-3 hours after
 the push (the first videos have to be made first).
 

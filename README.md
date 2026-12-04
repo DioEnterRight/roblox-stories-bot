@@ -42,7 +42,7 @@ data/                    the bot's memory (history, ideas used, model usage, sta
 tools/                   FreeLLMAPI start-up, state saving, YouTube token helper, preview_world.py (dev), ticker.py
                          (stand-in for a stalled GitHub cron: .github/workflows/ticker.yml, see shorts-bot MANUAL_RUNS.md)
 tests/                   `python -m pytest`
-.github/workflows/       Make video (hourly gate), Post video (every 30 min), Clear queue, Test free models, Checks
+.github/workflows/       Make video (hourly gate), Post video (on the slot minutes), Clear queue, Test free models, Checks
 ```
 
 ## Credits and licences

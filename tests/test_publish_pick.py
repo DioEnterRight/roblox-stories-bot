@@ -23,6 +23,9 @@ def test_strict_languages_never_posts_the_other_language(cfg, monkeypatch):
     other = "en" if lang == "hi" else "hi"
     history = {"videos": [{"id": "a", "status": "queued", "language": other, "created": "2026-12-02T01:00"}]}
     cfg["schedule"]["strict_languages"] = True
+    assert publish.pick(cfg, history, now) is None  # the slot just started: the running Make may bring its language
+    assert "missed_slots" not in history and not issues
+    monkeypatch.setattr(publish.schedule, "WAIT_FOR_MAKE", dt.timedelta(0))
     with pytest.raises(SystemExit):
         publish.pick(cfg, history, now)
     assert history["missed_slots"] and issues
