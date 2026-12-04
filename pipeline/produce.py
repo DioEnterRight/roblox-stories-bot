@@ -6,6 +6,7 @@ quality gate -> queued as a GitHub Release.
   python -m pipeline.produce --test --preview      # stop before the slow final render: look at out/<id>/versions/*/sheet.jpg
   python -m pipeline.produce --release             # real run: free models, queued for the Post workflow
 """
+
 import argparse
 import json
 import sys
@@ -21,7 +22,7 @@ def performance_summary(stats, language):
     if len(rows) < 4:
         return "(not enough data yet)"
     rows.sort(key=lambda r: sum(r["views"].values()), reverse=True)
-    fmt = lambda r: f"- {r.get('topic') or r.get('title')}: {sum(r['views'].values())} views"   # noqa: E731
+    fmt = lambda r: f"- {r.get('topic') or r.get('title')}: {sum(r['views'].values())} views"  # noqa: E731
     return "Did best:\n" + "\n".join(fmt(r) for r in rows[:3]) + "\nDid worst:\n" + "\n".join(fmt(r) for r in rows[-3:])
 
 
@@ -56,7 +57,7 @@ def produce_one(cfg, history, stats, language, test, preview=False):
         except llm.LLMUnavailable as e:
             log(f"no free models this run ({e}); offline script bank + auto director", "WARN")
     script, idea = get_script(cfg, history, stats, lp, session, test)
-    script = branding.add_outro(cfg, script, language)   # last ~3 s: the CEO says "Follow @outrichguy"
+    script = branding.add_outro(cfg, script, language)  # last ~3 s: the CEO says "Follow @outrichguy"
     if script.get("laptop"):
         look["laptop"] = script["laptop"]
     vid_id = f"{stamp}-{language}-{slugify(script.get('topic') or script['title'], 28)}"
@@ -79,12 +80,24 @@ def produce_one(cfg, history, stats, language, test, preview=False):
         engine.cleanup(slug)
     caption = f"{script['title']}\n\n{script['description']}\n\n{' '.join(script['hashtags'])}".strip()
     meta = {
-        "id": vid_id, "title": script["title"], "description": script["description"], "hashtags": script["hashtags"],
-        "caption": caption, "duration": round(duration, 2), "language": language, "format": "ceo",
-        "topic": script.get("topic"), "canonical_en": script.get("canonical_en"), "category": script.get("category"),
-        "hook_line": script["lines"][0]["caption"], "look": variety.summary(look), "voice_engine": voice_engine,
-        "models": session.used if session else {}, "critic_score": script.get("critic_score"), "studio": {
-            k: report[k] for k in ("version", "score", "director", "shots", "versions")}, **disclosure(cfg),
+        "id": vid_id,
+        "title": script["title"],
+        "description": script["description"],
+        "hashtags": script["hashtags"],
+        "caption": caption,
+        "duration": round(duration, 2),
+        "language": language,
+        "format": "ceo",
+        "topic": script.get("topic"),
+        "canonical_en": script.get("canonical_en"),
+        "category": script.get("category"),
+        "hook_line": script["lines"][0]["caption"],
+        "look": variety.summary(look),
+        "voice_engine": voice_engine,
+        "models": session.used if session else {},
+        "critic_score": script.get("critic_score"),
+        "studio": {k: report[k] for k in ("version", "score", "director", "shots", "versions")},
+        **disclosure(cfg),
     }
     (work / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
     log(f"Made {vid_id}: {duration:.1f}s, critic {meta['critic_score']}, studio score {report['score']:.1f} ({report['director']} director)")
@@ -109,10 +122,18 @@ def upload_release(tag, files, title, notes, tries=5):
 def queue(history, work, meta, idea):
     tag = f"vid-{meta['id']}"
     upload_release(tag, [work / "final.mp4", work / "meta.json"], meta["title"][:100], meta["caption"][:2000])
-    history["videos"].append({**{k: meta.get(k) for k in ("id", "title", "topic", "canonical_en", "language", "format", "category",
-                                                          "hook_line", "duration", "look", "critic_score")},
-                              "studio_score": meta["studio"]["score"], "tag": tag, "status": "queued",
-                              "created": now_ist().isoformat(timespec="minutes")})
+    history["videos"].append(
+        {
+            **{
+                k: meta.get(k)
+                for k in ("id", "title", "topic", "canonical_en", "language", "format", "category", "hook_line", "duration", "look", "critic_score")
+            },
+            "studio_score": meta["studio"]["score"],
+            "tag": tag,
+            "status": "queued",
+            "created": now_ist().isoformat(timespec="minutes"),
+        }
+    )
     save_history(history)
     led = ideas.load()
     ideas.record(led, idea or {"canonical_en": meta["canonical_en"], "category": meta.get("category")}, meta["language"], meta["id"])
@@ -142,7 +163,7 @@ def main():
     log(f"Videos ready: {len(queued)}. Making: {', '.join(todo)}")
     failed = []
     for language in todo:
-        try:   # one bad video must not cost the others
+        try:  # one bad video must not cost the others
             work, meta, idea = produce_one(cfg, history, stats, language, args.test, args.preview)
             if args.preview:
                 continue

@@ -9,6 +9,7 @@ Modes (config.yaml -> publish.youtube_mode):
 Stats (views, % watched) work in BOTH modes if the YT_* secrets exist: reading your own
 channel's stats is allowed without the audit. Manual uploads are matched by title.
 """
+
 import os
 import time
 
@@ -19,12 +20,19 @@ def _creds():
     if not (env("YT_CLIENT_ID") and env("YT_CLIENT_SECRET") and env("YT_REFRESH_TOKEN")):
         return None
     from google.oauth2.credentials import Credentials
-    return Credentials(None, refresh_token=env("YT_REFRESH_TOKEN"), token_uri="https://oauth2.googleapis.com/token",
-                       client_id=env("YT_CLIENT_ID"), client_secret=env("YT_CLIENT_SECRET"))
+
+    return Credentials(
+        None,
+        refresh_token=env("YT_REFRESH_TOKEN"),
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=env("YT_CLIENT_ID"),
+        client_secret=env("YT_CLIENT_SECRET"),
+    )
 
 
 def _client():
     from googleapiclient.discovery import build
+
     creds = _creds()
     if not creds:
         raise RuntimeError("YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN secrets are missing")
@@ -51,8 +59,9 @@ def channel_state(yt, n=25):
     ch = yt.channels().list(part="id,contentDetails", mine=True).execute()["items"][0]
     pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     items = yt.playlistItems().list(part="snippet", playlistId=pl, maxResults=n).execute().get("items", [])
-    return ch["id"], [{"video_id": it["snippet"]["resourceId"]["videoId"], "title": it["snippet"]["title"],
-                       "published_at": it["snippet"]["publishedAt"]} for it in items]
+    return ch["id"], [
+        {"video_id": it["snippet"]["resourceId"]["videoId"], "title": it["snippet"]["title"], "published_at": it["snippet"]["publishedAt"]} for it in items
+    ]
 
 
 def find_existing(title):
@@ -71,18 +80,20 @@ def upload(video_path, meta, privacy="public"):
     """Returns (video_id, privacyStatus)."""
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
+
     yt = _client()
     body = {
-        "snippet": {"title": shorts_title(meta["title"]),
-                    "description": f"{meta['description']}\n\n{' '.join(meta['hashtags'])}",
-                    "tags": [h.lstrip("#") for h in meta["hashtags"]], "categoryId": "23",
-                    "defaultLanguage": meta.get("language", "en"),
-                    "defaultAudioLanguage": meta.get("language", "en")},
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
-                   "containsSyntheticMedia": bool(meta.get("synthetic_youtube", True))},
+        "snippet": {
+            "title": shorts_title(meta["title"]),
+            "description": f"{meta['description']}\n\n{' '.join(meta['hashtags'])}",
+            "tags": [h.lstrip("#") for h in meta["hashtags"]],
+            "categoryId": "23",
+            "defaultLanguage": meta.get("language", "en"),
+            "defaultAudioLanguage": meta.get("language", "en"),
+        },
+        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(meta.get("synthetic_youtube", True))},
     }
-    req = yt.videos().insert(part="snippet,status", body=body,
-                             media_body=MediaFileUpload(str(video_path), mimetype="video/mp4", resumable=True))
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(str(video_path), mimetype="video/mp4", resumable=True))
     resp, errors = None, 0
     while resp is None:
         try:
@@ -91,7 +102,7 @@ def upload(video_path, meta, privacy="public"):
             if e.resp.status not in (500, 502, 503, 504) or errors >= 4:
                 raise
             errors += 1
-            wait = 2 ** errors
+            wait = 2**errors
             log(f"YouTube upload hiccup ({e.resp.status}), retrying in {wait}s", "WARN")
             time.sleep(wait)
     vid = resp["id"]
@@ -142,23 +153,34 @@ def stats(videos):
     out = {}
     if not ids:
         return out
-    for chunk in [ids[i:i + 50] for i in range(0, len(ids), 50)]:
+    for chunk in [ids[i : i + 50] for i in range(0, len(ids), 50)]:
         for it in yt.videos().list(part="statistics,status", id=",".join(chunk)).execute().get("items", []):
             s = it["statistics"]
-            out[it["id"]] = {"yt_views": int(s.get("viewCount", 0)), "yt_likes": int(s.get("likeCount", 0)),
-                             "yt_comments": int(s.get("commentCount", 0)),
-                             "yt_privacy": it.get("status", {}).get("privacyStatus")}
+            out[it["id"]] = {
+                "yt_views": int(s.get("viewCount", 0)),
+                "yt_likes": int(s.get("likeCount", 0)),
+                "yt_comments": int(s.get("commentCount", 0)),
+                "yt_privacy": it.get("status", {}).get("privacyStatus"),
+            }
     try:
         import datetime as dt
         from googleapiclient.discovery import build
+
         ya = build("youtubeAnalytics", "v2", credentials=_creds(), cache_discovery=False)
-        rep = ya.reports().query(ids="channel==MINE", startDate="2020-01-01",
-                                 endDate=dt.date.today().isoformat(),
-                                 metrics="averageViewPercentage,averageViewDuration,subscribersGained",
-                                 dimensions="video", filters="video==" + ",".join(ids[:200])).execute()
+        rep = (
+            ya.reports()
+            .query(
+                ids="channel==MINE",
+                startDate="2020-01-01",
+                endDate=dt.date.today().isoformat(),
+                metrics="averageViewPercentage,averageViewDuration,subscribersGained",
+                dimensions="video",
+                filters="video==" + ",".join(ids[:200]),
+            )
+            .execute()
+        )
         for row in rep.get("rows", []):
-            out.setdefault(row[0], {}).update({"yt_avg_view_pct": round(row[1], 1),
-                                               "yt_avg_view_sec": row[2], "yt_subs_gained": row[3]})
+            out.setdefault(row[0], {}).update({"yt_avg_view_pct": round(row[1], 1), "yt_avg_view_sec": row[2], "yt_subs_gained": row[3]})
     except Exception as e:  # noqa: BLE001
         log(f"YouTube Analytics skipped: {e}", "WARN")
     return out

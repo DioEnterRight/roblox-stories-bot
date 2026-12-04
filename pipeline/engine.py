@@ -4,6 +4,7 @@ render-time guard warnings, the final render, the motion QA, contact sheets.
 A project lives in engine/remotion/public/projects/<slug>/ (voice.wav, music.wav, words.json, plan.json, reel.json);
 renders go to engine/renders/<slug>/.
 """
+
 import json
 import os
 import re
@@ -26,7 +27,7 @@ def project_dir(slug):
 
 
 def cleanup(slug):
-    if os.environ.get("KEEP_PROJECT"):   # debugging: keep the engine project to re-render stills by hand
+    if os.environ.get("KEEP_PROJECT"):  # debugging: keep the engine project to re-render stills by hand
         return
     shutil.rmtree(PROJECTS / slug, ignore_errors=True)
     shutil.rmtree(RENDERS / slug, ignore_errors=True)
@@ -55,8 +56,7 @@ def stills(slug, seconds, scale=0.5, timeout=1800):
     """Render PNG stills at these seconds. -> (paths, guard warnings from the browser)."""
     secs = ",".join(f"{s:.2f}" for s in seconds)
     shutil.rmtree(RENDERS / slug / "stills", ignore_errors=True)
-    res = run([NODE, SCRIPTS / "render.mjs", slug, "--stills", secs, "--scale", str(scale)], check=False, capture=True, cwd=ENGINE,
-              timeout=timeout)
+    res = run([NODE, SCRIPTS / "render.mjs", slug, "--stills", secs, "--scale", str(scale)], check=False, capture=True, cwd=ENGINE, timeout=timeout)
     text = (res.stdout or "") + (res.stderr or "")
     if res.returncode != 0:
         raise RuntimeError(f"stills render failed: {text[-800:]}")

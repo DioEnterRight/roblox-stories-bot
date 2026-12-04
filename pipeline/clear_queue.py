@@ -1,5 +1,6 @@
 """THROW AWAY READY VIDEOS: marks every queued video as discarded and deletes its release,
 so the bot makes fresh ones next run. Use it when you don't like what's waiting."""
+
 from .common import load_history, log, run, save_history
 
 

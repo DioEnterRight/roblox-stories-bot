@@ -4,6 +4,7 @@ Picked from a per-video seed, steering away from what the last videos used (hist
 two videos in a row never share a main location, mood or music style. Everything here is a plain dict that goes into
 the compiler and is saved in meta.json (so analytics can later tell which looks work).
 """
+
 import random
 
 from .common import locations
@@ -56,7 +57,7 @@ def pick(seed, history, allowed_locations=None):
     moods = {}
     for l in chosen:
         opts = [m for m in locs[l]["moods"] if not (l == main and m in recent_mood)] or locs[l]["moods"]
-        moods[l] = opts[0] if rng.random() < 0.45 else rng.choice(opts)   # the first mood of each place is its best look
+        moods[l] = opts[0] if rng.random() < 0.45 else rng.choice(opts)  # the first mood of each place is its best look
     glasses = rng.choices(["none", "shades", "round"], [7, 2, 1])[0]
     outfit = {"band": rng.choice(SHIRTS), "tie": rng.choice(TIES)}
     if glasses != "none":

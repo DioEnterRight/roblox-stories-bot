@@ -4,6 +4,7 @@ The repo config has no niche: `languages.<lang>.niche` points at that language's
 (.claude/skills/dios-stories/channels/<language>/), whose `<!-- packet:niche -->` block lists the situations the
 jokes come from, one per line. English = the office/startup world; Hindi = the same CEO in Indian everyday life.
 """
+
 import re
 
 from .common import ROOT

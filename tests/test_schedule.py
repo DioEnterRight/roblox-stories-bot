@@ -12,13 +12,13 @@ def test_each_slot_gets_the_language_whose_audience_is_awake(cfg):
     """language_at: English slots while the US/UK audience is up (01:30-10:30 IST), Hindi slots in India's day and
     7-11 PM prime time (13:30-22:30 IST); still 4 + 4 a day, the same every day"""
     by_time = {t: schedule.language_of(cfg, dt.date(2026, 12, 3), t) for t in schedule.times(cfg)}
-    assert by_time == {"01:30": "en", "04:30": "en", "07:30": "en", "10:30": "en",
-                       "13:30": "hi", "16:30": "hi", "19:30": "hi", "22:30": "hi"}
+    assert by_time == {"01:30": "en", "04:30": "en", "07:30": "en", "10:30": "en", "13:30": "hi", "16:30": "hi", "19:30": "hi", "22:30": "hi"}
     assert by_time == {t: schedule.language_of(cfg, dt.date(2026, 12, 4), t) for t in schedule.times(cfg)}
 
 
 def test_languages_alternate_without_a_time_map(cfg):
     import copy
+
     c = copy.deepcopy(cfg)
     c["schedule"].pop("language_at")
     c["schedule"]["languages"] = ["en", "hi"]
@@ -31,6 +31,7 @@ def test_language_at_must_name_real_slots(cfg):
     import copy
 
     import pytest
+
     c = copy.deepcopy(cfg)
     c["schedule"]["language_at"] = {"12:00": "hi"}
     with pytest.raises(ValueError):
@@ -43,7 +44,7 @@ def test_to_make_counts_ready_videos(cfg):
     nxt = [l for _, l in schedule.upcoming(cfg, now, ahead)]
     assert schedule.to_make(cfg, [], now) == nxt[:1]
     assert schedule.to_make(cfg, [{"language": nxt[0]}], now) == nxt[1:2]
-    assert schedule.to_make(cfg, [{"language": l} for l in nxt], now) == []   # all make_ahead slots covered
+    assert schedule.to_make(cfg, [{"language": l} for l in nxt], now) == []  # all make_ahead slots covered
 
 
 def test_due_window(cfg):

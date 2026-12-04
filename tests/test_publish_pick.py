@@ -7,6 +7,7 @@ from pipeline import publish
 
 def _now(cfg):
     from pipeline import schedule
+
     # a moment just after the 04:30 IST slot (Hindi when languages = [en, hi] and 01:30 is English)
     day = dt.datetime(2026, 12, 2, 4, 40, tzinfo=dt.timezone(dt.timedelta(hours=5, minutes=30)))
     hit = schedule.due(cfg, set(), day)
@@ -27,7 +28,7 @@ def test_strict_languages_never_posts_the_other_language(cfg, monkeypatch):
     assert history["missed_slots"] and issues
     cfg["schedule"]["strict_languages"] = False
     history = {"videos": [{"id": "a", "status": "queued", "language": other, "created": "2026-12-02T01:00"}]}
-    assert publish.pick(cfg, history, now)["id"] == "a"   # the old behaviour stays available
+    assert publish.pick(cfg, history, now)["id"] == "a"  # the old behaviour stays available
 
 
 def test_missed_slot_issue_is_named_after_the_slot_day_not_the_run_day(cfg, monkeypatch):

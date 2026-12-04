@@ -5,6 +5,7 @@ data/analytics.json (versioned):
   videos[<id>]: video_id, language, topic, theme, published_at, last_update,
                 views {yt, ig}, views_day7 {yt, ig}, metrics {...all platform numbers...}
 """
+
 import datetime as dt
 
 from . import instagram, youtube
@@ -30,10 +31,21 @@ def save(a):
 
 def _record(a, v):
     rec = a["videos"].setdefault(v["id"], {"video_id": v["id"]})
-    rec.update({"language": v.get("language", "en"), "topic": v.get("topic"), "format": v.get("format", "ceo"),
-                "title": v.get("title"), "category": v.get("category"), "hook_line": v.get("hook_line"), "look": v.get("look"),
-                "critic_score": v.get("critic_score"), "studio_score": v.get("studio_score"),
-                "duration": v.get("duration"), "published_at": v.get("published_at")})
+    rec.update(
+        {
+            "language": v.get("language", "en"),
+            "topic": v.get("topic"),
+            "format": v.get("format", "ceo"),
+            "title": v.get("title"),
+            "category": v.get("category"),
+            "hook_line": v.get("hook_line"),
+            "look": v.get("look"),
+            "critic_score": v.get("critic_score"),
+            "studio_score": v.get("studio_score"),
+            "duration": v.get("duration"),
+            "published_at": v.get("published_at"),
+        }
+    )
     rec.setdefault("metrics", {})
     return rec
 
@@ -49,9 +61,8 @@ def _views(m):
 
 def collect(a, history):
     """Refresh metrics of every published video. Each source fails independently."""
-    cut = now_ist() - dt.timedelta(days=WINDOW_DAYS)   # older videos keep their numbers; refreshing them all would hit API limits
-    published = [v for v in history["videos"] if v.get("status") == "published" and v.get("published_at")
-                 and parse_time(v["published_at"]) >= cut]
+    cut = now_ist() - dt.timedelta(days=WINDOW_DAYS)  # older videos keep their numbers; refreshing them all would hit API limits
+    published = [v for v in history["videos"] if v.get("status") == "published" and v.get("published_at") and parse_time(v["published_at"]) >= cut]
     if not published:
         log("No published videos yet.")
         return

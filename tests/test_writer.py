@@ -42,7 +42,7 @@ def test_validate_spells_acronyms_and_k_numbers_in_devanagari(cfg):
     s = {"title": "t", "lines": [dict(line) for _ in range(5)]}
     assert not any("Latin letters" in p for p in writer.validate(s, lp, cfg["writing"]))
     assert s["lines"][0]["text"] == "मेरा सीईओ बोला एआई से क्यू3 में 50 हज़ार और 2 हज़ार बचेंगे भाई"
-    assert s["lines"][0]["caption"] == line["caption"]   # the screen keeps the Roman words
+    assert s["lines"][0]["caption"] == line["caption"]  # the screen keeps the Roman words
 
 
 def test_only_known_short_forms_become_letter_names(cfg):

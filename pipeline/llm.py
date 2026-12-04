@@ -16,6 +16,7 @@ FREE-TIER SAFETY, in layers:
 
 Check the setup without making a video:  python -m pipeline.llm --check
 """
+
 import base64
 import datetime as dt
 import json
@@ -65,15 +66,18 @@ def _record(routed, usage):
     m["prompt_tokens"] += int(usage.get("prompt_tokens") or 0)
     m["completion_tokens"] += int(usage.get("completion_tokens") or 0)
     m["by_model"][routed] = m["by_model"].get(routed, 0) + 1
-    for old in sorted(data)[:-6]:   # keep six months
+    for old in sorted(data)[:-6]:  # keep six months
         data.pop(old)
     common.write_json(ledger_path(), data)
 
 
 def _http(f, path, body=None, timeout=60):
-    req = urllib.request.Request(f["base_url"] + path, data=json.dumps(body).encode() if body is not None else None,
-                                 method="POST" if body is not None else "GET",
-                                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + f["key"]})
+    req = urllib.request.Request(
+        f["base_url"] + path,
+        data=json.dumps(body).encode() if body is not None else None,
+        method="POST" if body is not None else "GET",
+        headers={"Content-Type": "application/json", "Authorization": "Bearer " + f["key"]},
+    )
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read()), r.headers.get("X-Routed-Via")
 
@@ -126,7 +130,7 @@ class Session:
         self.f = settings(cfg)
         self.seed = int(seed)
         self.used = {}
-        self.gone = set()   # models FreeLLMAPI answered 404 for (not in the catalog / removed upstream): skipped from then on
+        self.gone = set()  # models FreeLLMAPI answered 404 for (not in the catalog / removed upstream): skipped from then on
         if not configured(cfg):
             raise LLMUnavailable("FREELLM_BASE_URL / FREELLM_API_KEY are not set (the 'Start FreeLLMAPI' step did not run)")
         self.budget = Budget(cfg)
@@ -144,7 +148,7 @@ class Session:
             if role == "judge" and not prefer:
                 prefer = ["gemini", "llama-4", "gpt-4o", "vl", "pixtral", "vision"]
             order = rank(ready, prefer, self.seed + i * 7, int(rc.get("rotate_top", 4)))
-            if role == "judge":   # never send images to a model that is not known to see
+            if role == "judge":  # never send images to a model that is not known to see
                 order = [m for m in order if any(p.lower() in m.lower() for p in prefer)]
             self.candidates[role] = order + ([] if role == "judge" else FALLBACK)
         w = self.candidates["writer"][:1]
@@ -158,14 +162,18 @@ class Session:
         temperature = float(rc.get("temperature", 0.7))
         errors = []
         for model in self.candidates.get(role, []):
-            if model in self.gone:   # a 404 will not heal within one video; asking again only burns the request budget
+            if model in self.gone:  # a 404 will not heal within one video; asking again only burns the request budget
                 continue
             jm = json_mode
             i = 0
             while i < attempts:
                 self.budget.spend()
-                body = {"model": model, "messages": messages, "temperature": temperature,
-                        "max_tokens": int(max_tokens or rc.get("max_tokens") or self.f.get("max_tokens", 8000))}
+                body = {
+                    "model": model,
+                    "messages": messages,
+                    "temperature": temperature,
+                    "max_tokens": int(max_tokens or rc.get("max_tokens") or self.f.get("max_tokens", 8000)),
+                }
                 if jm:
                     body["response_format"] = {"type": "json_object"}
                 try:
@@ -183,7 +191,7 @@ class Session:
                 except urllib.error.HTTPError as e:
                     detail = e.read()[:300].decode("utf-8", "replace")
                     if e.code == 400 and jm and "response_format" in detail:
-                        jm = False   # no JSON mode on this route: the prompt still demands JSON
+                        jm = False  # no JSON mode on this route: the prompt still demands JSON
                         continue
                     errors.append(f"{model}: HTTP {e.code} {detail[:120]}")
                     if e.code in (401, 403):
@@ -202,8 +210,12 @@ class Session:
 
     def json(self, role, system, user, images=None, attempts_on_bad_json=2, max_tokens=None):
         """Ask for ONE JSON object; a reply that is not valid JSON is asked again (with the parse error)."""
-        content = user if not images else [{"type": "text", "text": user}] + [
-            {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(p.read_bytes()).decode()}} for p in images]
+        content = (
+            user
+            if not images
+            else [{"type": "text", "text": user}]
+            + [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(p.read_bytes()).decode()}} for p in images]
+        )
         messages = [{"role": "system", "content": system}, {"role": "user", "content": content}]
         last = None
         for k in range(attempts_on_bad_json):
@@ -213,8 +225,10 @@ class Session:
             except (ValueError, json.JSONDecodeError) as e:
                 last = e
                 log(f"{role}: reply was not valid JSON ({str(e)[:100]}), asking again", "WARN")
-                messages = messages + [{"role": "assistant", "content": text[:4000]},
-                                       {"role": "user", "content": f"That was not one valid JSON object ({e}). Reply with ONLY the JSON object."}]
+                messages = messages + [
+                    {"role": "assistant", "content": text[:4000]},
+                    {"role": "user", "content": f"That was not one valid JSON object ({e}). Reply with ONLY the JSON object."},
+                ]
         raise LLMUnavailable(f"{role}: no valid JSON after {attempts_on_bad_json} tries: {last}")
 
 
@@ -242,7 +256,7 @@ def extract_json(text):
         elif c == "}":
             depth -= 1
             if depth == 0:
-                return json.loads(text[start:i + 1])
+                return json.loads(text[start : i + 1])
     raise ValueError("JSON object in the reply is cut off (raise freellm.max_tokens?)")
 
 

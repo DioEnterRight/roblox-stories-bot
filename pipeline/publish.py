@@ -13,6 +13,7 @@ or a re-run never posts the same video twice:
 
 A video leaves the queue (status=published) once every enabled platform reached a final state.
 """
+
 import datetime as dt
 import json
 import os
@@ -38,8 +39,7 @@ def cleanup_old_releases(history, keep_days=14):
 
 def open_issue_once(title, body):
     """Create a GitHub issue unless an open one with the same title exists (no daily spam)."""
-    res = run(["gh", "issue", "list", "--state", "open", "--search", f'"{title}" in:title',
-               "--json", "title"], check=False, capture=True)
+    res = run(["gh", "issue", "list", "--state", "open", "--search", f'"{title}" in:title', "--json", "title"], check=False, capture=True)
     if res.returncode == 0:
         try:
             if any(i.get("title") == title for i in json.loads(res.stdout or "[]")):
@@ -59,10 +59,8 @@ def post_instagram(v, meta, video, cfg, history):
             log(f"Instagram already has this video ({existing}); recording it instead of re-posting")
             v["ig_media_id"], v["ig_state"] = existing, "posted"
             return None
-        url = (f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{v['tag']}/final.mp4"
-               if os.environ.get("GITHUB_REPOSITORY") else None)
-        v["ig_media_id"], v["ig_link"] = instagram.publish(video, meta["caption"], video_url=url,
-                                                           ai_label=meta.get("ai_label_instagram", True))
+        url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{v['tag']}/final.mp4" if os.environ.get("GITHUB_REPOSITORY") else None
+        v["ig_media_id"], v["ig_link"] = instagram.publish(video, meta["caption"], video_url=url, ai_label=meta.get("ai_label_instagram", True))
         v["ig_state"] = "posted"
         return None
     except Exception as e:  # noqa: BLE001
@@ -110,7 +108,7 @@ def post_youtube(v, meta, video, cfg, history):
             log("YouTube not cleared: " + "; ".join(reasons))
             return None
         guard.begin(v)
-        yt_guard.save(guard.led)          # pending marker on disk before the insert call
+        yt_guard.save(guard.led)  # pending marker on disk before the insert call
         try:
             vid, privacy = youtube.upload(video, meta)
         except Exception as e:  # noqa: BLE001
@@ -119,10 +117,12 @@ def post_youtube(v, meta, video, cfg, history):
             if kind in ("upload_limit", "quota"):
                 v["yt_state"] = "skipped_limit"
                 if kind == "upload_limit":
-                    open_issue_once("⛔ YouTube daily upload limit reached: publishing paused",
-                                    f"YouTube answered `uploadLimitExceeded`. Uploads are paused until **{pause['until']}** "
-                                    "(at least 24 h). Nothing is retried or uploaded another way. If this repeats, lower "
-                                    "`publish.youtube_channel_daily_cap` in config.yaml.")
+                    open_issue_once(
+                        "⛔ YouTube daily upload limit reached: publishing paused",
+                        f"YouTube answered `uploadLimitExceeded`. Uploads are paused until **{pause['until']}** "
+                        "(at least 24 h). Nothing is retried or uploaded another way. If this repeats, lower "
+                        "`publish.youtube_channel_daily_cap` in config.yaml.",
+                    )
                 return f"YouTube {kind}: paused until {pause['until']}"
             raise
         guard.success(v, vid)
@@ -132,10 +132,12 @@ def post_youtube(v, meta, video, cfg, history):
             return None
         # Uploading again would only create another locked copy, so this is final. Tell the human once.
         v["yt_state"] = "private"
-        open_issue_once("⚠️ YouTube API uploads are staying private",
-                        f"Video `{vid}` was uploaded but YouTube kept it **{privacy}**. That happens while the "
-                        "Google API audit is not approved. Make it public in YouTube Studio, and set "
-                        "`publish → youtube_mode: manual` in config.yaml until the audit passes.")
+        open_issue_once(
+            "⚠️ YouTube API uploads are staying private",
+            f"Video `{vid}` was uploaded but YouTube kept it **{privacy}**. That happens while the "
+            "Google API audit is not approved. Make it public in YouTube Studio, and set "
+            "`publish → youtube_mode: manual` in config.yaml until the audit passes.",
+        )
         return f"YouTube kept {vid} {privacy} (not public)"
     except Exception as e:  # noqa: BLE001
         max_attempts = int(cfg["publish"].get("youtube_max_attempts", 2))
@@ -155,7 +157,7 @@ def post_youtube(v, meta, video, cfg, history):
 def pick(cfg, history, now, force=False):
     """-> the video to post now, tied to its slot, or None when nothing is due."""
     queued = sorted((v for v in history["videos"] if v.get("status") == "queued"), key=lambda x: x["created"])
-    busy = [v for v in queued if v.get("slot")]          # a slot whose posting failed half-way: finish it first
+    busy = [v for v in queued if v.get("slot")]  # a slot whose posting failed half-way: finish it first
     if busy:
         return busy[0]
     if force:
@@ -174,8 +176,10 @@ def pick(cfg, history, now, force=False):
         history.setdefault("missed_slots", []).append(slot)
         history["missed_slots"] = history["missed_slots"][-30:]
         save_history(history)
-        open_issue_once(f"⚠️ No video ready on {dt.date.fromisoformat(slot[:10]):%d %b}",   # the slot's day (late runs cross midnight)
-                        f"Nothing was ready for the {slot} slot. Check the latest 'Make video' run under the Actions tab.")
+        open_issue_once(
+            f"⚠️ No video ready on {dt.date.fromisoformat(slot[:10]):%d %b}",  # the slot's day (late runs cross midnight)
+            f"Nothing was ready for the {slot} slot. Check the latest 'Make video' run under the Actions tab.",
+        )
         sys.exit(f"No video ready for {slot}.")
     v = same[0]
     v["slot"] = slot

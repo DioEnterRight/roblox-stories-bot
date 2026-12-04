@@ -6,6 +6,7 @@ change to a set or a camera number can be checked by eye before it reaches a rea
   python tools/preview_world.py --only street
 Writes out/preview_world/sheet_<location>.jpg and prints the engine's guard warnings.
 """
+
 import argparse
 import pathlib
 import subprocess
@@ -25,9 +26,11 @@ def fake_words(n_words):
     for i in range(n_words):
         words.append({"w": f"w{i}", "s": round(t, 3), "e": round(t + WORD - 0.05, 3)})
         t += WORD
-    return {"duration": round(t + 0.3, 3), "lines": [{"id": "l1", "speaker": "NARRATOR", "text": " ".join(w["w"] for w in words),
-                                                     "start": words[0]["s"], "end": words[-1]["e"], "words": words}],
-            "words": words}
+    return {
+        "duration": round(t + 0.3, 3),
+        "lines": [{"id": "l1", "speaker": "NARRATOR", "text": " ".join(w["w"] for w in words), "start": words[0]["s"], "end": words[-1]["e"], "words": words}],
+        "words": words,
+    }
 
 
 def main():
@@ -43,7 +46,9 @@ def main():
     for name in names:
         L = locs[name]
         for w in range(len(L["wides"])):
-            shots.append(({"location": name, "spot": next(iter(L["spots"])), "framing": "wide", "wide": L["wides"][w]["name"]}, f"{name} wide:{L['wides'][w]['name']}"))
+            shots.append(
+                ({"location": name, "spot": next(iter(L["spots"])), "framing": "wide", "wide": L["wides"][w]["name"]}, f"{name} wide:{L['wides'][w]['name']}")
+            )
         for spot in L["spots"]:
             for f in framings:
                 shots.append(({"location": name, "spot": spot, "framing": f}, f"{name}/{spot} {f}"))
@@ -63,7 +68,9 @@ def main():
     slug = "_preview_world"
     d = engine.project_dir(slug)
     write_json(d / "words.json", words)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", str(words["duration"]), str(d / "voice.wav")], check=True)
+    subprocess.run(
+        ["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", str(words["duration"]), str(d / "voice.wav")], check=True
+    )
     music.bed("keys", words["duration"], 72, 0, 1, d / "music.wav")
     music.ensure_sfx()
     engine.write_plan(slug, plan)
