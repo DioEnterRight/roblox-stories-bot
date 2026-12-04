@@ -52,3 +52,18 @@ def test_due_window(cfg):
     sid, _ = schedule.due(cfg, set(), at)
     assert sid == "2026-11-26 04:30"
     assert schedule.due(cfg, {sid}, at) is None
+
+
+def test_a_due_slot_waits_for_make_in_its_own_language(cfg):
+    """Post runs on the slot minute: with nothing ready in the slot's language (strict_languages) the slot waits up to
+    WAIT_FOR_MAKE for the running Make (no idle Post run), then the Post run reports the miss"""
+    cfg["schedule"]["strict_languages"] = True
+    day = dt.datetime(2026, 12, 2, 4, 30, tzinfo=IST)
+    sid, lang = schedule.due(cfg, set(), day)
+    other = "en" if lang == "hi" else "hi"
+    history = {"videos": [{"status": "queued", "language": other}]}
+    assert schedule.waiting(cfg, history, sid, lang, day + dt.timedelta(minutes=10))
+    assert not schedule.work_now(cfg, history, day + dt.timedelta(minutes=10))
+    assert schedule.work_now(cfg, history, day + dt.timedelta(minutes=50))  # past the wait: report the missed slot
+    history["videos"].append({"status": "queued", "language": lang})
+    assert schedule.work_now(cfg, history, day + dt.timedelta(minutes=1))  # a ready video posts at once

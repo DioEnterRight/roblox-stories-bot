@@ -8,7 +8,7 @@ paused: false
 
 # ------------------------------------------------------------
 #  SCHEDULE — India time (24 h). One language per video.
-#  The Make run (hourly) keeps the next uploads ready; the Post run (every 30 min) posts each slot at its time.
+#  The Make run (hourly) keeps the next uploads ready; the Post run (on the slot minutes) posts each slot at its time.
 #  A video takes ~2 h to make on GitHub's free machines (the final render: ~8 s per frame on a fast runner, up to
 #  ~17 s on a slow one, so a 36 s video can take ~5.5 h there), so keep every_minutes >= 120.
 # ------------------------------------------------------------

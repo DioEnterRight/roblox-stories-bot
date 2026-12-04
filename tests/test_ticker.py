@@ -24,8 +24,23 @@ class Res:
 
 
 def test_reads_the_cron_minutes_from_the_workflows():
-    assert ticker.minutes("post-video.yml") == [7, 37]
+    assert ticker.minutes("post-video.yml") == [2, 32, 50]
     assert len(ticker.minutes("make-video.yml")) == 1
+
+
+def test_post_cron_follows_the_slots():
+    """each slot gets a cron GRACE before it (the ticker then starts Post on the slot minute while GitHub's cron stalls)
+    and one 0-5 min after it (for when the cron works), so no slot posts late because of the cron times"""
+    from pipeline import schedule
+    from pipeline.common import load_config
+
+    grace = int(ticker.GRACE.total_seconds() // 60)
+    slot_min = sorted({(int(t[3:]) + 30) % 60 for t in schedule.times(load_config())})  # IST = UTC + 5:30
+    crons = ticker.minutes("post-video.yml")
+    need = sorted({(m - grace) % 60 for m in slot_min})
+    assert set(need) <= set(crons), f"post-video.yml cron needs minutes {need} (slots at UTC :{slot_min})"
+    for m in slot_min:
+        assert any((c - m) % 60 <= 5 for c in crons), f"post-video.yml: no cron within 5 min after the :{m:02d} UTC slots"
 
 
 def test_a_cron_it_cannot_stand_in_for_fails_loudly(tmp_path, monkeypatch):
