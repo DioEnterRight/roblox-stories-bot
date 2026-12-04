@@ -25,10 +25,15 @@ def test_missing_niche_file_fails_fast(cfg):
         (("voice", "engine"), "siri"),
         (("publish", "youtube_mode"), "auto"),
         (("writing", "min_words"), 500),
+        (("languages", "hi", "max_words"), 20),
+        (("languages", "hi", "max_words"), 38),
     ],
 )
 def test_bad_values_fail_fast(cfg, path, value):
     bad = copy.deepcopy(cfg)
-    bad[path[0]][path[1]] = value
+    d = bad
+    for k in path[:-1]:
+        d = d[k]
+    d[path[-1]] = value
     with pytest.raises(config_check.ConfigError):
         config_check.validate(bad)

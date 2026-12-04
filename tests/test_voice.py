@@ -1,3 +1,9 @@
+import json
+import shutil
+
+import pytest
+import soundfile as sf
+
 from pipeline import voice
 
 
@@ -50,3 +56,37 @@ def test_clock_times_are_spoken_not_read_as_digits():
     assert hi("at 5:00 am", "en") == "at 5 am"
     assert hi("6:30 and 6:05", "en") == "6 30 and 6 oh 5"
     assert hi("score 99:99", "hi") == "score 99:99"
+
+
+def _words():
+    lines = [
+        {
+            "id": "l1",
+            "speaker": "NARRATOR",
+            "text": "a b",
+            "start": 0.12,
+            "end": 1.0,
+            "words": [{"w": "a", "s": 0.12, "e": 0.5}, {"w": "b", "s": 0.6, "e": 1.0}],
+        },
+        {"id": "l2", "speaker": "NARRATOR", "text": "c", "start": 1.2, "end": 2.2, "words": [{"w": "c", "s": 1.2, "e": 2.2}]},
+    ]
+    return {"duration": 2.4, "lines": lines, "words": [w for l in lines for w in l["words"]]}
+
+
+def test_scale_words_keeps_every_word_in_step_with_the_faster_voice():
+    w = voice.scale_words(_words(), 1.1)
+    assert w["duration"] == round(2.4 / 1.1, 3) and w["lines"][1]["words"][0]["e"] == round(2.2 / 1.1, 3)
+    assert w["words"] == [x for l in w["lines"] for x in l["words"]] and len(w["words"]) == 3
+    assert w["lines"][0]["start"] == round(0.12 / 1.1, 3) and w["lines"][0]["text"] == "a b"
+    assert _words()["duration"] == 2.4  # the original is untouched
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="needs ffmpeg")
+def test_speed_up_shortens_the_voice_file_and_its_timings(tmp_path):
+    t = [i / 48000 for i in range(int(2.4 * 48000))]
+    sf.write(tmp_path / "voice.wav", [0.3 * ((x * 220) % 1 - 0.5) for x in t], 48000)
+    w = voice.speed_up(tmp_path, _words(), 1.1)
+    assert abs(sf.info(str(tmp_path / "voice.wav")).duration - 2.4 / 1.1) < 0.03
+    assert w["duration"] == round(sf.info(str(tmp_path / "voice.wav")).duration, 3)
+    assert json.loads((tmp_path / "words.json").read_text(encoding="utf-8")) == w
+    assert not (tmp_path / "voice_fast.wav").exists()

@@ -45,6 +45,9 @@ def validate(cfg):
         for k in ("name", "prompt", "edge_voice", "kokoro_voice", "tts_lang"):
             _need(isinstance(p.get(k), str) and p[k], f"languages.{l}.{k} is missing")
         _num(p, "words_per_second", 1.5, 4.0, f"languages.{l}")
+        if "max_words" in p:
+            _num(p, "max_words", 30, 200, f"languages.{l}")
+            _need(p["max_words"] > (cfg.get("writing") or {}).get("min_words", 0), f"languages.{l}.max_words must be above writing.min_words")
     for l in s["languages"]:
         _need(l in enabled, f"schedule.languages uses {l!r}, which is not in languages.enabled")
     v = cfg.get("voice") or {}
