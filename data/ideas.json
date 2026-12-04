@@ -450,6 +450,15 @@
       "language": "en",
       "video_id": "20261204-163455-en-product-launch",
       "created": "2026-12-04T18:44+05:30"
+    },
+    {
+      "canonical_en": "Sharma ji's son is my benchmark.",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "When Sharma ji's son got a startup, I was already scaling.",
+      "twist": "My 'users' are the five followers on my mom's Instagram.",
+      "language": "hi",
+      "video_id": "20261204-185919-hi-beating-sharma-ji-s-son-on-w",
+      "created": "2026-12-04T21:28+05:30"
     }
   ],
   "backlog": [
@@ -520,23 +529,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Sharma ji's son is my benchmark.",
-      "category": "being compared with Sharma ji's son on the family WhatsApp group",
-      "hook": "When Sharma ji's son got a startup, I was already scaling.",
-      "setup": "I share my latest user acquisition numbers.",
-      "twist": "My 'users' are the five followers on my mom's Instagram.",
-      "visual_gag": "WhatsApp screenshot with a single heart emoji and a mom's Instagram profile with 5 followers.",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-04T08:09+05:30"
     }
   ]
 }

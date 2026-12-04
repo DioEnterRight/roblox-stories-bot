@@ -1561,6 +1561,33 @@
       "tag": "vid-20261204-163455-en-product-launch",
       "status": "queued",
       "created": "2026-12-04T18:44+05:30"
+    },
+    {
+      "id": "20261204-185919-hi-beating-sharma-ji-s-son-on-w",
+      "title": "Sharma Ji vs The CEO 📈",
+      "topic": "Beating Sharma ji's son on WhatsApp",
+      "canonical_en": "Sharma ji's son is my benchmark.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "Jab Sharma ji ke bete ka startup shuru hua, main pehle se global scale par tha.",
+      "duration": 33.6,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261204-185919-hi-beating-sharma-ji-s-son-on-w",
+      "status": "queued",
+      "created": "2026-12-04T21:28+05:30"
     }
   ],
   "missed_slots": [
