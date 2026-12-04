@@ -459,6 +459,15 @@
       "language": "hi",
       "video_id": "20261204-185919-hi-beating-sharma-ji-s-son-on-w",
       "created": "2026-12-04T21:28+05:30"
+    },
+    {
+      "canonical_en": "He boasts about running rigorous multi-round candidate interviews, but he is interviewing his own mirror reflection.",
+      "category": "team and hiring",
+      "hook": "My talent acquisition filter is brutal; only the top 0.1% survive round four.",
+      "twist": "He is standing in front of a bathroom mirror interrogating his reflection.",
+      "language": "en",
+      "video_id": "20261204-213127-en-hiring-process",
+      "created": "2026-12-04T23:36+05:30"
     }
   ],
   "backlog": [
@@ -529,6 +538,108 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "He boasts about attending an exclusive executive breakfast summit, but he snuck into a hotel lobby for free continental muffins.",
+      "category": "networking events",
+      "hook": "High-net-worth networking requires showing up where the industry movers and shakers eat.",
+      "setup": "Attending a private VIP breakfast meeting with top regional founders.",
+      "twist": "He is filling a briefcase with free croissants at a hotel lobby buffet.",
+      "visual_gag": "Popping open a leather briefcase stuffed to the brim with loose mini muffins and orange juice boxes.",
+      "scores": {
+        "funny": 9,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
+      "category": "rent and the landlord",
+      "hook": "Real estate is all about leverage, so today I called a strategic valuation meeting with my lead property partner.",
+      "setup": "Renegotiating high-stakes corporate lease terms with senior property management.",
+      "twist": "His landlord is loudly hammering on his bedroom door demanding cash.",
+      "visual_gag": "A landlord's eye peering through the door mail slot while he hides behind a couch holding a clipboard.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He claims he gave an executive presentation to tough stakeholders, but his mom was throwing a trash bag at him.",
+      "category": "family asking about the job",
+      "hook": "Managing high-pressure stakeholder pushback requires clear boundary control and poise.",
+      "setup": "Handling aggressive Q&A from critical early-stage key advisors.",
+      "twist": "His mom opens his bedroom door and tosses a trash bag at his feet.",
+      "visual_gag": "He holds a black trash bag like a corporate trophy while clicking through slides projected on his wardrobe.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He claims he took a mandatory executive unplugged retreat, but he accidentally locked himself out of his apartment in a bathrobe.",
+      "category": "vacation and leave",
+      "hook": "True CEOs know when to trigger an unannounced offline sabbatical to reset mental bandwidth.",
+      "setup": "Taking an intentional 8-hour digital detox in an open-air environment.",
+      "twist": "He got locked out in the building hallway in a suit jacket and boxers.",
+      "visual_gag": "Sitting cross-legged on a hallway welcome mat taking notes on a paper napkin while a neighbor stares.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 9,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He boasts about using a strict polyphasic sleep routine, but he's just passing out from exhaustion on his keyboard.",
+      "category": "productivity hacks",
+      "hook": "Eight hours of sleep is a legacy mindset; I run on six micro-charged 20-minute power cycles.",
+      "setup": "Optimizing human biology to maximize work output across a 24-hour cycle.",
+      "twist": "He is simply fainting onto his desk from severe sleep deprivation.",
+      "visual_gag": "He lifts his head from the desk revealing a key print stamped across his forehead in red ink.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He claims Q3 digital infrastructure costs dropped by 100%, but his Wi-Fi was cut off for non-payment.",
+      "category": "quarterly results",
+      "hook": "In Q3, I aggressively slashed cloud infrastructure overhead to zero without compromising output.",
+      "setup": "Demonstrating radical cost-efficiency in server management and bandwidth utilization.",
+      "twist": "His internet was shut off for non-payment, forcing him offline.",
+      "visual_gag": "Dressed in a full tuxedo suit while playing the Chrome offline dinosaur game with intense focus.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
     }
   ]
 }
