@@ -24,7 +24,7 @@ def test_secrets_only_reach_the_steps_that_need_them():
             assert "secrets." not in yaml.safe_dump(job.get("env", {})), f"{f.name}: secrets in job-level env"
             for step in job.get("steps", []):
                 env = yaml.safe_dump(step.get("env", {}))
-                if "FREELLMAPI_KEYS" in env:   # FreeLLMAPI itself, or the video step (its Google key = the Gemini voice)
+                if "FREELLMAPI_KEYS" in env:  # FreeLLMAPI itself, or the video step (its Google key = the Gemini voice)
                     run = step.get("run", "")
                     assert "start_freellmapi" in run or "pipeline.produce" in run, f.name
 

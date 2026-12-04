@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT))
 @pytest.fixture
 def cfg():
     from pipeline.common import load_config
+
     return load_config()
 
 

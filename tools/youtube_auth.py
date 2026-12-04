@@ -6,6 +6,7 @@
 A browser opens, you pick your YouTube channel, and it prints three values.
 Put them in GitHub secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 """
+
 import json
 import sys
 

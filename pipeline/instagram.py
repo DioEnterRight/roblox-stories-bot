@@ -4,6 +4,7 @@ Needs two GitHub secrets:
   IG_USER_ID     your Instagram professional account ID
   IG_PAGE_TOKEN  long-lived Facebook Page access token (does not expire)
 """
+
 import os
 import time
 
@@ -24,11 +25,13 @@ def _check(r, what):
         msg = str(data)
         hint = ""
         if "Cannot call API for app" in msg or "on behalf of user" in msg:
-            hint = ("\nHINT: Your Meta app can't act for your account yet. Fix (one time):\n"
-                    "  1. developers.facebook.com -> your app -> top bar: switch App Mode to LIVE\n"
-                    "     (needs the Privacy Policy URL filled in under App settings -> Basic -> use your policy page).\n"
-                    "  2. App roles -> Roles: make sure your Facebook account is listed (Administrator).\n"
-                    "  3. Re-generate IG_PAGE_TOKEN (Graph API Explorer -> me/accounts) and update the secret.")
+            hint = (
+                "\nHINT: Your Meta app can't act for your account yet. Fix (one time):\n"
+                "  1. developers.facebook.com -> your app -> top bar: switch App Mode to LIVE\n"
+                "     (needs the Privacy Policy URL filled in under App settings -> Basic -> use your policy page).\n"
+                "  2. App roles -> Roles: make sure your Facebook account is listed (Administrator).\n"
+                "  3. Re-generate IG_PAGE_TOKEN (Graph API Explorer -> me/accounts) and update the secret."
+            )
         elif "does not exist" in msg or "nonexisting field" in msg or "Unsupported" in msg:
             hint = "\nHINT: Check IG_USER_ID is your Instagram account id (from PAGE_ID?fields=instagram_business_account)."
         elif "expired" in msg or "session has been invalidated" in msg or r.status_code == 190:
@@ -41,20 +44,56 @@ def _ig_copy(video_path):
     """Re-encode to the exact format Instagram likes (1080x1920, 30fps, H.264 High, AAC 48k, faststart).
     Rules out 'bad video file' as the reason for ProcessingFailedError."""
     out = video_path.with_name("ig.mp4")
-    run(["ffmpeg", "-y", "-v", "error", "-i", video_path,
-         "-vf", "scale=1080:1920:flags=lanczos,setsar=1", "-r", "30",
-         "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-crf", "20",
-         "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-g", "60",
-         "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
-         "-movflags", "+faststart", out])
+    run(
+        [
+            "ffmpeg",
+            "-y",
+            "-v",
+            "error",
+            "-i",
+            video_path,
+            "-vf",
+            "scale=1080:1920:flags=lanczos,setsar=1",
+            "-r",
+            "30",
+            "-c:v",
+            "libx264",
+            "-profile:v",
+            "high",
+            "-level",
+            "4.1",
+            "-preset",
+            "veryfast",
+            "-crf",
+            "20",
+            "-maxrate",
+            "8M",
+            "-bufsize",
+            "16M",
+            "-pix_fmt",
+            "yuv420p",
+            "-g",
+            "60",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "128k",
+            "-ar",
+            "48000",
+            "-ac",
+            "2",
+            "-movflags",
+            "+faststart",
+            out,
+        ]
+    )
     log(f"Instagram copy: {out.stat().st_size / 1e6:.1f} MB")
     return out
 
 
 def _container(ig_id, token, caption, extra, ai_label=True):
     # is_ai_generated: official self-disclosure flag of the Content Publishing API (changelog 22 Jun 2026)
-    params = {"media_type": "REELS", "caption": caption[:2150], "share_to_feed": "true",
-              "access_token": token, **extra}
+    params = {"media_type": "REELS", "caption": caption[:2150], "share_to_feed": "true", "access_token": token, **extra}
     if ai_label:
         params["is_ai_generated"] = "true"
     r = requests.post(f"{GRAPH}/{ig_id}/media", data=params, timeout=60)
@@ -68,10 +107,12 @@ def _upload_file(ig_id, token, caption, path, ai_label=True):
     cid = _container(ig_id, token, caption, {"upload_type": "resumable"}, ai_label)
     size = os.path.getsize(path)
     with open(path, "rb") as f:
-        r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}",
-                          headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
-                                   "Content-Type": "application/octet-stream"},
-                          data=f.read(), timeout=600)
+        r = requests.post(
+            f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}",
+            headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"},
+            data=f.read(),
+            timeout=600,
+        )
     log(f"Instagram upload reply: HTTP {r.status_code} {r.text[:300]}")
     up = _check(r, "upload")
     if not up.get("success", True):
@@ -100,6 +141,7 @@ def _branch_public_url(path):
     import subprocess
     import tempfile
     from pathlib import Path
+
     repo = env("GITHUB_REPOSITORY")
     tok = env("GH_TOKEN")
     if not repo or not tok:
@@ -109,8 +151,14 @@ def _branch_public_url(path):
     shutil.copy(path, d / name)
 
     def git(*a):
-        subprocess.run(["git", "-c", "user.name=dio-stories-bot", "-c", "user.email=dio-stories-bot@users.noreply.github.com",
-                        *a], cwd=d, check=True, capture_output=True, text=True)
+        subprocess.run(
+            ["git", "-c", "user.name=dio-stories-bot", "-c", "user.email=dio-stories-bot@users.noreply.github.com", *a],
+            cwd=d,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+
     try:
         git("init", "-q", "-b", "media")
         git("add", name)
@@ -126,17 +174,22 @@ def _branch_public_url(path):
             log(f"Instagram media link ready: {url}")
             return url
         time.sleep(5)
-    raise RuntimeError(f"media link answers HTTP {code}. If 404: your repo is PRIVATE - make it Public "
-                       "(Settings -> General -> bottom -> Change visibility) so Instagram can download the video.")
+    raise RuntimeError(
+        f"media link answers HTTP {code}. If 404: your repo is PRIVATE - make it Public "
+        "(Settings -> General -> bottom -> Change visibility) so Instagram can download the video."
+    )
 
 
 def _temp_public_url(path):
     """Park the video on a free temporary public host (auto-deletes) so Instagram can fetch it.
     Needed because Meta's resumable upload only works for 'Facebook Login for Business' apps."""
     with open(path, "rb") as f:
-        r = requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
-                          data={"reqtype": "fileupload", "time": "12h"},
-                          files={"fileToUpload": ("reel.mp4", f, "video/mp4")}, timeout=300)
+        r = requests.post(
+            "https://litterbox.catbox.moe/resources/internals/api.php",
+            data={"reqtype": "fileupload", "time": "12h"},
+            files={"fileToUpload": ("reel.mp4", f, "video/mp4")},
+            timeout=300,
+        )
     url = r.text.strip()
     if r.status_code != 200 or not url.startswith("https://"):
         raise RuntimeError(f"temporary host refused the file: HTTP {r.status_code} {url[:200]}")
@@ -159,15 +212,13 @@ def notify_manual(meta, tag):
 {meta.get('caption', '')}
 ```
 """
-    run(["gh", "issue", "create", "--title", f"📱 Post to Instagram: {meta['title'][:60]}", "--body", body],
-        check=False)
+    run(["gh", "issue", "create", "--title", f"📱 Post to Instagram: {meta['title'][:60]}", "--body", body], check=False)
 
 
 def _wait(token, cid):
     for _ in range(40):
         time.sleep(15)
-        st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token},
-                                 timeout=60), "status")
+        st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60), "status")
         code = st.get("status_code")
         log(f"Instagram processing: {code} {st.get('status', '')}")
         if code == "FINISHED":
@@ -181,8 +232,7 @@ def find_existing(caption):
     """Guard against double posts when saved state was lost: is this caption already among recent posts?"""
     try:
         ig_id, token = env("IG_USER_ID", required=True), env("IG_PAGE_TOKEN", required=True)
-        r = requests.get(f"{GRAPH}/{ig_id}/media", params={"fields": "id,caption", "limit": 10,
-                                                           "access_token": token}, timeout=60)
+        r = requests.get(f"{GRAPH}/{ig_id}/media", params={"fields": "id,caption", "limit": 10, "access_token": token}, timeout=60)
         target = norm_text(caption)[:120]
         for m in _check(r, "recent media").get("data", []):
             if target and norm_text(m.get("caption", ""))[:120] == target:
@@ -205,8 +255,7 @@ def publish(video_path, caption, video_url=None, ai_label=True):
     # Way A: video parked on a 'media' branch of this repo (direct link; repo must be PUBLIC)
     attempts.append(("repo media link", lambda: _upload_url(ig_id, token, caption, _branch_public_url(ig_file), ai_label)))
     # Way A2: temporary public host
-    attempts.append(("temporary public link",
-                     lambda: _upload_url(ig_id, token, caption, _temp_public_url(ig_file), ai_label)))
+    attempts.append(("temporary public link", lambda: _upload_url(ig_id, token, caption, _temp_public_url(ig_file), ai_label)))
     # Way B: the GitHub release link (works only when the repo is public)
     if video_url:
         attempts.append(("GitHub release link", lambda: _upload_url(ig_id, token, caption, video_url, ai_label)))
@@ -229,13 +278,10 @@ def publish(video_path, caption, video_url=None, ai_label=True):
     if not cid:
         raise RuntimeError("all Instagram ways failed ->\n  " + "\n  ".join(errs))
 
-    media_id = _check(requests.post(f"{GRAPH}/{ig_id}/media_publish",
-                                    data={"creation_id": cid, "access_token": token}, timeout=60),
-                      "publish")["id"]
+    media_id = _check(requests.post(f"{GRAPH}/{ig_id}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60), "publish")["id"]
     link = ""
     try:
-        link = _check(requests.get(f"{GRAPH}/{media_id}", params={"fields": "permalink", "access_token": token},
-                                   timeout=60), "permalink").get("permalink", "")
+        link = _check(requests.get(f"{GRAPH}/{media_id}", params={"fields": "permalink", "access_token": token}, timeout=60), "permalink").get("permalink", "")
     except RuntimeError:
         pass
     log(f"Instagram published: {media_id} {link}")
@@ -249,8 +295,7 @@ def insights(media_id):
     token = env("IG_PAGE_TOKEN", required=True)
 
     def ask(metrics):
-        r = requests.get(f"{GRAPH}/{media_id}/insights",
-                         params={"metric": ",".join(metrics), "access_token": token}, timeout=60)
+        r = requests.get(f"{GRAPH}/{media_id}/insights", params={"metric": ",".join(metrics), "access_token": token}, timeout=60)
         data = r.json()
         if "error" in data:
             raise RuntimeError(data["error"].get("message", "insights error"))
@@ -265,8 +310,14 @@ def insights(media_id):
                 raw.update(ask([m]))
             except RuntimeError:
                 pass
-        if not raw:   # the token may read no metric at all: say so (analytics logs it), never store a row of zeros
+        if not raw:  # the token may read no metric at all: say so (analytics logs it), never store a row of zeros
             raise RuntimeError(f"no Instagram metric readable: {first}") from None
-    return {"ig_views": raw.get("views", 0), "ig_reach": raw.get("reach", 0), "ig_likes": raw.get("likes", 0),
-            "ig_comments": raw.get("comments", 0), "ig_shares": raw.get("shares", 0),
-            "ig_saves": raw.get("saved", 0), "ig_avg_watch_ms": raw.get("ig_reels_avg_watch_time", 0)}
+    return {
+        "ig_views": raw.get("views", 0),
+        "ig_reach": raw.get("reach", 0),
+        "ig_likes": raw.get("likes", 0),
+        "ig_comments": raw.get("comments", 0),
+        "ig_shares": raw.get("shares", 0),
+        "ig_saves": raw.get("saved", 0),
+        "ig_avg_watch_ms": raw.get("ig_reels_avg_watch_time", 0),
+    }

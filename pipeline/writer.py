@@ -4,6 +4,7 @@ it scores under `writing.good_enough` -> the better draft wins (numbers, not opi
 When no free model can be reached, the script comes from the offline bank (prompts/bank_<lang>.json): hand-written
 skits, each used once, so the channel keeps posting through an outage without ever repeating itself.
 """
+
 import json
 import re
 
@@ -15,8 +16,10 @@ DEVANAGARI = re.compile(r"[ऀ-ॿ]")
 # English letter names as Indians say them: CEO -> सीईओ, AI -> एआई, KPI -> केपीआई
 LETTERS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "ए बी सी डी ई एफ़ जी एच आई जे के एल एम एन ओ पी क्यू आर एस टी यू वी डब्लू एक्स वाई ज़ेड".split()))
 # short forms Indians SAY letter by letter (an all-caps English word like NO / WAIT / BOSS is not one: it gets a redraft)
-ACRONYMS = set("""CEO CFO CTO COO MD VP HR IT AI KPI EMI UPI GST ATM OK TV AC PG PF CA MBA IIT IIM IAS IPS UPSC SBI RBI PM CM
-    USA UK EV GDP NRI SUV ID PR CV OTP QR SMS DM USB LED""".split())
+ACRONYMS = set(
+    """CEO CFO CTO COO MD VP HR IT AI KPI EMI UPI GST ATM OK TV AC PG PF CA MBA IIT IIM IAS IPS UPSC SBI RBI PM CM
+    USA UK EV GDP NRI SUV ID PR CV OTP QR SMS DM USB LED""".split()
+)
 # number suffixes free models write in Hindi lines: 50k, 10L, 5Cr, 3M, 2B (a digit right after, as in 2k25, is left alone)
 SUFFIX = [(r"[kK]", "हज़ार"), (r"(?:L|[Ll]akh|[Ll]ac)", "लाख"), (r"(?:Cr|cr|[Cc]rore)", "करोड़"), (r"(?:M|mn)", "मिलियन"), (r"(?:B|bn)", "बिलियन")]
 
@@ -26,8 +29,11 @@ def devanagari_leftovers(text):
     CEO / AI / Q3 / 5G -> letter names. Real English words (and all-caps ones like NO) stay, so the writer redrafts them."""
     for pat, word in SUFFIX:
         text = re.sub(rf"(?<=\d)\s?{pat}(?![A-Za-z0-9])", " " + word, text)
-    return re.sub(r"(?<![A-Za-z])[A-Z]{1,5}(?![A-Za-z])",
-                  lambda m: "".join(LETTERS[c] for c in m.group()) if m.group() in ACRONYMS or len(m.group()) == 1 else m.group(), text)
+    return re.sub(
+        r"(?<![A-Za-z])[A-Z]{1,5}(?![A-Za-z])",
+        lambda m: "".join(LETTERS[c] for c in m.group()) if m.group() in ACRONYMS or len(m.group()) == 1 else m.group(),
+        text,
+    )
 
 
 def _scores_overall(res):
@@ -58,8 +64,10 @@ def validate(script, lp, wcfg):
                 problems.append(f"line {i + 1} has no Devanagari: write the whole voice line in Devanagari")
             latin = sorted(set(re.findall(r"[A-Za-z][A-Za-z']*", l["text"])))
             if latin:
-                problems.append(f"line {i + 1} voice text has Latin letters {latin}: write English words in Devanagari the way "
-                                "Indians say them (बॉस, मीटिंग, सीईओ) — Latin words get spelled out by the Hindi voice")
+                problems.append(
+                    f"line {i + 1} voice text has Latin letters {latin}: write English words in Devanagari the way "
+                    "Indians say them (बॉस, मीटिंग, सीईओ) — Latin words get spelled out by the Hindi voice"
+                )
             cap = latin_only(l.get("caption", ""))
             if not cap:
                 problems.append(f"line {i + 1} has no Roman caption")
@@ -98,11 +106,20 @@ def _ask(session, system, user):
 def write(cfg, session, idea, lp, performance):
     wcfg = cfg["writing"]
     rules = (PROMPTS / lp["prompt"]).read_text(encoding="utf-8")
-    base = fill(prompt("script.md"), format=prompt("format.md"), idea=json.dumps({k: v for k, v in idea.items() if not k.startswith("_")},
-                                                                                  ensure_ascii=False, indent=1),
-                language_rules=rules, min_words=wcfg["min_words"], max_words=wcfg["max_words"], min_lines=wcfg["min_lines"],
-                max_lines=wcfg["max_lines"], wps=lp["words_per_second"], personas=", ".join(PERSONAS),
-                title_rule="catchy title, see the language rules", caption_rule="see the language rules")
+    base = fill(
+        prompt("script.md"),
+        format=prompt("format.md"),
+        idea=json.dumps({k: v for k, v in idea.items() if not k.startswith("_")}, ensure_ascii=False, indent=1),
+        language_rules=rules,
+        min_words=wcfg["min_words"],
+        max_words=wcfg["max_words"],
+        min_lines=wcfg["min_lines"],
+        max_lines=wcfg["max_lines"],
+        wps=lp["words_per_second"],
+        personas=", ".join(PERSONAS),
+        title_rule="catchy title, see the language rules",
+        caption_rule="see the language rules",
+    )
     system = "You write deadpan comedy skits. Reply with JSON only."
     draft, problems = None, []
     for attempt in range(1, 3):
@@ -125,8 +142,10 @@ def write(cfg, session, idea, lp, performance):
         if not review or score >= float(wcfg.get("good_enough", 7.5)) or rnd == int(wcfg.get("rewrite_rounds", 1)):
             break
         fixes = review.get("fixes") or []
-        ask = (base + "\n\nAn editor reviewed this draft:\n" + json.dumps(best, ensure_ascii=False) + "\n\nApply these fixes "
-               "(keep what works, make the twist land harder):\n- " + "\n- ".join(map(str, fixes[:5])))
+        ask = (
+            base + "\n\nAn editor reviewed this draft:\n" + json.dumps(best, ensure_ascii=False) + "\n\nApply these fixes "
+            "(keep what works, make the twist land harder):\n- " + "\n- ".join(map(str, fixes[:5]))
+        )
         try:
             draft = _ask(session, system, ask)
         except Exception as e:  # noqa: BLE001 - keep the first draft
@@ -146,8 +165,11 @@ def critic(cfg, session, script, lp):
     """-> {"scores": {...}, "fixes": [...]} or None when no critic model answers."""
     text = json.dumps({k: script[k] for k in ("title", "punch_line", "lines")}, ensure_ascii=False, indent=1)
     try:
-        return session.json("critic", "You are a strict comedy editor. Reply with JSON only.",
-                            fill(prompt("critic.md"), format=prompt("format.md"), language_name=lp["name"], script=text))
+        return session.json(
+            "critic",
+            "You are a strict comedy editor. Reply with JSON only.",
+            fill(prompt("critic.md"), format=prompt("format.md"), language_name=lp["name"], script=text),
+        )
     except Exception as e:  # noqa: BLE001 - a missing critic never stops a video
         log(f"critic skipped ({str(e)[:160]})", "WARN")
         return None

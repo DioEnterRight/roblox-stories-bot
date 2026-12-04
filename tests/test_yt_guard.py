@@ -1,4 +1,5 @@
 """YouTube safety controller: rolling cap, uploadLimitExceeded pause (no retry), quota pause, cross-repo reconciliation."""
+
 import datetime as dt
 import json
 
@@ -65,6 +66,7 @@ def test_upload_limit_is_never_retried(cfg, state, monkeypatch):
     def boom(video, meta):
         calls["upload"] += 1
         raise LimitError()
+
     monkeypatch.setattr(publish.youtube, "upload", boom)
     hist = {"videos": [{"id": f"v{i}", "tag": "t", "title": f"Video {i}"} for i in range(4)]}
     meta = {"title": "Video 0", "description": "", "hashtags": []}

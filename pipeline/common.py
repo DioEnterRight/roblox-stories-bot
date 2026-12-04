@@ -1,4 +1,5 @@
 """Shared helpers: paths, config, logging (secrets redacted), atomic state files, shell calls, small text utils."""
+
 import datetime as dt
 import hashlib
 import json
@@ -26,8 +27,18 @@ HISTORY = DATA / "history.json"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 HISTORY_VERSION = 2
 
-SECRET_ENV = ("FREELLM_API_KEY", "FREELLMAPI_KEYS", "GEMINI_API_KEY", "IG_PAGE_TOKEN", "IG_USER_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
-              "YT_CLIENT_ID", "GH_TOKEN", "GITHUB_TOKEN")
+SECRET_ENV = (
+    "FREELLM_API_KEY",
+    "FREELLMAPI_KEYS",
+    "GEMINI_API_KEY",
+    "IG_PAGE_TOKEN",
+    "IG_USER_ID",
+    "YT_CLIENT_SECRET",
+    "YT_REFRESH_TOKEN",
+    "YT_CLIENT_ID",
+    "GH_TOKEN",
+    "GITHUB_TOKEN",
+)
 
 
 def redact(text):
@@ -46,6 +57,7 @@ def log(msg, level="INFO"):
 
 def load_config():
     from . import config_check
+
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
     config_check.validate(cfg)
     return cfg

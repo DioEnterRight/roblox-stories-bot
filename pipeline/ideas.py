@@ -4,6 +4,7 @@ Repeats are caught locally (no model call) by comparing every idea's plain-Engli
 so a Hindi idea is compared with English ones): score = max(content-word overlap, character-trigram cosine).
 data/ideas.json keeps every idea ever used, so the channel never tells the same joke twice.
 """
+
 import datetime as dt
 import math
 import re
@@ -16,14 +17,34 @@ PATH = DATA / "ideas.json"
 VERSION = 1
 BACKLOG_DAYS, BACKLOG_MAX = 10, 40
 
-STOP = set("""a an the of to in on for at by with from into about over under is are was were be been being am do does did
+STOP = set(
+    """a an the of to in on for at by with from into about over under is are was were be been being am do does did
 have has had it its this that these those there here what why how when where which who you your we our us i me my he
 she they them their his her him can could would should will may might must if then than so very really just even not no
-and or but as up down out off again more most some any all each every one get gets got make makes made like his own""".split())
-SYNONYMS = {"meetings": "meeting", "boss": "ceo", "founder": "ceo", "company": "startup", "business": "startup",
-            "employees": "employee", "staff": "employee", "team": "employee", "salary": "money", "income": "money",
-            "investors": "investor", "funding": "investor", "office": "office", "cafe": "coffee", "chai": "coffee",
-            "mom": "mother", "mummy": "mother", "parents": "mother", "linkedin": "social", "post": "social"}
+and or but as up down out off again more most some any all each every one get gets got make makes made like his own""".split()
+)
+SYNONYMS = {
+    "meetings": "meeting",
+    "boss": "ceo",
+    "founder": "ceo",
+    "company": "startup",
+    "business": "startup",
+    "employees": "employee",
+    "staff": "employee",
+    "team": "employee",
+    "salary": "money",
+    "income": "money",
+    "investors": "investor",
+    "funding": "investor",
+    "office": "office",
+    "cafe": "coffee",
+    "chai": "coffee",
+    "mom": "mother",
+    "mummy": "mother",
+    "parents": "mother",
+    "linkedin": "social",
+    "post": "social",
+}
 
 
 def _stem(w):
@@ -45,7 +66,7 @@ def content_words(text):
 
 def _trigrams(text):
     t = f"  {' '.join(sorted(content_words(text)))}  "
-    return Counter(t[i:i + 3] for i in range(len(t) - 2))
+    return Counter(t[i : i + 3] for i in range(len(t) - 2))
 
 
 def similarity(a, b):
@@ -136,9 +157,17 @@ def record(ledger, idea, language, video_id):
         if all(extra.get("canonical_en") != i.get("canonical_en") for i in backlog):
             backlog.append({**extra, "added": now_ist().isoformat(timespec="minutes")})
     ledger["backlog"] = backlog[-BACKLOG_MAX:]
-    ledger["ideas"].append({"canonical_en": idea["canonical_en"], "category": idea.get("category"), "hook": idea.get("hook"),
-                            "twist": idea.get("twist"), "language": language, "video_id": video_id,
-                            "created": now_ist().isoformat(timespec="minutes")})
+    ledger["ideas"].append(
+        {
+            "canonical_en": idea["canonical_en"],
+            "category": idea.get("category"),
+            "hook": idea.get("hook"),
+            "twist": idea.get("twist"),
+            "language": language,
+            "video_id": video_id,
+            "created": now_ist().isoformat(timespec="minutes"),
+        }
+    )
 
 
 def recent_categories(ledger, n=6):
@@ -156,17 +185,24 @@ def generate(cfg, session, history, lp, performance):
         log(f"Idea from the backlog (no model call): {saved['canonical_en']}")
         return saved
     recent = set(recent_categories(ledger))
-    niche = languages.categories(cfg, lp["code"])   # the channel skill's niche for this language (Hindi: Indian life)
+    niche = languages.categories(cfg, lp["code"])  # the channel skill's niche for this language (Hindi: Indian life)
     cats = [c for c in niche if c not in recent] or niche
-    base = fill(prompt("ideas.md"), count=int(icfg.get("candidates", 8)), format=prompt("format.md"), language_name=lp["name"],
-                categories="\n".join(f"- {c}" for c in cats), avoid_list="\n".join(f"- {t}" for t in past[-150:]) or "(nothing yet)",
-                performance=performance or "(no data yet)")
+    base = fill(
+        prompt("ideas.md"),
+        count=int(icfg.get("candidates", 8)),
+        format=prompt("format.md"),
+        language_name=lp["name"],
+        categories="\n".join(f"- {c}" for c in cats),
+        avoid_list="\n".join(f"- {t}" for t in past[-150:]) or "(nothing yet)",
+        performance=performance or "(no data yet)",
+    )
     rejected_all = []
     for attempt in range(1, 3):
         extra = ""
         if rejected_all:
             extra = "\n\nThese pitches were rejected as repeats or incomplete; pitch completely different ones:\n" + "\n".join(
-                f"- {i.get('canonical_en', '?')} ({why})" for i, why in rejected_all[-12:])
+                f"- {i.get('canonical_en', '?')} ({why})" for i, why in rejected_all[-12:]
+            )
         reply = session.json("writer", "You are a sharp comedy writer. Reply with JSON only.", base + extra)
         spare = []
         best, rejected = choose(reply.get("ideas", []), past, threshold, spare)
@@ -175,7 +211,7 @@ def generate(cfg, session, history, lp, performance):
         rejected_all += rejected
         if best:
             for s in spare:
-                s["language"] = lp["code"]   # each language has its own niche: a spare waits for its own language
+                s["language"] = lp["code"]  # each language has its own niche: a spare waits for its own language
             log(f"Idea: {best['canonical_en']} ({best.get('category')}); {len(spare)} more kept for later")
             return {**best, "_spare": spare}
         log(f"Brainstorm {attempt}: every pitch was a repeat", "WARN")

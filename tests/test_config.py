@@ -17,13 +17,16 @@ def test_missing_niche_file_fails_fast(cfg):
         config_check.validate(bad)
 
 
-@pytest.mark.parametrize("path,value", [
-    (("schedule", "every_minutes"), 5),
-    (("schedule", "languages"), ["fr"]),
-    (("voice", "engine"), "siri"),
-    (("publish", "youtube_mode"), "auto"),
-    (("writing", "min_words"), 500),
-])
+@pytest.mark.parametrize(
+    "path,value",
+    [
+        (("schedule", "every_minutes"), 5),
+        (("schedule", "languages"), ["fr"]),
+        (("voice", "engine"), "siri"),
+        (("publish", "youtube_mode"), "auto"),
+        (("writing", "min_words"), 500),
+    ],
+)
 def test_bad_values_fail_fast(cfg, path, value):
     bad = copy.deepcopy(cfg)
     bad[path[0]][path[1]] = value

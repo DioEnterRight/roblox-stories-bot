@@ -45,10 +45,10 @@ def test_repairs_merge_split_and_jump_cuts(cfg):
     look = _look(["apartment"])
     raw = [
         {"start": {"line": 1, "word": 0}, "location": "apartment", "spot": "desk", "framing": "close", "move": "push_in"},
-        {"start": {"line": 1, "word": 1}, "location": "apartment", "spot": "desk", "framing": "wide"},        # too short: merged
-        {"start": {"line": 2, "word": 0}, "location": "mars", "spot": "crater", "framing": "close"},           # bad place: repaired
-        {"start": {"line": 9, "word": 0}, "location": "apartment", "spot": "desk", "framing": "close"},        # no such line: dropped
-        {"start": {"line": 2, "word": 3}, "location": "apartment", "spot": "desk", "framing": "low"},          # low blocked at the desk
+        {"start": {"line": 1, "word": 1}, "location": "apartment", "spot": "desk", "framing": "wide"},  # too short: merged
+        {"start": {"line": 2, "word": 0}, "location": "mars", "spot": "crater", "framing": "close"},  # bad place: repaired
+        {"start": {"line": 9, "word": 0}, "location": "apartment", "spot": "desk", "framing": "close"},  # no such line: dropped
+        {"start": {"line": 2, "word": 3}, "location": "apartment", "spot": "desk", "framing": "low"},  # low blocked at the desk
     ]
     shots, repairs = compiler.check_shots(raw, w, look)
     assert any("merged" in r for r in repairs)
@@ -65,8 +65,15 @@ def test_repairs_merge_split_and_jump_cuts(cfg):
 def test_insert_never_rides_a_wide(cfg):
     s = _script(cfg)
     w = fake_words(s)
-    raw = [{"start": {"line": 1, "word": 0}, "location": "apartment", "spot": "desk", "framing": "wide",
-            "insert": {"device": "phone", "app": "chat", "lines": ["< hi"]}}]
+    raw = [
+        {
+            "start": {"line": 1, "word": 0},
+            "location": "apartment",
+            "spot": "desk",
+            "framing": "wide",
+            "insert": {"device": "phone", "app": "chat", "lines": ["< hi"]},
+        }
+    ]
     shots, _ = compiler.check_shots(raw, w, _look(["apartment"]))
     assert shots[0]["framing"] == "medium"
 

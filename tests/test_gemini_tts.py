@@ -1,4 +1,5 @@
 """Gemini Flash TTS (primary voice): offline tests only, nothing here reaches Google."""
+
 import json
 
 import numpy as np
@@ -26,14 +27,25 @@ def no_ffmpeg(monkeypatch):
 
 
 def _cfg(engine="gemini"):
-    return {"voice": {"engine": engine, "gap_seconds": 0.2, "punch_pause": 0.45, "lead_in": 0.12, "edge_retries": 1,
-                      "gemini": {"voice": "Puck", "model": "gemini-3.1-flash-tts-preview",
-                                 "style": {"en": "Deadpan CEO.", "hi": "गंभीर सीईओ की तरह बोलिए।"}}}}
+    return {
+        "voice": {
+            "engine": engine,
+            "gap_seconds": 0.2,
+            "punch_pause": 0.45,
+            "lead_in": 0.12,
+            "edge_retries": 1,
+            "gemini": {"voice": "Puck", "model": "gemini-3.1-flash-tts-preview", "style": {"en": "Deadpan CEO.", "hi": "गंभीर सीईओ की तरह बोलिए।"}},
+        }
+    }
 
 
-HI_SCRIPT = {"punch_line": 1, "lines": [
-    {"text": "मैं सुबह 6:00 बजे उठता हूँ।", "caption": "Main subah 6:00 baje uthta hoon."},
-    {"text": "फिर वापस सो जाता हूँ।", "caption": "Phir wapas so jaata hoon."}]}
+HI_SCRIPT = {
+    "punch_line": 1,
+    "lines": [
+        {"text": "मैं सुबह 6:00 बजे उठता हूँ।", "caption": "Main subah 6:00 baje uthta hoon."},
+        {"text": "फिर वापस सो जाता हूँ।", "caption": "Phir wapas so jaata hoon."},
+    ],
+}
 HI = {"code": "hi", "edge_voice": "hi-IN-MadhurNeural", "kokoro_voice": "hm_omega", "tts_lang": "hi"}
 
 
@@ -84,9 +96,9 @@ def test_gemini_voice_builds_the_timeline_from_the_exact_spoken_text(monkeypatch
     assert sent["lines"] == [voice.speakable(l["text"], "hi") for l in HI_SCRIPT["lines"]]
     assert sent["voice"] == "Puck" and sent["model"] == "gemini-3.1-flash-tts-preview" and sent["style"].startswith("गंभीर")
     l1, l2 = words["lines"]
-    assert [w["w"] for w in l1["words"]] == HI_SCRIPT["lines"][0]["caption"].split()   # captions shown, Roman Hinglish
+    assert [w["w"] for w in l1["words"]] == HI_SCRIPT["lines"][0]["caption"].split()  # captions shown, Roman Hinglish
     assert [w["w"] for w in l2["words"]] == HI_SCRIPT["lines"][1]["caption"].split()
-    assert l1["start"] >= 0.12 and l2["start"] - l1["end"] >= 0.45 + 0.2 - 0.05    # gap + punch-line beat
+    assert l1["start"] >= 0.12 and l2["start"] - l1["end"] >= 0.45 + 0.2 - 0.05  # gap + punch-line beat
     ts = [w["s"] for w in words["words"]]
     assert ts == sorted(ts) and words["duration"] == round(secs, 3) and secs > 2.6
     assert (tmp_path / "words.json").exists()
@@ -103,7 +115,7 @@ def test_any_gemini_failure_makes_the_whole_video_with_edge(monkeypatch, tmp_pat
 
     monkeypatch.setattr(voice, "_line_edge", edge)
     _, _, eng = voice.synthesize(_cfg(), HI_SCRIPT, HI, tmp_path)
-    assert eng == "edge" and len(edged) == 2   # every line, never a mix of voices
+    assert eng == "edge" and len(edged) == 2  # every line, never a mix of voices
 
 
 def test_no_key_falls_back_without_a_request(monkeypatch, tmp_path, no_ffmpeg):

@@ -33,6 +33,7 @@ def test_a_404_model_is_not_asked_again(cfg, monkeypatch):
     """kimi-k2.6 answered 404 on every call of a video and used up max_calls_per_video (run 46678565698)."""
     import io
     import urllib.error
+
     monkeypatch.setenv("FREELLM_BASE_URL", "http://x/v1")
     monkeypatch.setenv("FREELLM_API_KEY", "k" * 10)
     monkeypatch.setattr(llm, "ready_models", lambda c: ["kimi-k2.6", "deepseek-v3"])

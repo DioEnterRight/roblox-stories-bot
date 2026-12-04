@@ -15,6 +15,7 @@ Shot list (one object per shot, in order):
    "insert": {"device": "phone", "app": "chat", "title": "Mom", "lines": ["< beta job?"]},  # optional screen insert
    "laptop": ["INBOX (0)", "REVENUE: 0"]}                                         # optional text on the laptop screen
 """
+
 import copy
 import math
 
@@ -33,7 +34,7 @@ APPS = ["calendar", "email", "bank", "chat", "notes", "social", "search"]
 COLORS = ["red", "green", "gold", "blue", "orange"]
 
 # member framings: camera relative to the CEO's head (metres): dist in front, height above, side offset, fov, look height
-MEMBER = {   # the box cast is ~1 m wide: in a 9:16 frame these put it at ~45 % / 60 % / 80 % of the width
+MEMBER = {  # the box cast is ~1 m wide: in a 9:16 frame these put it at ~45 % / 60 % / 80 % of the width
     "medium": dict(dist=5.6, height=0.55, side=0.9, fov=40, lookY=0.55),
     "close": dict(dist=4.0, height=0.35, side=0.6, fov=36, lookY=0.58),
     "face": dict(dist=3.4, height=0.16, side=0.35, fov=34, lookY=0.6),
@@ -41,7 +42,7 @@ MEMBER = {   # the box cast is ~1 m wide: in a 9:16 frame these put it at ~45 % 
     "high": dict(dist=4.4, height=2.6, side=0.5, fov=42, lookY=0.4),
 }
 MIN_SHOT, MAX_SHOT = 0.8, 4.2
-CAPTION_SAFE_TOP = 330          # card centre y (px): top band, clear of faces in close-ups and of the captions
+CAPTION_SAFE_TOP = 330  # card centre y (px): top band, clear of faces in close-ups and of the captions
 
 
 class Repairs(list):
@@ -126,12 +127,19 @@ def sanitize(shots, words, look, repairs):
         s["framing"] = _pick(s.get("framing"), FRAMINGS, "medium")
         s["move"] = _pick(s.get("move"), MOVES, "push_in")
         ceo = s.get("ceo") if isinstance(s.get("ceo"), dict) else {}
-        s["ceo"] = {"action": _pick(ceo.get("action"), ACTIONS, "idle"), "expression": _pick(ceo.get("expression"), EXPRESSIONS, "neutral"),
-                    "hold": _pick(ceo.get("hold"), HOLDS, "none")}
+        s["ceo"] = {
+            "action": _pick(ceo.get("action"), ACTIONS, "idle"),
+            "expression": _pick(ceo.get("expression"), EXPRESSIONS, "neutral"),
+            "hold": _pick(ceo.get("hold"), HOLDS, "none"),
+        }
         ex = s.get("extra")
         if isinstance(ex, dict) and ex.get("persona") in PERSONAS:
-            s["extra"] = {"persona": ex["persona"], "action": _pick(ex.get("action"), ACTIONS, "idle"),
-                          "expression": _pick(ex.get("expression"), EXPRESSIONS, "neutral"), "place": int(ex.get("place", 0) or 0)}
+            s["extra"] = {
+                "persona": ex["persona"],
+                "action": _pick(ex.get("action"), ACTIONS, "idle"),
+                "expression": _pick(ex.get("expression"), EXPRESSIONS, "neutral"),
+                "place": int(ex.get("place", 0) or 0),
+            }
         else:
             if ex:
                 repairs.note(f"shot {i + 1}: extra {ex!r} is not a known persona {PERSONAS}: dropped")
@@ -145,10 +153,15 @@ def sanitize(shots, words, look, repairs):
         s["events"] = [e for e in (s.get("events") or []) if isinstance(e, dict) and e.get("do") in EVENTS and isinstance(e.get("word"), dict)]
         card = s.get("card")
         if isinstance(card, dict) and card.get("kind") in CARD_KINDS:
-            s["card"] = {"kind": card["kind"], "label": _clip_text(card.get("label"), 14).upper(), "value": _clip_text(card.get("value"), 9),
-                         "text": _clip_text(card.get("text"), 22).upper(), "color": _pick(card.get("color"), COLORS, "orange"),
-                         "count_to": card.get("count_to") if isinstance(card.get("count_to"), int) and 0 < card["count_to"] < 10_000_000 else None,
-                         "at": card.get("at") if isinstance(card.get("at"), dict) else None}
+            s["card"] = {
+                "kind": card["kind"],
+                "label": _clip_text(card.get("label"), 14).upper(),
+                "value": _clip_text(card.get("value"), 9),
+                "text": _clip_text(card.get("text"), 22).upper(),
+                "color": _pick(card.get("color"), COLORS, "orange"),
+                "count_to": card.get("count_to") if isinstance(card.get("count_to"), int) and 0 < card["count_to"] < 10_000_000 else None,
+                "at": card.get("at") if isinstance(card.get("at"), dict) else None,
+            }
             if s["card"]["kind"] in ("role", "flaw") and not s["card"]["text"]:
                 s["card"]["text"] = s["card"]["label"] or s["card"]["value"]
             if not (s["card"]["text"] or s["card"]["label"] or s["card"]["value"] or s["card"]["count_to"]):
@@ -157,20 +170,27 @@ def sanitize(shots, words, look, repairs):
             s.pop("card", None)
         st = s.get("stamp")
         if isinstance(st, dict) and latin_only(st.get("text", "")):
-            s["stamp"] = {"text": _clip_text(st["text"], 14).upper(), "color": _pick(st.get("color"), COLORS, "red"),
-                          "at": st.get("at") if isinstance(st.get("at"), dict) else None}
+            s["stamp"] = {
+                "text": _clip_text(st["text"], 14).upper(),
+                "color": _pick(st.get("color"), COLORS, "red"),
+                "at": st.get("at") if isinstance(st.get("at"), dict) else None,
+            }
         else:
             s.pop("stamp", None)
         ins = s.get("insert")
         if isinstance(ins, dict) and isinstance(ins.get("lines"), list) and ins["lines"]:
-            s["insert"] = {"device": _pick(ins.get("device"), ["laptop", "phone"], "phone"), "app": _pick(ins.get("app"), APPS, "notes"),
-                           "title": _clip_text(ins.get("title"), 22), "lines": [_clip_text(x, 30) for x in ins["lines"][:5] if latin_only(str(x))],
-                           "highlight": ins.get("highlight") if isinstance(ins.get("highlight"), int) else None,
-                           "strike": [x for x in (ins.get("strike") or []) if isinstance(x, int)][:3]}
+            s["insert"] = {
+                "device": _pick(ins.get("device"), ["laptop", "phone"], "phone"),
+                "app": _pick(ins.get("app"), APPS, "notes"),
+                "title": _clip_text(ins.get("title"), 22),
+                "lines": [_clip_text(x, 30) for x in ins["lines"][:5] if latin_only(str(x))],
+                "highlight": ins.get("highlight") if isinstance(ins.get("highlight"), int) else None,
+                "strike": [x for x in (ins.get("strike") or []) if isinstance(x, int)][:3],
+            }
             if not s["insert"]["lines"]:
                 s.pop("insert")
             elif s["framing"] in ("wide", "high", "low", "two_shot", "ots"):
-                s["framing"] = "medium"   # a floating screen needs him medium/close behind it
+                s["framing"] = "medium"  # a floating screen needs him medium/close behind it
         else:
             s.pop("insert", None)
         lap = s.get("laptop")
@@ -212,8 +232,7 @@ def fix_timing(shots, words, repairs):
         repairs.note("last shot shorter than 0.8 s: merged into the one before")
         merged.pop()
     # split shots longer than MAX_SHOT into even pieces (~2.6 s) cut on the nearest words; each piece changes framing
-    alt = {"wide": "medium", "medium": "close", "close": "medium", "face": "medium", "low": "medium", "high": "close",
-           "two_shot": "close", "ots": "close"}
+    alt = {"wide": "medium", "medium": "close", "close": "medium", "face": "medium", "low": "medium", "high": "close", "two_shot": "close", "ots": "close"}
     out = []
     for i, s in enumerate(merged):
         nxt = merged[i + 1]["_t"] if i + 1 < len(merged) else end
@@ -423,8 +442,8 @@ def _camera(shot, spot, extra_pos, loc, dur, idx, seed, cast):
     if wide:
         wides = loc["wides"]
         named = [w for w in wides if w["name"] == shot.get("wide")]
-        w = named[0] if named else wides[0] if idx == 0 else wides[(seed + idx) % len(wides)]   # the hook gets the best angle
-        dx = spot["at"][0] - w["look"][0]           # slide sideways so the CEO is in the middle of the narrow frame
+        w = named[0] if named else wides[0] if idx == 0 else wides[(seed + idx) % len(wides)]  # the hook gets the best angle
+        dx = spot["at"][0] - w["look"][0]  # slide sideways so the CEO is in the middle of the narrow frame
         frm, look, fov = [w["from"][0] + dx, w["from"][1], w["from"][2]], [spot["at"][0], w["look"][1], w["look"][2]], w["fov"]
         traffic = bool(w.get("traffic"))
         pts = _cast_points(cast)
@@ -433,7 +452,7 @@ def _camera(shot, spot, extra_pos, loc, dur, idx, seed, cast):
         p = MEMBER[framing]
         at = spot["at"]
         head = [at[0], at[1] + p["lookY"], at[2]]
-        lift = 0.5 if not spot.get("low_ok", True) and framing in ("medium", "close", "face") else 0.0   # look over the desk / table
+        lift = 0.5 if not spot.get("low_ok", True) and framing in ("medium", "close", "face") else 0.0  # look over the desk / table
         frm = [head[0] + p["side"] * side_sign, head[1] + p["height"] + lift, head[2] + p["dist"]]
         look, fov = head, p["fov"]
         pts = _cast_points([c for c in cast if c["id"] == "ceo"])
@@ -445,7 +464,7 @@ def _camera(shot, spot, extra_pos, loc, dur, idx, seed, cast):
             dist = max(5.2, math.dist(a, b) * 2.6)
             frm, look, fov = [mid[0], mid[1] + 0.6, mid[2] + dist], mid, 42
             pts = _cast_points(cast)
-        else:   # ots: behind the extra's shoulder, looking at the CEO
+        else:  # ots: behind the extra's shoulder, looking at the CEO
             d = [a[0] - b[0], a[2] - b[2]]
             n = math.hypot(*d) or 1.0
             frm = [b[0] - d[0] / n * 1.6 + 0.35, b[1] + 0.45, max(b[2] - d[1] / n * 1.6, b[2] + 0.9)]
@@ -465,8 +484,13 @@ def _event_anchor(e, words, shot_ref, who_default):
     if do in ("hop",):
         return [{"fire": "hop", "at": ref, "payload": {"who": e.get("who", who_default)}}]
     if do in ("nod", "shake", "cheer"):
-        return [{"fire": "act", "at": ref, "payload": {"who": e.get("who", who_default), "action": do,
-                                                         "expression": {"nod": "happy", "shake": "angry", "cheer": "happy"}[do]}}]
+        return [
+            {
+                "fire": "act",
+                "at": ref,
+                "payload": {"who": e.get("who", who_default), "action": do, "expression": {"nod": "happy", "shake": "angry", "cheer": "happy"}[do]},
+            }
+        ]
     if do == "sparkle":
         return [{"fire": "sparkle", "at": ref, "payload": {"anchor": who_default}}]
     if do == "confetti":
@@ -507,15 +531,36 @@ def compile_plan(shots, words, script, look, punch=None, cfg=None):
         start = {"sec": 0} if i == 0 else {"line": f"l{s['start']['line']}", "wordIndex": s["start"]["word"]}
         mood = look["moods"][s["location"]]
         extra_pos = None
-        cast = [{"id": "ceo", "character": "box", "at": spot["at"], "rotY": spot.get("rotY", 0), "action": s["ceo"]["action"],
-                 "expression": s["ceo"]["expression"],
-                 "props": {"persona": "ceo", "outfit": look["outfit"], **({"hold": s["ceo"]["hold"]} if s["ceo"]["hold"] != "none" else {}),
-                           **({"phoneLight": True} if s["ceo"]["hold"] == "phone" and mood in ("night", "rain") else {})}}]
+        cast = [
+            {
+                "id": "ceo",
+                "character": "box",
+                "at": spot["at"],
+                "rotY": spot.get("rotY", 0),
+                "action": s["ceo"]["action"],
+                "expression": s["ceo"]["expression"],
+                "props": {
+                    "persona": "ceo",
+                    "outfit": look["outfit"],
+                    **({"hold": s["ceo"]["hold"]} if s["ceo"]["hold"] != "none" else {}),
+                    **({"phoneLight": True} if s["ceo"]["hold"] == "phone" and mood in ("night", "rain") else {}),
+                },
+            }
+        ]
         if "extra" in s:
             places = spot.get("extras") or [[spot["at"][0] + 1.2, spot["at"][1], spot["at"][2] + 0.3, -0.5]]
             extra_pos = places[s["extra"]["place"] % len(places)]
-            cast.append({"id": "x1", "character": "box", "at": extra_pos[:3], "rotY": extra_pos[3], "action": s["extra"]["action"],
-                         "expression": s["extra"]["expression"], "props": {"persona": s["extra"]["persona"]}})
+            cast.append(
+                {
+                    "id": "x1",
+                    "character": "box",
+                    "at": extra_pos[:3],
+                    "rotY": extra_pos[3],
+                    "action": s["extra"]["action"],
+                    "expression": s["extra"]["expression"],
+                    "props": {"persona": s["extra"]["persona"]},
+                }
+            )
         camera, traffic = _camera(s, spot, extra_pos, loc, dur, i, seed, cast)
         props = {"mood": mood, "seed": seed, "castOnly": [c["id"] for c in cast]}
         if s["location"] == "street":
@@ -551,9 +596,16 @@ def compile_plan(shots, words, script, look, punch=None, cfg=None):
         if s.get("stamp"):
             st = s["stamp"]
             ref, at = _ref(words, st["at"] if st["at"] and _within(words, st["at"], t0, t1) else shot_ref, shot_ref)
-            props["stamps"] = [{"id": "stamp", "text": st["text"], "color": {"red": "#D9402F", "green": "#2E9E4F", "gold": "#E0A01E",
-                                                                              "blue": "#2F6FD8", "orange": "#E2683F"}[st["color"]],
-                                "pos": [540, 640], "size": 112, "rot": -8 if (seed + i) % 2 else 7}]
+            props["stamps"] = [
+                {
+                    "id": "stamp",
+                    "text": st["text"],
+                    "color": {"red": "#D9402F", "green": "#2E9E4F", "gold": "#E0A01E", "blue": "#2F6FD8", "orange": "#E2683F"}[st["color"]],
+                    "pos": [540, 640],
+                    "size": 112,
+                    "rot": -8 if (seed + i) % 2 else 7,
+                }
+            ]
             anchors.append({"fire": "stamp", "at": ref, "payload": {"id": "stamp"}})
             add_sfx("thud", ref, at, -6)
         if s.get("insert"):
@@ -575,12 +627,20 @@ def compile_plan(shots, words, script, look, punch=None, cfg=None):
                 anchors.append({"fire": "line", "at": {"line": f"l{ln}", "wordIndex": wi}, "payload": {"id": "insert"}})
         if i > 0 and shots[i - 1]["location"] != s["location"]:
             add_sfx("whoosh", start, t0, -14, offset=-0.12)
-        scene = {"id": f"s{i + 1:02d}", "archetype": "Shot", "set": s["location"], "start": start, "cast": cast,
-                 "camera": camera, "props": props, "anchors": anchors}
+        scene = {
+            "id": f"s{i + 1:02d}",
+            "archetype": "Shot",
+            "set": s["location"],
+            "start": start,
+            "cast": cast,
+            "camera": camera,
+            "props": props,
+            "anchors": anchors,
+        }
         if outro_line is not None and s["start"]["line"] == outro_line + 1:
-            scene["captions"] = {"hidden": True}   # the big FOLLOW card carries the words
-            if not any(sc.get("captions", {}).get("hidden") for sc in scenes):   # one ding when the card comes in
-                add_sfx("ding", start, t0, -10)   # the plan.mjs ref ("l7"), not the raw shot ref
+            scene["captions"] = {"hidden": True}  # the big FOLLOW card carries the words
+            if not any(sc.get("captions", {}).get("hidden") for sc in scenes):  # one ding when the card comes in
+                add_sfx("ding", start, t0, -10)  # the plan.mjs ref ("l7"), not the raw shot ref
         scenes.append(scene)
 
     music = {"file": "music.wav", "gainDb": look["music"]["gain_db"], "fadeInSec": 0.02, "fadeOutSec": 0.4, "duckDb": -4}
@@ -590,8 +650,12 @@ def compile_plan(shots, words, script, look, punch=None, cfg=None):
         add_sfx("scratch", pref, pt - 0.12, -7, offset=-0.12)
     return {
         "niche": "ceo",
-        "meta": {"title": script["title"], "topic": script.get("topic", script["title"]), "hook": script["lines"][0]["caption"],
-                 **({"brand": branding.meta(cfg, script, words)} if cfg else {})},
+        "meta": {
+            "title": script["title"],
+            "topic": script.get("topic", script["title"]),
+            "hook": script["lines"][0]["caption"],
+            **({"brand": branding.meta(cfg, script, words)} if cfg else {}),
+        },
         "audio": {"voice": "voice.wav", "music": music, "sfx": sfx},
         "captions": {"params": {"accent": look["accent"]}},
         "scenes": scenes,
@@ -601,9 +665,12 @@ def compile_plan(shots, words, script, look, punch=None, cfg=None):
 
 def summary(shots):
     """One line per shot for prompts and logs."""
-    return "\n".join(f"{i + 1:02d} {s['_t']:5.2f}s {s['location']}/{s['spot']} {s['framing']}/{s['move']}"
-                     f"{' +' + s['extra']['persona'] if 'extra' in s else ''}{' card' if s.get('card') else ''}"
-                     f"{' stamp' if s.get('stamp') else ''}{' insert' if s.get('insert') else ''}" for i, s in enumerate(shots))
+    return "\n".join(
+        f"{i + 1:02d} {s['_t']:5.2f}s {s['location']}/{s['spot']} {s['framing']}/{s['move']}"
+        f"{' +' + s['extra']['persona'] if 'extra' in s else ''}{' card' if s.get('card') else ''}"
+        f"{' stamp' if s.get('stamp') else ''}{' insert' if s.get('insert') else ''}"
+        for i, s in enumerate(shots)
+    )
 
 
 # ---------------------------------------------------------------- the free fallback director
@@ -627,7 +694,7 @@ def auto_director(script, words, look):
         # one shot per ~2.2 s of the line, cut on word starts
         n_shots = max(1, round((wl[-1]["e"] - wl[0]["s"]) / 2.2))
         if li == 0 and line.get("insert") and len(wl) >= 6:
-            n_shots = max(2, n_shots)   # the hook shows HIM first; the screen comes on the second shot
+            n_shots = max(2, n_shots)  # the hook shows HIM first; the screen comes on the second shot
         cuts = [0] + [round(len(wl) * j / n_shots) for j in range(1, n_shots)]
         for j, wi in enumerate(sorted(set(cuts))):
             framing = framing_cycle[(k + seed) % len(framing_cycle)] if k else "wide"
@@ -635,9 +702,15 @@ def auto_director(script, words, look):
                 framing = "medium" if framing != "medium" else "close"
             if framing == "low" and not locs_all[loc]["spots"][spot].get("low_ok", True):
                 framing = "close"
-            shot = {"start": {"line": li + 1, "word": wi}, "location": loc, "spot": spot, "framing": framing,
-                    "move": moves[(k + seed) % len(moves)], "ceo": dict(line.get("ceo") or {"action": "idle", "expression": "neutral"}),
-                    "events": []}
+            shot = {
+                "start": {"line": li + 1, "word": wi},
+                "location": loc,
+                "spot": spot,
+                "framing": framing,
+                "move": moves[(k + seed) % len(moves)],
+                "ceo": dict(line.get("ceo") or {"action": "idle", "expression": "neutral"}),
+                "events": [],
+            }
             gag_shot = 1 if (li == 0 and line.get("insert") and len(set(cuts)) > 1) else 0
             if j == gag_shot:
                 emph = line.get("emphasis")

@@ -15,6 +15,7 @@ any time, which is why Kokoro stays wired in.
 
 Output (engine format): voice.wav (48 kHz) + words.json {duration, lines:[{id, speaker, text, start, end, words:[{w,s,e}]}], words}.
 """
+
 import asyncio
 import difflib
 import re
@@ -53,12 +54,14 @@ def _english_time(h, m, rest):
 def speakable(text, code):
     """Clock times the way people say them, for the voice only (the caption keeps "6:00"). Both voices otherwise read
     "6:00" as "six zero zero" / "छह शून्य शून्य"."""
+
     def say(mt):
         h, m = int(mt.group(1)), int(mt.group(2))
         if h > 23 or m > 59:
             return mt.group(0)
         h = h % 12 or 12
-        return _hindi_time(h, m) if code == "hi" else _english_time(h, m, text[mt.end():])
+        return _hindi_time(h, m) if code == "hi" else _english_time(h, m, text[mt.end() :])
+
     return CLOCK.sub(say, text)
 
 
@@ -66,7 +69,7 @@ def _trim(x, thresh=0.01, pad=0.03):
     idx = np.where(np.abs(x) > thresh)[0]
     if len(idx) == 0:
         return x
-    return x[max(0, idx[0] - int(pad * SR)): min(len(x), idx[-1] + int(pad * SR))]
+    return x[max(0, idx[0] - int(pad * SR)) : min(len(x), idx[-1] + int(pad * SR))]
 
 
 def align_words(words, marks, dur):
@@ -138,7 +141,7 @@ async def _edge_stream(text, voice, rate):
     async for ch in com.stream():
         if ch["type"] == "audio":
             audio += ch["data"]
-        elif ch["type"] == "WordBoundary":   # 100-nanosecond ticks
+        elif ch["type"] == "WordBoundary":  # 100-nanosecond ticks
             marks.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
     if not audio:
         raise RuntimeError("edge-tts returned no audio")
@@ -146,8 +149,9 @@ async def _edge_stream(text, voice, rate):
 
 
 def _decode_mp3(data):
-    out = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
-                         input=data, capture_output=True, check=True)
+    out = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"], input=data, capture_output=True, check=True
+    )
     return np.frombuffer(out.stdout, dtype=np.float32).copy()
 
 
@@ -183,6 +187,7 @@ def _line_edge(text, lp, vcfg):
 # ---------------------------------------------------------------- Kokoro (fallback)
 def _kokoro():
     from kokoro_onnx import Kokoro
+
     return Kokoro(str(MODELS / "kokoro.onnx"), str(MODELS / "voices.bin"))
 
 
@@ -211,8 +216,7 @@ def _line_kokoro(k, text, lp):
     if lp["tts_lang"].startswith("en"):
         samples, sr = k.create(text, voice=lp["kokoro_voice"], speed=float(lp.get("kokoro_speed", 1.0)), lang=lp["tts_lang"])
     else:
-        samples, sr = k.create(_phonemes(k, text, lp["tts_lang"]), voice=lp["kokoro_voice"], speed=float(lp.get("kokoro_speed", 1.0)),
-                               is_phonemes=True)
+        samples, sr = k.create(_phonemes(k, text, lp["tts_lang"]), voice=lp["kokoro_voice"], speed=float(lp.get("kokoro_speed", 1.0)), is_phonemes=True)
     if sr != SR:
         raise RuntimeError(f"unexpected Kokoro sample rate {sr}")
     samples = _trim(np.asarray(samples, dtype=np.float32))
@@ -257,19 +261,18 @@ def synthesize(cfg, script, lp, project_dir, allow_edge=True):
     want = vcfg.get("engine", "edge")
     lines = script["lines"]
     rendered = None
-    if allow_edge and want == "gemini":   # test mode (allow_edge=False) stays offline
+    if allow_edge and want == "gemini":  # test mode (allow_edge=False) stays offline
         try:
             rendered = _render_gemini(vcfg, [speakable(l["text"], lp["code"]) for l in lines], lp)
         except Exception as e:  # noqa: BLE001 - quota used up / no key / split failed: the whole video uses edge-tts
             log(f"Gemini TTS failed ({str(e)[:300]}); the whole video uses edge-tts", "WARN")
-    engine = "gemini" if rendered is not None else (
-        "edge" if allow_edge and want in ("gemini", "edge") and lp.get("edge_voice") else "kokoro")
+    engine = "gemini" if rendered is not None else ("edge" if allow_edge and want in ("gemini", "edge") and lp.get("edge_voice") else "kokoro")
     if engine == "edge":
         try:
             rendered = []
             for i, l in enumerate(lines):
                 if i:
-                    time.sleep(float(vcfg.get("edge_pause", 1.2)))   # spacing requests avoids Microsoft's throttling
+                    time.sleep(float(vcfg.get("edge_pause", 1.2)))  # spacing requests avoids Microsoft's throttling
                 log(f"voice line {i + 1}/{len(lines)} (edge-tts {lp['edge_voice']})")
                 rendered.append(_line_edge(speakable(l["text"], lp["code"]), lp, vcfg))
         except Exception as e:  # noqa: BLE001 - any edge failure means Kokoro for the whole video

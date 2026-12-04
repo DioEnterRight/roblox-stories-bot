@@ -8,6 +8,7 @@
 
 Every version is kept in out/<video>/versions/vN/ (shots.json, plan.json, sheet.jpg, judge.json) — the run uploads them.
 """
+
 import json
 import shutil
 
@@ -21,7 +22,7 @@ def _mid_times(shots, words, max_n):
     for i, s in enumerate(shots):
         t1 = shots[i + 1]["_t"] if i + 1 < len(shots) else end
         mids.append((i, round(s["_t"] + (t1 - s["_t"]) * 0.55, 2)))
-    if len(mids) > max_n:   # keep the first, the last and an even spread
+    if len(mids) > max_n:  # keep the first, the last and an even spread
         step = (len(mids) - 1) / (max_n - 1)
         mids = [mids[round(k * step)] for k in range(max_n)]
     return mids
@@ -47,7 +48,7 @@ def _version(cfg, n, shots_raw, script, words, look, punch, slug, vdir, session)
     if verdict:
         write_json(d / "judge.json", verdict)
         score = float(verdict["scores"]["overall"])
-    else:   # no judge: guards and repairs are the only signal
+    else:  # no judge: guards and repairs are the only signal
         score = 6.0 - 0.5 * len(guards) - 0.1 * len(repairs)
     (d / "notes.txt").write_text("repairs:\n" + "\n".join(repairs) + "\n\nguards:\n" + "\n".join(guards), encoding="utf-8")
     log(f"v{n}: {len(shots)} shots, score {score:.1f}, {len(guards)} guard(s), {len(repairs)} repair(s)")
@@ -109,8 +110,16 @@ def make(cfg, script, words, look, slug, work, session, preview=False):
     qa = engine.qa(slug)
     final = work / "final.mp4"
     shutil.copy(master, final)
-    report = {"version": best["n"], "score": best["score"], "director": best["director"], "shots": len(best["shots"]),
-              "judge": best["judge"], "guards": guards, "repairs": best["repairs"], "qa_issues": qa.get("issues", []),
-              "versions": [{"n": v["n"], "score": v["score"], "guards": len(v["guards"])} for v in versions]}
+    report = {
+        "version": best["n"],
+        "score": best["score"],
+        "director": best["director"],
+        "shots": len(best["shots"]),
+        "judge": best["judge"],
+        "guards": guards,
+        "repairs": best["repairs"],
+        "qa_issues": qa.get("issues", []),
+        "versions": [{"n": v["n"], "score": v["score"], "guards": len(v["guards"])} for v in versions],
+    }
     (work / "studio.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     return final, report

@@ -51,21 +51,29 @@ def validate(cfg):
             _need(isinstance(style.get(l), str) and style[l].strip(), f"voice.gemini.style.{l} is missing")
     for k, lo, hi in (("gap_seconds", 0, 2), ("punch_pause", 0, 2), ("edge_pause", 0, 10), ("lead_in", 0, 2)):
         _num(v, k, lo, hi, "voice")
-    for l in enabled:   # the niche lives in the channel skill: languages.<l>.niche -> a NICHE.md with >= 3 situations
+    for l in enabled:  # the niche lives in the channel skill: languages.<l>.niche -> a NICHE.md with >= 3 situations
         rel = (langs.get(l) or {}).get("niche")
         f = ROOT / str(rel or "")
         _need(isinstance(rel, str) and rel and f.is_file(), f"languages.{l}.niche must point at the channel skill's NICHE.md (got {rel!r})")
         block = re.search(r"<!-- packet:niche -->\n(.*?)<!-- /packet -->", f.read_text(encoding="utf-8"), re.S)
-        _need(block and sum(x.startswith("- ") for x in block.group(1).splitlines()) >= 3,
-              f"{rel}: needs a <!-- packet:niche --> block with at least 3 '- situation' lines")
+        _need(
+            block and sum(x.startswith("- ") for x in block.group(1).splitlines()) >= 3,
+            f"{rel}: needs a <!-- packet:niche --> block with at least 3 '- situation' lines",
+        )
     lat = s.get("language_at") or {}
     _need(isinstance(lat, dict) and all(v in enabled for v in lat.values()), "schedule.language_at must map \"HH:MM\" to an enabled language")
     i = cfg.get("ideas") or {}
     _num(i, "candidates", 3, 15, "ideas")
     _num(i, "similarity_threshold", 0.2, 0.95, "ideas")
     w = cfg.get("writing") or {}
-    for k, lo, hi in (("min_lines", 3, 10), ("max_lines", 3, 12), ("min_words", 20, 150), ("max_words", 30, 200),
-                      ("good_enough", 1, 10), ("rewrite_rounds", 0, 3)):
+    for k, lo, hi in (
+        ("min_lines", 3, 10),
+        ("max_lines", 3, 12),
+        ("min_words", 20, 150),
+        ("max_words", 30, 200),
+        ("good_enough", 1, 10),
+        ("rewrite_rounds", 0, 3),
+    ):
         _num(w, k, lo, hi, "writing")
     _need(w["min_lines"] <= w["max_lines"] and w["min_words"] < w["max_words"], "writing: min must be below max")
     st = cfg.get("studio") or {}
@@ -80,8 +88,7 @@ def validate(cfg):
     b = cfg.get("brand") or {}
     _need(str(b.get("corner_handle", "")).startswith("@"), "brand.corner_handle must look like @name")
     _need(b.get("outro_headline") and b.get("channel_name"), "brand.outro_headline and brand.channel_name are required")
-    _need(isinstance(b.get("outro"), dict) and all(k in (b["outro"].get("en") or {}) for k in ("caption", "spoken")),
-          "brand.outro.en needs caption and spoken")
+    _need(isinstance(b.get("outro"), dict) and all(k in (b["outro"].get("en") or {}) for k in ("caption", "spoken")), "brand.outro.en needs caption and spoken")
     p = cfg.get("publish") or {}
     _need(p.get("youtube_mode") in ("api", "manual", "off"), "publish.youtube_mode must be api, manual or off")
     _need(isinstance(p.get("instagram"), bool), "publish.instagram must be true or false")

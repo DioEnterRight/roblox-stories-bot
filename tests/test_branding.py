@@ -1,5 +1,6 @@
 """Dio's Stories outro: the CEO says "Follow @outrichguy", the FOLLOW card (handle big, channel small) gets >= 3 s,
 captions hide under it, and @outrichguy sits in the corner of every frame."""
+
 from pipeline import branding, compiler, languages, variety, writer
 from tests.conftest import fake_words
 
@@ -59,6 +60,7 @@ def _refs(node):
 def test_every_plan_ref_is_one_the_engine_can_resolve(cfg):
     """plan.mjs only knows line ids "l1".."lN"; a raw shot ref ({"line": 7}) makes it refuse the plan (Dec 1 Hindi fails)."""
     from pipeline.common import locations
+
     split = 0
     for wps, loc in [(2.6, None), *((wps, l) for wps in (2.6, 1.5) for l in locations())]:
         for code in ("en", "hi"):
@@ -67,17 +69,16 @@ def test_every_plan_ref_is_one_the_engine_can_resolve(cfg):
                 s = writer.bank(lp)[k]
                 writer.validate(s, lp, cfg["writing"])
                 s = branding.add_outro(cfg, s, code)
-                w = fake_words(s, wps=wps)   # slow speech: the long outro line is split into two shots
+                w = fake_words(s, wps=wps)  # slow speech: the long outro line is split into two shots
                 look = variety.pick(k, {"videos": []}, [loc] if loc else None)
-                if loc:   # one place only: no location change (whoosh) right before the outro shot
+                if loc:  # one place only: no location change (whoosh) right before the outro shot
                     look["locations"], look["moods"] = [loc], {loc: locations()[loc]["moods"][0]}
                 shots, _ = compiler.check_shots(branding.force_outro_shot(compiler.auto_director(s, w, look), s), w, look)
                 plan = compiler.compile_plan(shots, w, s, look, compiler.punchline_ref(s, w), cfg)
                 ids = {l["id"] for l in w["lines"]}
                 for r in _refs(plan):
                     assert "sec" in r or r["line"] in ids, f"{code} bank {k} at {loc}: unresolvable ref {r}"
-                outro_dings = [x for x in plan["audio"]["sfx"] if x["file"] == "sfx/ding.wav"
-                               and x["at"].get("line") == f"l{len(s['lines'])}"]
+                outro_dings = [x for x in plan["audio"]["sfx"] if x["file"] == "sfx/ding.wav" and x["at"].get("line") == f"l{len(s['lines'])}"]
                 assert len(outro_dings) <= 1, "one ding when the FOLLOW card comes in, not one per outro shot"
                 split += len([sc for sc in plan["scenes"] if sc.get("captions", {}).get("hidden")]) > 1
     assert split, "no case split the outro shot: the one-ding check above tested nothing"
