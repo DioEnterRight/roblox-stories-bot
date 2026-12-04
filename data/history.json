@@ -1529,6 +1529,33 @@
       "tag": "vid-20261204-142937-hi-startup-pitch",
       "status": "queued",
       "created": "2026-12-04T16:32+05:30"
+    },
+    {
+      "id": "20261204-163455-en-product-launch",
+      "title": "Zero-Latency App Launch",
+      "topic": "product launch",
+      "canonical_en": "Zero‑latency app is just a loading spinner",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "I just launched the world's first zero-latency app—no servers needed.",
+      "duration": 33.11,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261204-163455-en-product-launch",
+      "status": "queued",
+      "created": "2026-12-04T18:44+05:30"
     }
   ],
   "missed_slots": [

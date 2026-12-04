@@ -441,6 +441,15 @@
       "language": "hi",
       "video_id": "20261204-142937-hi-startup-pitch",
       "created": "2026-12-04T16:32+05:30"
+    },
+    {
+      "canonical_en": "Zero‑latency app is just a loading spinner",
+      "category": "product launch",
+      "hook": "Launching the world's first zero‑latency app today!",
+      "twist": "The app is just a static loading spinner screenshot",
+      "language": "en",
+      "video_id": "20261204-163455-en-product-launch",
+      "created": "2026-12-04T18:44+05:30"
     }
   ],
   "backlog": [
@@ -511,23 +520,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Zero‑latency app is just a loading spinner",
-      "category": "product launch",
-      "hook": "Launching the world's first zero‑latency app today!",
-      "setup": "Hypes a massive product launch event",
-      "twist": "The app is just a static loading spinner screenshot",
-      "visual_gag": "Phone screen showing a frozen loading animation",
-      "scores": {
-        "funny": 5,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 6,
-        "twist": 5
-      },
-      "language": null,
-      "added": "2026-11-30T11:53+05:30"
     },
     {
       "canonical_en": "Sharma ji's son is my benchmark.",
