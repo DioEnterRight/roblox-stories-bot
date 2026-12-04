@@ -33,6 +33,7 @@ from .common import log
 RETRY = (408, 429, 500, 502, 503, 504)
 ROLES = ("writer", "critic", "director", "judge")
 FALLBACK = ["auto:smart", "auto"]
+COOLDOWN = 120  # seconds a model is skipped after FreeLLMAPI said every route of it is rate-limited or on cooldown
 
 
 class LLMUnavailable(RuntimeError):
@@ -49,6 +50,14 @@ def settings(cfg):
 def configured(cfg):
     f = settings(cfg)
     return bool(f["base_url"] and f["key"])
+
+
+def cooling_refusal(code, detail):
+    """True for a 429 that FreeLLMAPI gave from its own cooldown table, without asking any provider: "All models exhausted:
+    N route(s) checked (... rate-limited or on cooldown)", "All vision-capable models are rate-limited or unavailable ...:
+    1 route checked". A 429 with an "Attempt trail" did reach a provider."""
+    d = detail.lower()
+    return code == 429 and ("route checked" in d or "routes checked" in d) and "attempt trail" not in d
 
 
 def ledger_path():
@@ -121,6 +130,9 @@ class Budget:
             raise LLMUnavailable("FreeLLMAPI per-video request cap reached (freellm.max_calls_per_video)")
         self.left -= 1
 
+    def refund(self):
+        self.left += 1
+
 
 class Session:
     """One video's model plan: the rotated candidates per role, the budget, and a log of who answered what."""
@@ -131,6 +143,7 @@ class Session:
         self.seed = int(seed)
         self.used = {}
         self.gone = set()  # models FreeLLMAPI answered 404 for (not in the catalog / removed upstream): skipped from then on
+        self.cooling = {}  # model -> time until which it is skipped (all its routes were on cooldown)
         if not configured(cfg):
             raise LLMUnavailable("FREELLM_BASE_URL / FREELLM_API_KEY are not set (the 'Start FreeLLMAPI' step did not run)")
         self.budget = Budget(cfg)
@@ -161,9 +174,9 @@ class Session:
         rc = (self.f.get("roles") or {}).get(role) or {}
         temperature = float(rc.get("temperature", 0.7))
         errors = []
-        for model in self.candidates.get(role, []):
-            if model in self.gone:  # a 404 will not heal within one video; asking again only burns the request budget
-                continue
+        order = [m for m in self.candidates.get(role, []) if m not in self.gone]  # a 404 will not heal within one video
+        ready = [m for m in order if self.cooling.get(m, 0) <= time.time()]
+        for model in ready or order:  # every model cooling: ask them anyway rather than give up without one request
             jm = json_mode
             i = 0
             while i < attempts:
@@ -198,6 +211,10 @@ class Session:
                         raise LLMUnavailable(f"FreeLLMAPI refused the key (HTTP {e.code})") from None
                     if e.code == 404:
                         self.gone.add(model)
+                    if cooling_refusal(e.code, detail):
+                        self.budget.refund()  # no provider was asked: no free-tier request used
+                        self.cooling[model] = time.time() + COOLDOWN
+                        break  # its cooldown is about a minute: the 4 s retry cannot help, the next model can
                     if e.code not in RETRY or "quota" in detail.lower():
                         break
                 except (urllib.error.URLError, TimeoutError, KeyError, IndexError, ValueError, json.JSONDecodeError) as e:
