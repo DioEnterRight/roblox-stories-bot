@@ -477,6 +477,15 @@
       "language": "en",
       "video_id": "20261204-233912-en-networking-breakfast",
       "created": "2026-12-05T01:37+05:30"
+    },
+    {
+      "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
+      "category": "rent and the landlord",
+      "hook": "Real estate is all about leverage, so today I called a strategic valuation meeting with my lead property partner.",
+      "twist": "His landlord is loudly hammering on his bedroom door demanding cash.",
+      "language": "en",
+      "video_id": "20261205-013902-en-real-estate-negotiation",
+      "created": "2026-12-05T04:05+05:30"
     }
   ],
   "backlog": [
@@ -547,23 +556,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
-      "category": "rent and the landlord",
-      "hook": "Real estate is all about leverage, so today I called a strategic valuation meeting with my lead property partner.",
-      "setup": "Renegotiating high-stakes corporate lease terms with senior property management.",
-      "twist": "His landlord is loudly hammering on his bedroom door demanding cash.",
-      "visual_gag": "A landlord's eye peering through the door mail slot while he hides behind a couch holding a clipboard.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-04T23:36+05:30"
     },
     {
       "canonical_en": "He claims he gave an executive presentation to tough stakeholders, but his mom was throwing a trash bag at him.",

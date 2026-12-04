@@ -1650,6 +1650,32 @@
       "tag": "vid-20261204-233912-en-networking-breakfast",
       "status": "queued",
       "created": "2026-12-05T01:37+05:30"
+    },
+    {
+      "id": "20261205-013902-en-real-estate-negotiation",
+      "title": "Mastering the Lease Renegotiation 🏢",
+      "topic": "Real estate negotiation",
+      "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "Real estate is all about leverage, so today I called a strategic valuation meeting with my lead property partner.",
+      "duration": 33.11,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261205-013902-en-real-estate-negotiation",
+      "status": "queued",
+      "created": "2026-12-05T04:05+05:30"
     }
   ],
   "missed_slots": [
