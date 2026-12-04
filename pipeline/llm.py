@@ -56,12 +56,12 @@ def ledger_path():
 
 
 def month_usage():
-    return common.read_json(ledger_path(), {}).get(dt.date.today().strftime("%Y-%m"), {})
+    return common.read_json(ledger_path(), {}).get(dt.datetime.now(dt.UTC).strftime("%Y-%m"), {})
 
 
 def _record(routed, usage):
     data = common.read_json(ledger_path(), {})
-    m = data.setdefault(dt.date.today().strftime("%Y-%m"), {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "by_model": {}})
+    m = data.setdefault(dt.datetime.now(dt.UTC).strftime("%Y-%m"), {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0, "by_model": {}})
     m["calls"] += 1
     m["prompt_tokens"] += int(usage.get("prompt_tokens") or 0)
     m["completion_tokens"] += int(usage.get("completion_tokens") or 0)
@@ -234,7 +234,7 @@ class Session:
 
 def extract_json(text):
     """The first complete top-level JSON object in a reply, after dropping <think> blocks and ``` fences."""
-    text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S)
+    text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.DOTALL)
     text = re.sub(r"```(?:json)?", "", text)
     start = text.find("{")
     if start < 0:

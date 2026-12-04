@@ -30,7 +30,7 @@ def comment_hook(script, language):
         and 3 <= len(cap.split()) <= 9
         and not DEVANAGARI.search(cap)
         and (language != "hi" or DEVANAGARI.search(text))
-        and not re.search(r"comment|subscribe|let me know|like and", cap, re.I)
+        and not re.search(r"comment|subscribe|let me know|like and", cap, re.IGNORECASE)
     )
     return {"text": text, "caption": cap} if ok else dict(FALLBACK_HOOK.get(language, FALLBACK_HOOK["en"]))
 
