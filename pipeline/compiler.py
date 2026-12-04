@@ -89,6 +89,12 @@ def reel_end(words):
     return words["lines"][-1]["words"][-1]["e"]
 
 
+def reel_seconds(cfg, script, words):
+    """Length of the video the engine will render, known right after the voice: plan.mjs ends the reel at the voice
+    file or the last word, whichever is later, plus compile_plan's tailSec (the outro hold)."""
+    return max(float(words["duration"]), reel_end(words)) + branding.tail_seconds(cfg, script, words)
+
+
 # ---------------------------------------------------------------- shot list checks + repairs
 def _clip_text(s, n):
     s = latin_only(s or "")

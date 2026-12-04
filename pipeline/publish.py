@@ -22,6 +22,7 @@ import sys
 from . import instagram, schedule, youtube, yt_guard
 from .common import OUT, load_config, load_history, log, now_ist, parse_time, run, save_history
 
+NO_VIDEO = "⚠️ No video ready on"  # + the slot's day; closed by the next video that gets posted
 IG_DONE = {"posted", "manual_notified"}
 YT_DONE = {"posted", "private", "manual_notified", "skipped_limit"}
 
@@ -48,6 +49,19 @@ def open_issue_once(title, body):
         except ValueError:
             pass
     run(["gh", "issue", "create", "--title", title, "--body", body], check=False)
+
+
+def close_issues(prefix, comment):
+    """Close every open issue whose title starts with prefix, with a comment: its cause is gone. Best effort: a failed
+    lookup or close only logs, it never fails a post."""
+    try:
+        res = run(["gh", "issue", "list", "--state", "open", "--search", f'"{prefix}" in:title', "--json", "number,title"], check=False, capture=True)
+        found = [i for i in json.loads(res.stdout or "[]") if str(i.get("title", "")).startswith(prefix)] if res.returncode == 0 else []
+        for i in found:
+            if run(["gh", "issue", "close", str(i["number"]), "--comment", comment], check=False).returncode == 0:
+                log(f"Closed issue #{i['number']}: {i['title']}")
+    except Exception as e:  # noqa: BLE001
+        log(f"could not close the '{prefix}' issues: {e}", "WARN")
 
 
 def post_instagram(v, meta, video, cfg, history):
@@ -177,7 +191,7 @@ def pick(cfg, history, now, force=False):
         history["missed_slots"] = history["missed_slots"][-30:]
         save_history(history)
         open_issue_once(
-            f"⚠️ No video ready on {dt.date.fromisoformat(slot[:10]):%d %b}",  # the slot's day (late runs cross midnight)
+            f"{NO_VIDEO} {dt.date.fromisoformat(slot[:10]):%d %b}",  # the slot's day (late runs cross midnight)
             f"Nothing was ready for the {slot} slot. Check the latest 'Make video' run under the Actions tab.",
         )
         sys.exit(f"No video ready for {slot}.")
@@ -221,6 +235,8 @@ def main():
     if ig_ok and yt_ok:
         v["status"] = "published"
         v["published_at"] = now_ist().isoformat(timespec="minutes")
+        save_history(history)
+        close_issues(NO_VIDEO, f"Videos are ready again: `{v['id']}` was posted for the {v['slot']} slot. Closed by the bot.")
     cleanup_old_releases(history, int(p.get("keep_releases_days", 14)))
     save_history(history)
     if errors:

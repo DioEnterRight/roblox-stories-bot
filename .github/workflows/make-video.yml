@@ -52,7 +52,9 @@ jobs:
       test: ${{ steps.before.outputs.test }}
     if: needs.gate.outputs.make == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 240     # script ~3 min, stills ~4 min per version, final 3D render on CPU ~40-70 min
+    # setup + script + voice + stills <= ~25 min, then the final 3D render on CPU: ~8 s per frame on a fast runner, up to
+    # ~17 s on a slow one (config.yaml studio.render_timeout_minutes 315 covers a 36 s video there). Max on GitHub: 360.
+    timeout-minutes: 345
     env:
       GH_TOKEN: ${{ github.token }}
       TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test && !inputs.chain }}
