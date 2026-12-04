@@ -432,6 +432,15 @@
       "language": "hi",
       "video_id": "20261204-081122-hi-the-jobless-ceo",
       "created": "2026-12-04T09:58+05:30"
+    },
+    {
+      "canonical_en": "Practicing pitch in my room, audience is my ceiling fan.",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Welcome to Demo Day, live from my office.",
+      "twist": "My only audience is a dusty ceiling fan spinning slowly.",
+      "language": "hi",
+      "video_id": "20261204-142937-hi-startup-pitch",
+      "created": "2026-12-04T16:32+05:30"
     }
   ],
   "backlog": [
@@ -519,23 +528,6 @@
       },
       "language": null,
       "added": "2026-11-30T11:53+05:30"
-    },
-    {
-      "canonical_en": "Practicing pitch in my room, audience is my ceiling fan.",
-      "category": "practising his startup reality show pitch in his room",
-      "hook": "Welcome to Demo Day, live from my office.",
-      "setup": "I outline the problem, solution, and market size.",
-      "twist": "My only audience is a dusty ceiling fan spinning slowly.",
-      "visual_gag": "Phone camera framing a ceiling fan with a sticky note that reads 'Investors?'.",
-      "scores": {
-        "funny": 7,
-        "relatable": 5,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-04T08:09+05:30"
     },
     {
       "canonical_en": "Sharma ji's son is my benchmark.",

@@ -1498,6 +1498,32 @@
       "tag": "vid-20261204-081122-hi-the-jobless-ceo",
       "status": "queued",
       "created": "2026-12-04T09:58+05:30"
+    },
+    {
+      "id": "20261204-142937-hi-startup-pitch",
+      "title": "CEO ऑफ़ नथिंग 😂",
+      "topic": "Startup Pitch",
+      "canonical_en": "Practicing pitch in my room, audience is my ceiling fan.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "main paanch baje uthta hoon kyunki empire khud nahi bante",
+      "duration": 28.61,
+      "look": {
+        "main": "street",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261204-142937-hi-startup-pitch",
+      "status": "queued",
+      "created": "2026-12-04T16:32+05:30"
     }
   ],
   "missed_slots": [
