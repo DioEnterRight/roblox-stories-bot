@@ -1837,6 +1837,32 @@
       "tag": "vid-20261205-172422-en-stakeholder-management",
       "status": "queued",
       "created": "2026-12-05T19:23+05:30"
+    },
+    {
+      "id": "20261205-195934-en-digital-detox",
+      "title": "Mastering the unannounced sabbatical 🧘‍♂️",
+      "topic": "Digital detox",
+      "canonical_en": "He claims he took a mandatory executive unplugged retreat, but he accidentally locked himself out of his apartment in a bathrobe.",
+      "language": "en",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "True CEOs know when to trigger an unannounced sabbatical to reset mental bandwidth.",
+      "duration": 29.61,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261205-195934-en-digital-detox",
+      "status": "queued",
+      "created": "2026-12-05T22:06+05:30"
     }
   ],
   "missed_slots": [

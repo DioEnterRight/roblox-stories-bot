@@ -531,6 +531,15 @@
       "language": "en",
       "video_id": "20261205-172422-en-stakeholder-management",
       "created": "2026-12-05T19:23+05:30"
+    },
+    {
+      "canonical_en": "He claims he took a mandatory executive unplugged retreat, but he accidentally locked himself out of his apartment in a bathrobe.",
+      "category": "vacation and leave",
+      "hook": "True CEOs know when to trigger an unannounced offline sabbatical to reset mental bandwidth.",
+      "twist": "He got locked out in the building hallway in a suit jacket and boxers.",
+      "language": "en",
+      "video_id": "20261205-195934-en-digital-detox",
+      "created": "2026-12-05T22:06+05:30"
     }
   ],
   "backlog": [
@@ -601,23 +610,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he took a mandatory executive unplugged retreat, but he accidentally locked himself out of his apartment in a bathrobe.",
-      "category": "vacation and leave",
-      "hook": "True CEOs know when to trigger an unannounced offline sabbatical to reset mental bandwidth.",
-      "setup": "Taking an intentional 8-hour digital detox in an open-air environment.",
-      "twist": "He got locked out in the building hallway in a suit jacket and boxers.",
-      "visual_gag": "Sitting cross-legged on a hallway welcome mat taking notes on a paper napkin while a neighbor stares.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 9,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-04T23:36+05:30"
     },
     {
       "canonical_en": "He boasts about using a strict polyphasic sleep routine, but he's just passing out from exhaustion on his keyboard.",
