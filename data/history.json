@@ -1716,8 +1716,13 @@
       "critic_score": 6.0,
       "studio_score": 4.5,
       "tag": "vid-20261205-050043-hi-repurposing-old-exam-books",
-      "status": "queued",
-      "created": "2026-12-05T07:09+05:30"
+      "status": "published",
+      "created": "2026-12-05T07:09+05:30",
+      "slot": "2026-12-05 13:30",
+      "ig_media_id": "18343329526260751",
+      "ig_link": "https://www.instagram.com/reel/DgjzS-ZIPOg/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T13:31+05:30"
     },
     {
       "id": "20261205-075906-hi-procurement-negotiation",
