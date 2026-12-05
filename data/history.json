@@ -1684,8 +1684,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261205-013902-en-real-estate-negotiation",
-      "status": "queued",
-      "created": "2026-12-05T04:05+05:30"
+      "status": "published",
+      "created": "2026-12-05T04:05+05:30",
+      "slot": "2026-12-05 10:30",
+      "ig_media_id": "18611959378065971",
+      "ig_link": "https://www.instagram.com/reel/DgjewExOCc7/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T10:32+05:30"
     },
     {
       "id": "20261205-050043-hi-repurposing-old-exam-books",
