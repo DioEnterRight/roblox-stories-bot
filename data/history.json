@@ -1778,8 +1778,13 @@
       "critic_score": 8.0,
       "studio_score": 5.0,
       "tag": "vid-20261205-105921-hi-strategic-marriage-merger",
-      "status": "queued",
-      "created": "2026-12-05T13:02+05:30"
+      "status": "published",
+      "created": "2026-12-05T13:02+05:30",
+      "slot": "2026-12-05 19:30",
+      "ig_media_id": "17977157865177854",
+      "ig_link": "https://www.instagram.com/reel/Dgkd9KJqL_g/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T19:44+05:30"
     },
     {
       "id": "20261205-135832-hi-housing-society-whatsapp-gro",
