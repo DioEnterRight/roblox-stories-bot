@@ -522,6 +522,15 @@
       "language": "hi",
       "video_id": "20261205-135832-hi-housing-society-whatsapp-gro",
       "created": "2026-12-05T17:22+05:30"
+    },
+    {
+      "canonical_en": "He claims he gave an executive presentation to tough stakeholders, but his mom was throwing a trash bag at him.",
+      "category": "family asking about the job",
+      "hook": "Managing high-pressure stakeholder pushback requires clear boundary control and poise.",
+      "twist": "His mom opens his bedroom door and tosses a trash bag at his feet.",
+      "language": "en",
+      "video_id": "20261205-172422-en-stakeholder-management",
+      "created": "2026-12-05T19:23+05:30"
     }
   ],
   "backlog": [
@@ -592,23 +601,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he gave an executive presentation to tough stakeholders, but his mom was throwing a trash bag at him.",
-      "category": "family asking about the job",
-      "hook": "Managing high-pressure stakeholder pushback requires clear boundary control and poise.",
-      "setup": "Handling aggressive Q&A from critical early-stage key advisors.",
-      "twist": "His mom opens his bedroom door and tosses a trash bag at his feet.",
-      "visual_gag": "He holds a black trash bag like a corporate trophy while clicking through slides projected on his wardrobe.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-04T23:36+05:30"
     },
     {
       "canonical_en": "He claims he took a mandatory executive unplugged retreat, but he accidentally locked himself out of his apartment in a bathrobe.",

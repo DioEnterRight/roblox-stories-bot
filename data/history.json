@@ -1806,6 +1806,32 @@
       "tag": "vid-20261205-135832-hi-housing-society-whatsapp-gro",
       "status": "queued",
       "created": "2026-12-05T17:22+05:30"
+    },
+    {
+      "id": "20261205-172422-en-stakeholder-management",
+      "title": "Mastering high-stakes pushback 💼",
+      "topic": "stakeholder management",
+      "canonical_en": "He claims he gave an executive presentation to tough stakeholders, but his mom was throwing a trash bag at him.",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "In high-stakes stakeholder meetings, poise is non-negotiable.",
+      "duration": 28.01,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261205-172422-en-stakeholder-management",
+      "status": "queued",
+      "created": "2026-12-05T19:23+05:30"
     }
   ],
   "missed_slots": [
