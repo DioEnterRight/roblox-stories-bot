@@ -1871,8 +1871,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261205-195934-en-digital-detox",
-      "status": "queued",
-      "created": "2026-12-05T22:06+05:30"
+      "status": "published",
+      "created": "2026-12-05T22:06+05:30",
+      "slot": "2026-12-06 04:30",
+      "ig_media_id": "18657598639043298",
+      "ig_link": "https://www.instagram.com/reel/DglaTclBg6n/",
+      "ig_state": "posted",
+      "published_at": "2026-12-06T04:31+05:30"
     },
     {
       "id": "20261205-225853-en-productivity-hacks",
