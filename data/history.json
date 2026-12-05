@@ -1653,8 +1653,13 @@
       "critic_score": 5.0,
       "studio_score": 5.5,
       "tag": "vid-20261204-233912-en-networking-breakfast",
-      "status": "queued",
-      "created": "2026-12-05T01:37+05:30"
+      "status": "published",
+      "created": "2026-12-05T01:37+05:30",
+      "slot": "2026-12-05 07:30",
+      "ig_media_id": "17996205330083754",
+      "ig_link": "https://www.instagram.com/reel/DgjKG3ex1j4/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T07:31+05:30"
     },
     {
       "id": "20261205-013902-en-real-estate-negotiation",
