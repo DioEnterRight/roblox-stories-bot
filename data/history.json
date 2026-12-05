@@ -1713,6 +1713,32 @@
       "tag": "vid-20261205-050043-hi-repurposing-old-exam-books",
       "status": "queued",
       "created": "2026-12-05T07:09+05:30"
+    },
+    {
+      "id": "20261205-075906-hi-procurement-negotiation",
+      "title": "Auto Negotiation Like a CEO 😂",
+      "topic": "procurement negotiation",
+      "canonical_en": "He calls bargaining with an auto driver a procurement negotiation.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "main kabhi market price nahi manta, main service value fir se define karta hoon",
+      "duration": 32.51,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261205-075906-hi-procurement-negotiation",
+      "status": "queued",
+      "created": "2026-12-05T10:15+05:30"
     }
   ],
   "missed_slots": [

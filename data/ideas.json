@@ -495,6 +495,15 @@
       "language": "hi",
       "video_id": "20261205-050043-hi-repurposing-old-exam-books",
       "created": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls bargaining with an auto driver a procurement negotiation.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "I never accept the market price; I redefine what the service is worth.",
+      "twist": "He's begging an auto driver to go to the station for 20 rupees instead of 30.",
+      "language": "hi",
+      "video_id": "20261205-075906-hi-procurement-negotiation",
+      "created": "2026-12-05T10:15+05:30"
     }
   ],
   "backlog": [
@@ -633,23 +642,6 @@
       },
       "language": "en",
       "added": "2026-12-04T23:36+05:30"
-    },
-    {
-      "canonical_en": "He calls bargaining with an auto driver a procurement negotiation.",
-      "category": "bargaining with an auto driver on the street",
-      "hook": "I never accept the market price; I redefine what the service is worth.",
-      "setup": "He explains how he uses leverage and alternative sourcing to drive down operational costs.",
-      "twist": "He's begging an auto driver to go to the station for 20 rupees instead of 30.",
-      "visual_gag": "The CEO pointing aggressively at a broken auto-meter while sweating in the sun.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-05T07:09+05:30"
     },
     {
       "canonical_en": "He calls his matrimonial biodata a merger and acquisition proposal.",
