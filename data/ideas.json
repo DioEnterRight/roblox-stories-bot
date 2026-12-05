@@ -513,6 +513,15 @@
       "language": "hi",
       "video_id": "20261205-105921-hi-strategic-marriage-merger",
       "created": "2026-12-05T13:02+05:30"
+    },
+    {
+      "canonical_en": "He calls the housing society WhatsApp group his regional stakeholder council.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Effective governance starts at the micro-level with active stakeholder engagement.",
+      "twist": "He's getting scolded on WhatsApp for his bucket leaking on the neighbor's balcony.",
+      "language": "hi",
+      "video_id": "20261205-135832-hi-housing-society-whatsapp-gro",
+      "created": "2026-12-05T17:22+05:30"
     }
   ],
   "backlog": [
@@ -651,23 +660,6 @@
       },
       "language": "en",
       "added": "2026-12-04T23:36+05:30"
-    },
-    {
-      "canonical_en": "He calls the housing society WhatsApp group his regional stakeholder council.",
-      "category": "the housing society WhatsApp group",
-      "hook": "Effective governance starts at the micro-level with active stakeholder engagement.",
-      "setup": "He talks about managing infrastructure disputes and optimizing community resources.",
-      "twist": "He's getting scolded on WhatsApp for his bucket leaking on the neighbor's balcony.",
-      "visual_gag": "A phone screen showing 'Society Group' with 47 unread messages complaining about his leaking AC.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-05T07:09+05:30"
     },
     {
       "canonical_en": "He calls a 5-rupee cashback his passive income stream.",

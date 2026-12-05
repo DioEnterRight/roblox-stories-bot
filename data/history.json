@@ -1780,6 +1780,32 @@
       "tag": "vid-20261205-105921-hi-strategic-marriage-merger",
       "status": "queued",
       "created": "2026-12-05T13:02+05:30"
+    },
+    {
+      "id": "20261205-135832-hi-housing-society-whatsapp-gro",
+      "title": "Stakeholder Management 101 🏢",
+      "topic": "Housing Society WhatsApp Group",
+      "canonical_en": "He calls the housing society WhatsApp group his regional stakeholder council.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "main subah paanch baje uthta hoon, kyonki mere stakeholders ko mere executive update chahiye.",
+      "duration": 30.38,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261205-135832-hi-housing-society-whatsapp-gro",
+      "status": "queued",
+      "created": "2026-12-05T17:22+05:30"
     }
   ],
   "missed_slots": [
