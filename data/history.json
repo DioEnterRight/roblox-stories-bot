@@ -1681,6 +1681,33 @@
       "tag": "vid-20261205-013902-en-real-estate-negotiation",
       "status": "queued",
       "created": "2026-12-05T04:05+05:30"
+    },
+    {
+      "id": "20261205-050043-hi-repurposing-old-exam-books",
+      "title": "Knowledge is Wealth 📚",
+      "topic": "Repurposing old exam books",
+      "canonical_en": "He calls his failed competitive exam books his research and development archives.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "gyan wo currency hai jo kabhi kam nahi hoti",
+      "duration": 32.34,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261205-050043-hi-repurposing-old-exam-books",
+      "status": "queued",
+      "created": "2026-12-05T07:09+05:30"
     }
   ],
   "missed_slots": [

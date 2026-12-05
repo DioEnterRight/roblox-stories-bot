@@ -486,6 +486,15 @@
       "language": "en",
       "video_id": "20261205-013902-en-real-estate-negotiation",
       "created": "2026-12-05T04:05+05:30"
+    },
+    {
+      "canonical_en": "He calls his failed competitive exam books his research and development archives.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "Knowledge is the only currency that doesn't depreciate over time.",
+      "twist": "He's using 5-year-old 'Bank PO Exam' guidebooks as a stand for his broken laptop.",
+      "language": "hi",
+      "video_id": "20261205-050043-hi-repurposing-old-exam-books",
+      "created": "2026-12-05T07:09+05:30"
     }
   ],
   "backlog": [
@@ -624,6 +633,74 @@
       },
       "language": "en",
       "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He calls bargaining with an auto driver a procurement negotiation.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "I never accept the market price; I redefine what the service is worth.",
+      "setup": "He explains how he uses leverage and alternative sourcing to drive down operational costs.",
+      "twist": "He's begging an auto driver to go to the station for 20 rupees instead of 30.",
+      "visual_gag": "The CEO pointing aggressively at a broken auto-meter while sweating in the sun.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls his matrimonial biodata a merger and acquisition proposal.",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook": "In this economy, the most important deal you'll ever sign is a strategic merger.",
+      "setup": "He talks about vetting potential partners based on their asset portfolio and long-term synergy.",
+      "twist": "It's his biodata PDF titled 'Project Soulmate' sent to a Rishta Aunty.",
+      "visual_gag": "A WhatsApp chat with 'Sima Aunty' showing a 12-page PDF titled 'CEO Merger Prospectus'.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls the housing society WhatsApp group his regional stakeholder council.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Effective governance starts at the micro-level with active stakeholder engagement.",
+      "setup": "He talks about managing infrastructure disputes and optimizing community resources.",
+      "twist": "He's getting scolded on WhatsApp for his bucket leaking on the neighbor's balcony.",
+      "visual_gag": "A phone screen showing 'Society Group' with 47 unread messages complaining about his leaking AC.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls a 5-rupee cashback his passive income stream.",
+      "category": "phone payments and cashback offers",
+      "hook": "Wealth isn't built overnight; it's a series of automated revenue streams.",
+      "setup": "He brags about his algorithmic wealth generation that yields returns every single hour.",
+      "twist": "He's celebrating because he got a 'Flat ₹5' cashback on a mobile recharge.",
+      "visual_gag": "The screen shows a 'Scratch Card' revealing exactly 2 rupees cashback.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-05T07:09+05:30"
     }
   ]
 }
