@@ -1744,6 +1744,32 @@
       "tag": "vid-20261205-075906-hi-procurement-negotiation",
       "status": "queued",
       "created": "2026-12-05T10:15+05:30"
+    },
+    {
+      "id": "20261205-105921-hi-strategic-marriage-merger",
+      "title": "CEO ki Strategic Shaadi 💍",
+      "topic": "Strategic marriage merger",
+      "canonical_en": "He calls his matrimonial biodata a merger and acquisition proposal.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook_line": "is economy mein sahi partner chunna ek bahut bada strategic merger hai",
+      "duration": 31.74,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#5CE1FF",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261205-105921-hi-strategic-marriage-merger",
+      "status": "queued",
+      "created": "2026-12-05T13:02+05:30"
     }
   ],
   "missed_slots": [
