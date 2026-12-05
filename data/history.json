@@ -1868,6 +1868,32 @@
       "tag": "vid-20261205-195934-en-digital-detox",
       "status": "queued",
       "created": "2026-12-05T22:06+05:30"
+    },
+    {
+      "id": "20261205-225853-en-productivity-hacks",
+      "title": "Mastering the Micro-Charged Sleep Hack ⚡",
+      "topic": "productivity hacks",
+      "canonical_en": "He boasts about using a strict polyphasic sleep routine, but he's just passing out from exhaustion on his keyboard.",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "Eight hours of sleep is a legacy mindset; I run on six micro-charged twenty-minute power cycles.",
+      "duration": 34.94,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261205-225853-en-productivity-hacks",
+      "status": "queued",
+      "created": "2026-12-06T01:19+05:30"
     }
   ],
   "missed_slots": [

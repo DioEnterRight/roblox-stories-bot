@@ -540,6 +540,15 @@
       "language": "en",
       "video_id": "20261205-195934-en-digital-detox",
       "created": "2026-12-05T22:06+05:30"
+    },
+    {
+      "canonical_en": "He boasts about using a strict polyphasic sleep routine, but he's just passing out from exhaustion on his keyboard.",
+      "category": "productivity hacks",
+      "hook": "Eight hours of sleep is a legacy mindset; I run on six micro-charged 20-minute power cycles.",
+      "twist": "He is simply fainting onto his desk from severe sleep deprivation.",
+      "language": "en",
+      "video_id": "20261205-225853-en-productivity-hacks",
+      "created": "2026-12-06T01:19+05:30"
     }
   ],
   "backlog": [
@@ -610,23 +619,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He boasts about using a strict polyphasic sleep routine, but he's just passing out from exhaustion on his keyboard.",
-      "category": "productivity hacks",
-      "hook": "Eight hours of sleep is a legacy mindset; I run on six micro-charged 20-minute power cycles.",
-      "setup": "Optimizing human biology to maximize work output across a 24-hour cycle.",
-      "twist": "He is simply fainting onto his desk from severe sleep deprivation.",
-      "visual_gag": "He lifts his head from the desk revealing a key print stamped across his forehead in red ink.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-04T23:36+05:30"
     },
     {
       "canonical_en": "He claims Q3 digital infrastructure costs dropped by 100%, but his Wi-Fi was cut off for non-payment.",
