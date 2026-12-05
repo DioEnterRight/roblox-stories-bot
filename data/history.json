@@ -1559,8 +1559,191 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261204-163455-en-product-launch",
+      "status": "published",
+      "created": "2026-12-04T18:44+05:30",
+      "slot": "2026-12-05 01:30",
+      "ig_media_id": "17904316002389576",
+      "ig_link": "https://www.instagram.com/reel/Dgig9LzA4Af/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T01:32+05:30"
+    },
+    {
+      "id": "20261204-185919-hi-beating-sharma-ji-s-son-on-w",
+      "title": "Sharma Ji vs The CEO 📈",
+      "topic": "Beating Sharma ji's son on WhatsApp",
+      "canonical_en": "Sharma ji's son is my benchmark.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "Jab Sharma ji ke bete ka startup shuru hua, main pehle se global scale par tha.",
+      "duration": 33.6,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261204-185919-hi-beating-sharma-ji-s-son-on-w",
+      "status": "published",
+      "created": "2026-12-04T21:28+05:30",
+      "slot": "2026-12-04 22:30",
+      "ig_media_id": "18157642306531765",
+      "ig_link": "https://www.instagram.com/reel/DgiMaOeK97o/",
+      "ig_state": "posted",
+      "published_at": "2026-12-04T22:32+05:30"
+    },
+    {
+      "id": "20261204-213127-en-hiring-process",
+      "title": "How I Run Executive Hiring 👔",
+      "topic": "hiring process",
+      "canonical_en": "He boasts about running rigorous multi-round candidate interviews, but he is interviewing his own mirror reflection.",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "My talent acquisition filter is brutal. Standard candidates don't survive round four.",
+      "duration": 29.2,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261204-213127-en-hiring-process",
+      "status": "published",
+      "created": "2026-12-04T23:36+05:30",
+      "slot": "2026-12-05 04:30",
+      "ig_media_id": "18142366837634490",
+      "ig_link": "https://www.instagram.com/reel/Dgi1pusBsuw/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T04:32+05:30"
+    },
+    {
+      "id": "20261204-233912-en-networking-breakfast",
+      "title": "How to network with top CEOs 🥐",
+      "topic": "Networking Breakfast",
+      "canonical_en": "He boasts about attending an exclusive executive breakfast summit, but he snuck into a hotel lobby for free continental muffins.",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "High net worth networking requires showing up where industry leaders eat.",
+      "duration": 29.72,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FF9D2E",
+        "locations": [
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261204-233912-en-networking-breakfast",
+      "status": "published",
+      "created": "2026-12-05T01:37+05:30",
+      "slot": "2026-12-05 07:30",
+      "ig_media_id": "17996205330083754",
+      "ig_link": "https://www.instagram.com/reel/DgjKG3ex1j4/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T07:31+05:30"
+    },
+    {
+      "id": "20261205-013902-en-real-estate-negotiation",
+      "title": "Mastering the Lease Renegotiation 🏢",
+      "topic": "Real estate negotiation",
+      "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "Real estate is all about leverage, so today I called a strategic valuation meeting with my lead property partner.",
+      "duration": 33.11,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261205-013902-en-real-estate-negotiation",
+      "status": "published",
+      "created": "2026-12-05T04:05+05:30",
+      "slot": "2026-12-05 10:30",
+      "ig_media_id": "18611959378065971",
+      "ig_link": "https://www.instagram.com/reel/DgjewExOCc7/",
+      "ig_state": "posted",
+      "published_at": "2026-12-05T10:32+05:30"
+    },
+    {
+      "id": "20261205-050043-hi-repurposing-old-exam-books",
+      "title": "Knowledge is Wealth 📚",
+      "topic": "Repurposing old exam books",
+      "canonical_en": "He calls his failed competitive exam books his research and development archives.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "gyan wo currency hai jo kabhi kam nahi hoti",
+      "duration": 32.34,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261205-050043-hi-repurposing-old-exam-books",
       "status": "queued",
-      "created": "2026-12-04T18:44+05:30"
+      "created": "2026-12-05T07:09+05:30"
+    },
+    {
+      "id": "20261205-075906-hi-procurement-negotiation",
+      "title": "Auto Negotiation Like a CEO 😂",
+      "topic": "procurement negotiation",
+      "canonical_en": "He calls bargaining with an auto driver a procurement negotiation.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "main kabhi market price nahi manta, main service value fir se define karta hoon",
+      "duration": 32.51,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261205-075906-hi-procurement-negotiation",
+      "status": "queued",
+      "created": "2026-12-05T10:15+05:30"
     }
   ],
   "missed_slots": [

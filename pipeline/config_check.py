@@ -45,6 +45,9 @@ def validate(cfg):
         for k in ("name", "prompt", "edge_voice", "kokoro_voice", "tts_lang"):
             _need(isinstance(p.get(k), str) and p[k], f"languages.{l}.{k} is missing")
         _num(p, "words_per_second", 1.5, 4.0, f"languages.{l}")
+        if "max_words" in p:
+            _num(p, "max_words", 30, 200, f"languages.{l}")
+            _need(p["max_words"] > (cfg.get("writing") or {}).get("min_words", 0), f"languages.{l}.max_words must be above writing.min_words")
     for l in s["languages"]:
         _need(l in enabled, f"schedule.languages uses {l!r}, which is not in languages.enabled")
     v = cfg.get("voice") or {}
@@ -62,7 +65,7 @@ def validate(cfg):
         rel = (langs.get(l) or {}).get("niche")
         f = ROOT / str(rel or "")
         _need(isinstance(rel, str) and rel and f.is_file(), f"languages.{l}.niche must point at the channel skill's NICHE.md (got {rel!r})")
-        block = re.search(r"<!-- packet:niche -->\n(.*?)<!-- /packet -->", f.read_text(encoding="utf-8"), re.S)
+        block = re.search(r"<!-- packet:niche -->\n(.*?)<!-- /packet -->", f.read_text(encoding="utf-8"), re.DOTALL)
         _need(
             block and sum(x.startswith("- ") for x in block.group(1).splitlines()) >= 3,
             f"{rel}: needs a <!-- packet:niche --> block with at least 3 '- situation' lines",

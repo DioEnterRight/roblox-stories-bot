@@ -16,6 +16,7 @@ from . import analytics, branding, compiler, engine, ideas, languages, llm, qc, 
 from .common import OUT, load_config, load_history, log, now_ist, run, save_history, slugify
 
 LENGTH_MARGIN = 0.25  # seconds kept under video.max_seconds for the mp4 container (measured +0.00-0.02 s, 48 videos)
+MAX_SPEEDUP = 1.12  # a voice a little too long is played up to 12% faster (Hindi 139 wpm -> 156; 161 wpm is read naturally)
 
 
 def performance_summary(stats, language):
@@ -24,7 +25,7 @@ def performance_summary(stats, language):
     if len(rows) < 4:
         return "(not enough data yet)"
     rows.sort(key=lambda r: sum(r["views"].values()), reverse=True)
-    fmt = lambda r: f"- {r.get('topic') or r.get('title')}: {sum(r['views'].values())} views"  # noqa: E731
+    fmt = lambda r: f"- {r.get('topic') or r.get('title')}: {sum(r['views'].values())} views"
     return "Did best:\n" + "\n".join(fmt(r) for r in rows[:3]) + "\nDid worst:\n" + "\n".join(fmt(r) for r in rows[-3:])
 
 
@@ -44,6 +45,15 @@ def get_script(cfg, history, stats, lp, session, test):
         except (llm.LLMUnavailable, RuntimeError, ValueError) as e:
             log(f"writing with models failed ({str(e)[:240]}); using the offline script bank", "WARN")
     return writer.from_bank(cfg, history, lp), None
+
+
+def fit_speed(cfg, script, words, vmax):
+    """the smallest speed-up (steps of 0.01, at most MAX_SPEEDUP) that brings the video under vmax; None if none does"""
+    for i in range(1, round((MAX_SPEEDUP - 1) * 100) + 1):
+        f = 1 + i / 100
+        if compiler.reel_seconds(cfg, script, voice.scale_words(words, f)) <= vmax - 0.05:  # 0.05 s for atempo's rounding
+            return f
+    return None
 
 
 def produce_one(cfg, history, stats, language, test, preview=False):
@@ -74,6 +84,11 @@ def produce_one(cfg, history, stats, language, test, preview=False):
         # render timeout); the mp4 runs ~0.02 s past the composition, the margin keeps qc.check's max_seconds safe
         seconds = compiler.reel_seconds(cfg, script, words)
         vmin, vmax = cfg["video"]["min_seconds"], cfg["video"]["max_seconds"] - LENGTH_MARGIN
+        f = fit_speed(cfg, script, words, vmax) if seconds > vmax else None
+        if f:
+            words = voice.speed_up(engine.project_dir(slug), words, f)
+            before, seconds = seconds, compiler.reel_seconds(cfg, script, words)
+            log(f"the video would be {before:.1f}s: voice played {f:.2f}x faster -> {seconds:.1f}s")
         if not vmin <= seconds <= vmax:
             raise RuntimeError(f"the video would be {seconds:.1f}s (allowed {vmin}-{vmax:g}s): the script is too {'short' if seconds < vmin else 'long'}")
         final, report = studio.make(cfg, script, words, look, slug, work, session, preview)
@@ -175,7 +190,7 @@ def main():
             if args.release:
                 queue(history, work, meta, idea)
             log(f"Done: {work / 'final.mp4'}")
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             failed.append(language)
             log(f"FAILED ({language}): {str(e)[:600]}", "ERROR")
             if args.test:

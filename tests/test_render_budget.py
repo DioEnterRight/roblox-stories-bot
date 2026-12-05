@@ -80,9 +80,11 @@ def _words(voice_seconds):
     return {"duration": voice_seconds, "lines": lines, "words": [w for l in lines for w in l["words"]]}
 
 
-@pytest.mark.parametrize("voice_seconds,renders", [(36.2, False), (35.35, True), (21.3, True)])
+@pytest.mark.parametrize("voice_seconds,renders", [(38.5, True), (36.2, True), (35.35, True), (21.3, True), (45.0, False)])
 def test_the_length_gate_runs_right_after_the_voice(cfg, monkeypatch, tmp_path, voice_seconds, renders):
-    """36.2 s of voice = the 36.5 s video that timed out; 35.35 s = the 35.7 s one posted on 12-03 (the longest)."""
+    """36.2 s of voice = the 36.5 s video that timed out; 38.5 s = the Hindi voice refused by Make 47341859250 (12-04):
+    both now play up to MAX_SPEEDUP faster and fit. 35.35 s = the 35.7 s one posted on 12-03 (the longest, no speed-up).
+    45 s would need 1.27x: still refused before any rendering."""
     script = {"title": "Startup pitch", "topic": "startup pitch", "lines": [{"text": "a", "caption": "a"}]}
     look = {"main": "ceo", "main_mood": "calm", "locations": ["office"], "music_style": "keys"}
     monkeypatch.setattr(produce, "OUT", tmp_path)
@@ -91,11 +93,15 @@ def test_the_length_gate_runs_right_after_the_voice(cfg, monkeypatch, tmp_path, 
     monkeypatch.setattr(produce.engine, "project_dir", lambda slug: tmp_path)
     monkeypatch.setattr(produce.engine, "cleanup", lambda slug: None)
     monkeypatch.setattr(produce.voice, "synthesize", lambda *a, **k: (_words(voice_seconds), voice_seconds, "edge"))
+    monkeypatch.setattr(produce.voice, "speed_up", lambda project_dir, words, f: produce.voice.scale_words(words, f))
 
     class Reached(Exception):
         pass
 
-    def studio(*a, **k):
+    def studio(cfg, script, words, *a, **k):
+        seconds = produce.compiler.reel_seconds(cfg, script, words)
+        assert seconds <= cfg["video"]["max_seconds"] - produce.LENGTH_MARGIN
+        assert (seconds < voice_seconds) == (voice_seconds > 35.4)  # sped up only when it had to be
         raise Reached
 
     monkeypatch.setattr(produce.studio, "make", studio)

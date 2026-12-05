@@ -1,4 +1,5 @@
 import datetime as dt
+import itertools
 
 from pipeline import schedule
 from pipeline.common import IST
@@ -24,7 +25,7 @@ def test_languages_alternate_without_a_time_map(cfg):
     c["schedule"]["languages"] = ["en", "hi"]
     now = dt.datetime(2026, 11, 26, 0, 0, tzinfo=IST)
     langs = [l for _, l in schedule.upcoming(c, now, 20)]
-    assert all(a != b for a, b in zip(langs, langs[1:])), "two slots in a row share a language"
+    assert all(a != b for a, b in itertools.pairwise(langs)), "two slots in a row share a language"
 
 
 def test_language_at_must_name_real_slots(cfg):

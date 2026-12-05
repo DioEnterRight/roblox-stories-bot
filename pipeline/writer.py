@@ -43,6 +43,11 @@ def _scores_overall(res):
         return 0.0
 
 
+def word_rules(cfg, lp):
+    """the writing limits for this language: a language may set its own max_words (Hindi speaks slower)"""
+    return {**cfg["writing"], **{k: lp[k] for k in ("max_words",) if k in lp}}
+
+
 def validate(script, lp, wcfg):
     """Clean the model's script in place and return a list of problems (empty = usable)."""
     problems = []
@@ -104,7 +109,7 @@ def _ask(session, system, user):
 
 
 def write(cfg, session, idea, lp, performance):
-    wcfg = cfg["writing"]
+    wcfg = word_rules(cfg, lp)
     rules = (PROMPTS / lp["prompt"]).read_text(encoding="utf-8")
     base = fill(
         prompt("script.md"),
@@ -187,7 +192,7 @@ def from_bank(cfg, history, lp, test=False):
     for s in bank(lp):
         if test or not ideas_mod.is_duplicate(s["canonical_en"], past, 0.85)[0]:
             s = json.loads(json.dumps(s))
-            problems = validate(s, lp, cfg["writing"])
+            problems = validate(s, lp, word_rules(cfg, lp))
             if problems and not test:
                 log(f"bank script {s['title']!r} breaks the rules: {problems}", "WARN")
                 continue

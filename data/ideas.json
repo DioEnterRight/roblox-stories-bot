@@ -450,6 +450,60 @@
       "language": "en",
       "video_id": "20261204-163455-en-product-launch",
       "created": "2026-12-04T18:44+05:30"
+    },
+    {
+      "canonical_en": "Sharma ji's son is my benchmark.",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "When Sharma ji's son got a startup, I was already scaling.",
+      "twist": "My 'users' are the five followers on my mom's Instagram.",
+      "language": "hi",
+      "video_id": "20261204-185919-hi-beating-sharma-ji-s-son-on-w",
+      "created": "2026-12-04T21:28+05:30"
+    },
+    {
+      "canonical_en": "He boasts about running rigorous multi-round candidate interviews, but he is interviewing his own mirror reflection.",
+      "category": "team and hiring",
+      "hook": "My talent acquisition filter is brutal; only the top 0.1% survive round four.",
+      "twist": "He is standing in front of a bathroom mirror interrogating his reflection.",
+      "language": "en",
+      "video_id": "20261204-213127-en-hiring-process",
+      "created": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He boasts about attending an exclusive executive breakfast summit, but he snuck into a hotel lobby for free continental muffins.",
+      "category": "networking events",
+      "hook": "High-net-worth networking requires showing up where the industry movers and shakers eat.",
+      "twist": "He is filling a briefcase with free croissants at a hotel lobby buffet.",
+      "language": "en",
+      "video_id": "20261204-233912-en-networking-breakfast",
+      "created": "2026-12-05T01:37+05:30"
+    },
+    {
+      "canonical_en": "He claims he is renegotiating corporate headquarters lease terms, but his landlord is aggressively banging on his bedroom door for past due rent.",
+      "category": "rent and the landlord",
+      "hook": "Real estate is all about leverage, so today I called a strategic valuation meeting with my lead property partner.",
+      "twist": "His landlord is loudly hammering on his bedroom door demanding cash.",
+      "language": "en",
+      "video_id": "20261205-013902-en-real-estate-negotiation",
+      "created": "2026-12-05T04:05+05:30"
+    },
+    {
+      "canonical_en": "He calls his failed competitive exam books his research and development archives.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "Knowledge is the only currency that doesn't depreciate over time.",
+      "twist": "He's using 5-year-old 'Bank PO Exam' guidebooks as a stand for his broken laptop.",
+      "language": "hi",
+      "video_id": "20261205-050043-hi-repurposing-old-exam-books",
+      "created": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls bargaining with an auto driver a procurement negotiation.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "I never accept the market price; I redefine what the service is worth.",
+      "twist": "He's begging an auto driver to go to the station for 20 rupees instead of 30.",
+      "language": "hi",
+      "video_id": "20261205-075906-hi-procurement-negotiation",
+      "created": "2026-12-05T10:15+05:30"
     }
   ],
   "backlog": [
@@ -522,21 +576,123 @@
       "added": "2026-11-26T21:14+05:30"
     },
     {
-      "canonical_en": "Sharma ji's son is my benchmark.",
-      "category": "being compared with Sharma ji's son on the family WhatsApp group",
-      "hook": "When Sharma ji's son got a startup, I was already scaling.",
-      "setup": "I share my latest user acquisition numbers.",
-      "twist": "My 'users' are the five followers on my mom's Instagram.",
-      "visual_gag": "WhatsApp screenshot with a single heart emoji and a mom's Instagram profile with 5 followers.",
+      "canonical_en": "He claims he gave an executive presentation to tough stakeholders, but his mom was throwing a trash bag at him.",
+      "category": "family asking about the job",
+      "hook": "Managing high-pressure stakeholder pushback requires clear boundary control and poise.",
+      "setup": "Handling aggressive Q&A from critical early-stage key advisors.",
+      "twist": "His mom opens his bedroom door and tosses a trash bag at his feet.",
+      "visual_gag": "He holds a black trash bag like a corporate trophy while clicking through slides projected on his wardrobe.",
       "scores": {
-        "funny": 6,
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He claims he took a mandatory executive unplugged retreat, but he accidentally locked himself out of his apartment in a bathrobe.",
+      "category": "vacation and leave",
+      "hook": "True CEOs know when to trigger an unannounced offline sabbatical to reset mental bandwidth.",
+      "setup": "Taking an intentional 8-hour digital detox in an open-air environment.",
+      "twist": "He got locked out in the building hallway in a suit jacket and boxers.",
+      "visual_gag": "Sitting cross-legged on a hallway welcome mat taking notes on a paper napkin while a neighbor stares.",
+      "scores": {
+        "funny": 8,
         "relatable": 7,
+        "originality": 9,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He boasts about using a strict polyphasic sleep routine, but he's just passing out from exhaustion on his keyboard.",
+      "category": "productivity hacks",
+      "hook": "Eight hours of sleep is a legacy mindset; I run on six micro-charged 20-minute power cycles.",
+      "setup": "Optimizing human biology to maximize work output across a 24-hour cycle.",
+      "twist": "He is simply fainting onto his desk from severe sleep deprivation.",
+      "visual_gag": "He lifts his head from the desk revealing a key print stamped across his forehead in red ink.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He claims Q3 digital infrastructure costs dropped by 100%, but his Wi-Fi was cut off for non-payment.",
+      "category": "quarterly results",
+      "hook": "In Q3, I aggressively slashed cloud infrastructure overhead to zero without compromising output.",
+      "setup": "Demonstrating radical cost-efficiency in server management and bandwidth utilization.",
+      "twist": "His internet was shut off for non-payment, forcing him offline.",
+      "visual_gag": "Dressed in a full tuxedo suit while playing the Chrome offline dinosaur game with intense focus.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
         "originality": 7,
-        "visual": 6,
-        "twist": 6
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-04T23:36+05:30"
+    },
+    {
+      "canonical_en": "He calls his matrimonial biodata a merger and acquisition proposal.",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook": "In this economy, the most important deal you'll ever sign is a strategic merger.",
+      "setup": "He talks about vetting potential partners based on their asset portfolio and long-term synergy.",
+      "twist": "It's his biodata PDF titled 'Project Soulmate' sent to a Rishta Aunty.",
+      "visual_gag": "A WhatsApp chat with 'Sima Aunty' showing a 12-page PDF titled 'CEO Merger Prospectus'.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
       },
       "language": "hi",
-      "added": "2026-12-04T08:09+05:30"
+      "added": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls the housing society WhatsApp group his regional stakeholder council.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Effective governance starts at the micro-level with active stakeholder engagement.",
+      "setup": "He talks about managing infrastructure disputes and optimizing community resources.",
+      "twist": "He's getting scolded on WhatsApp for his bucket leaking on the neighbor's balcony.",
+      "visual_gag": "A phone screen showing 'Society Group' with 47 unread messages complaining about his leaking AC.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-05T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls a 5-rupee cashback his passive income stream.",
+      "category": "phone payments and cashback offers",
+      "hook": "Wealth isn't built overnight; it's a series of automated revenue streams.",
+      "setup": "He brags about his algorithmic wealth generation that yields returns every single hour.",
+      "twist": "He's celebrating because he got a 'Flat ₹5' cashback on a mobile recharge.",
+      "visual_gag": "The screen shows a 'Scratch Card' revealing exactly 2 rupees cashback.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-05T07:09+05:30"
     }
   ]
 }

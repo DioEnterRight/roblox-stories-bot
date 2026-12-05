@@ -46,7 +46,7 @@ def test_make_chains_itself_only_while_slots_need_videos():
     wf = _load("make-video.yml")
     assert wf[True]["workflow_dispatch"]["inputs"]["chain"]["default"] is False and "actions" not in wf["permissions"]
     gate = wf["jobs"]["gate"]
-    assert "!inputs.chain" in gate["outputs"]["make"] and "inputs.chain" in [s for s in gate["steps"] if s.get("id") == "gate"][0]["if"]
+    assert "!inputs.chain" in gate["outputs"]["make"] and "inputs.chain" in next(s for s in gate["steps"] if s.get("id") == "gate")["if"]
     make = wf["jobs"]["make"]
     assert "!inputs.chain" in make["env"]["TEST"] and "actions" not in make.get("permissions", {})
     names = [s.get("name", "") for s in make["steps"]]
@@ -66,7 +66,7 @@ def test_post_can_be_started_like_the_timer():
     wf = _load("post-video.yml")
     assert wf[True]["workflow_dispatch"]["inputs"]["scheduled"]["default"] is False
     st = [s for job in wf["jobs"].values() for s in job["steps"]]
-    gate = [s for s in st if s.get("id") == "gate"][0]["run"]
+    gate = next(s for s in st if s.get("id") == "gate")["run"]
     assert 'inputs.scheduled }}" != "true"' in gate and "python -m pipeline.schedule" in gate
-    assert "!inputs.scheduled && '--now'" in [s for s in st if "pipeline.publish" in s.get("run", "")][0]["run"]
+    assert "!inputs.scheduled && '--now'" in next(s for s in st if "pipeline.publish" in s.get("run", ""))["run"]
     assert "-f scheduled=true" in _load("make-video.yml")["jobs"]["chain"]["steps"][-1]["run"]
