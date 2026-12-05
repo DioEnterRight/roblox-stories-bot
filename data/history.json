@@ -1899,6 +1899,33 @@
       "tag": "vid-20261205-225853-en-productivity-hacks",
       "status": "queued",
       "created": "2026-12-06T01:19+05:30"
+    },
+    {
+      "id": "20261206-015951-en-quarterly-results",
+      "title": "Zero‑Cost Cloud CEO 🦖",
+      "topic": "Quarterly results",
+      "canonical_en": "He claims Q3 digital infrastructure costs dropped by 100%, but his Wi-Fi was cut off for non-payment.",
+      "language": "en",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "I wake up at 5 am because empires don’t build themselves.",
+      "duration": 28.78,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261206-015951-en-quarterly-results",
+      "status": "queued",
+      "created": "2026-12-06T03:58+05:30"
     }
   ],
   "missed_slots": [

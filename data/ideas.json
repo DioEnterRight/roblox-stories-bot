@@ -549,6 +549,15 @@
       "language": "en",
       "video_id": "20261205-225853-en-productivity-hacks",
       "created": "2026-12-06T01:19+05:30"
+    },
+    {
+      "canonical_en": "He claims Q3 digital infrastructure costs dropped by 100%, but his Wi-Fi was cut off for non-payment.",
+      "category": "quarterly results",
+      "hook": "In Q3, I aggressively slashed cloud infrastructure overhead to zero without compromising output.",
+      "twist": "His internet was shut off for non-payment, forcing him offline.",
+      "language": "en",
+      "video_id": "20261206-015951-en-quarterly-results",
+      "created": "2026-12-06T03:58+05:30"
     }
   ],
   "backlog": [
@@ -619,23 +628,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims Q3 digital infrastructure costs dropped by 100%, but his Wi-Fi was cut off for non-payment.",
-      "category": "quarterly results",
-      "hook": "In Q3, I aggressively slashed cloud infrastructure overhead to zero without compromising output.",
-      "setup": "Demonstrating radical cost-efficiency in server management and bandwidth utilization.",
-      "twist": "His internet was shut off for non-payment, forcing him offline.",
-      "visual_gag": "Dressed in a full tuxedo suit while playing the Chrome offline dinosaur game with intense focus.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-04T23:36+05:30"
     },
     {
       "canonical_en": "He calls a 5-rupee cashback his passive income stream.",
