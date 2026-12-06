@@ -558,6 +558,15 @@
       "language": "en",
       "video_id": "20261206-015951-en-quarterly-results",
       "created": "2026-12-06T03:58+05:30"
+    },
+    {
+      "canonical_en": "He calls a 5-rupee cashback his passive income stream.",
+      "category": "phone payments and cashback offers",
+      "hook": "Wealth isn't built overnight; it's a series of automated revenue streams.",
+      "twist": "He's celebrating because he got a 'Flat ₹5' cashback on a mobile recharge.",
+      "language": "hi",
+      "video_id": "20261206-050045-hi-phone-payments-and-cashback",
+      "created": "2026-12-06T07:53+05:30"
     }
   ],
   "backlog": [
@@ -628,23 +637,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He calls a 5-rupee cashback his passive income stream.",
-      "category": "phone payments and cashback offers",
-      "hook": "Wealth isn't built overnight; it's a series of automated revenue streams.",
-      "setup": "He brags about his algorithmic wealth generation that yields returns every single hour.",
-      "twist": "He's celebrating because he got a 'Flat ₹5' cashback on a mobile recharge.",
-      "visual_gag": "The screen shows a 'Scratch Card' revealing exactly 2 rupees cashback.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-05T07:09+05:30"
     }
   ]
 }

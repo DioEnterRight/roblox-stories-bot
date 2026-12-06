@@ -1936,6 +1936,32 @@
       "tag": "vid-20261206-015951-en-quarterly-results",
       "status": "queued",
       "created": "2026-12-06T03:58+05:30"
+    },
+    {
+      "id": "20261206-050045-hi-phone-payments-and-cashback",
+      "title": "5₹ Cashback = Passive Income 😂",
+      "topic": "phone payments and cashback",
+      "canonical_en": "He calls a 5-rupee cashback his passive income stream.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "dhan raatonraat nahi banta ye automated revenue streams ka silsila hai",
+      "duration": 33.0,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 3.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261206-050045-hi-phone-payments-and-cashback",
+      "status": "queued",
+      "created": "2026-12-06T07:53+05:30"
     }
   ],
   "missed_slots": [
