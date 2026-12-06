@@ -2055,6 +2055,32 @@
       "tag": "vid-20261206-135838-hi-negotiating-rent-with-landlo",
       "status": "queued",
       "created": "2026-12-06T16:27+05:30"
+    },
+    {
+      "id": "20261206-165946-en-morning-routine",
+      "title": "Mastering the Morning Chill ❄️",
+      "topic": "Morning Routine",
+      "canonical_en": "He claims to be doing a cryotherapeutic cold plunge for peak performance but his shower is just broken.",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I dive into an ice bath at five a.m. while the world still hits snooze.",
+      "duration": 26.45,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261206-165946-en-morning-routine",
+      "status": "queued",
+      "created": "2026-12-06T18:49+05:30"
     }
   ],
   "missed_slots": [

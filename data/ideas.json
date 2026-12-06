@@ -594,6 +594,15 @@
       "language": "hi",
       "video_id": "20261206-135838-hi-negotiating-rent-with-landlo",
       "created": "2026-12-06T16:27+05:30"
+    },
+    {
+      "canonical_en": "He claims to be doing a cryotherapeutic cold plunge for peak performance but his shower is just broken.",
+      "category": "morning routine",
+      "hook": "I start every morning with a cold plunge to shock my system into a state of peak flow.",
+      "twist": "The landlord hasn't fixed the water heater in three weeks.",
+      "language": "en",
+      "video_id": "20261206-165946-en-morning-routine",
+      "created": "2026-12-06T18:49+05:30"
     }
   ],
   "backlog": [
@@ -698,6 +707,125 @@
       },
       "language": "hi",
       "added": "2026-12-06T09:50+05:30"
+    },
+    {
+      "canonical_en": "He claims to be integrating a high-tech haptic interface but he is just using a basic calculator.",
+      "category": "AI startup trend",
+      "hook": "Beta testing is for the weak; we ship our proprietary hardware straight to production.",
+      "setup": "The haptic feedback on our new diagnostic interface is designed for 100% user retention.",
+      "twist": "I'm just checking if 5318008 still looks like 'BOOBIES' when you turn it upside down.",
+      "visual_gag": "A close-up of a 1990s Casio calculator held with extreme professional intensity.",
+      "scores": {
+        "funny": 9,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 8,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to be managing a complex vesting schedule while asking his mom for lunch money.",
+      "category": "family asking about the job",
+      "hook": "My family doesn't understand the complexity of a long-term vesting schedule.",
+      "setup": "They see the lack of immediate cash flow, but I see the multi-million dollar exit strategy.",
+      "twist": "So anyway, Mom, I need ten dollars for a sandwich or I’m going to collapse.",
+      "visual_gag": "The CEO showing a complex 'Cap Table' drawn in crayon to a very tired-looking woman.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to be networking at an exclusive VIP lounge but he is waiting for free samples at a grocery store.",
+      "category": "networking events",
+      "hook": "Your network is your net worth, so I only frequent the most exclusive executive lounges.",
+      "setup": "I’m currently rubbing shoulders with high-net-worth individuals while discussing supply chain logistics.",
+      "twist": "I’ve been in this line for ten minutes and I still haven't gotten my cube of cheese.",
+      "visual_gag": "The CEO in a sharp suit standing behind a toddler in a supermarket aisle.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to have a 24/7 automated workforce but it is just his robot vacuum cleaner.",
+      "category": "team and hiring",
+      "hook": "I’ve officially transitioned to a 100% automated workforce.",
+      "setup": "Human capital is volatile, so I’ve invested in a team that works 24/7 without a single HR complaint.",
+      "twist": "My Chief of Operations just hit a chair leg and is spinning in circles.",
+      "visual_gag": "A Roomba with a small 'COO' sticky note on it stuck in a corner.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to be liquidating corporate assets to maximize liquidity but he is selling his old clothes at a thrift store.",
+      "category": "salary and payday",
+      "hook": "Today I’m liquidating several underperforming assets to maximize our Q4 liquidity.",
+      "setup": "A lean startup is a hungry startup, and we are trimming the fat to focus on core scalability.",
+      "twist": "The guy at the counter said he can only give me four dollars for these socks.",
+      "visual_gag": "A hand-drawn sign saying 'Flash Sale' on a pile of old t-shirts in a park.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to have pivoted to an asset-light work-from-anywhere model because he got evicted.",
+      "category": "rent and the landlord",
+      "hook": "We’ve officially pivoted to a 100% asset-light, work-from-anywhere model.",
+      "setup": "Fixed overhead is a relic of the industrial age; agility is the only currency that matters now.",
+      "twist": "Does this park bench have a three-prong outlet?",
+      "visual_gag": "The CEO sitting on a suitcase in a public park, typing on a laptop with no battery.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to be conducting a high-stakes location-independent retreat but he just moved from his bed to the floor.",
+      "category": "vacation and leave",
+      "hook": "I don't do holidays; I do location-independent deep work cycles.",
+      "setup": "Managing a global empire requires a constant change of scenery to stimulate the prefrontal cortex.",
+      "twist": "Today’s executive retreat is a three-foot migration from the mattress to the rug.",
+      "visual_gag": "The CEO lying face down on a rug with a laptop, next to an unmade bed.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-06T18:49+05:30"
     }
   ]
 }
