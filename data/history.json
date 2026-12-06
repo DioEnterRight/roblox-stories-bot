@@ -1965,8 +1965,13 @@
       "critic_score": 3.0,
       "studio_score": 4.0,
       "tag": "vid-20261206-050045-hi-phone-payments-and-cashback",
-      "status": "queued",
-      "created": "2026-12-06T07:53+05:30"
+      "status": "published",
+      "created": "2026-12-06T07:53+05:30",
+      "slot": "2026-12-06 13:30",
+      "ig_media_id": "18002789496045068",
+      "ig_link": "https://www.instagram.com/reel/DgmYHj4zyBi/",
+      "ig_state": "posted",
+      "published_at": "2026-12-06T13:31+05:30"
     },
     {
       "id": "20261206-075525-hi-tech-innovation-parody",
