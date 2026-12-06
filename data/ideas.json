@@ -621,6 +621,15 @@
       "language": "en",
       "video_id": "20261206-233634-en-equity-and-vesting",
       "created": "2026-12-07T01:16+05:30"
+    },
+    {
+      "canonical_en": "He claims to be networking at an exclusive VIP lounge but he is waiting for free samples at a grocery store.",
+      "category": "networking events",
+      "hook": "Your network is your net worth, so I only frequent the most exclusive executive lounges.",
+      "twist": "I’ve been in this line for ten minutes and I still haven't gotten my cube of cheese.",
+      "language": "en",
+      "video_id": "20261207-015902-en-vip-networking",
+      "created": "2026-12-07T04:13+05:30"
     }
   ],
   "backlog": [
@@ -725,23 +734,6 @@
       },
       "language": "hi",
       "added": "2026-12-06T09:50+05:30"
-    },
-    {
-      "canonical_en": "He claims to be networking at an exclusive VIP lounge but he is waiting for free samples at a grocery store.",
-      "category": "networking events",
-      "hook": "Your network is your net worth, so I only frequent the most exclusive executive lounges.",
-      "setup": "I’m currently rubbing shoulders with high-net-worth individuals while discussing supply chain logistics.",
-      "twist": "I’ve been in this line for ten minutes and I still haven't gotten my cube of cheese.",
-      "visual_gag": "The CEO in a sharp suit standing behind a toddler in a supermarket aisle.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-06T18:49+05:30"
     },
     {
       "canonical_en": "He claims to have a 24/7 automated workforce but it is just his robot vacuum cleaner.",

@@ -2149,6 +2149,32 @@
       "tag": "vid-20261206-233634-en-equity-and-vesting",
       "status": "queued",
       "created": "2026-12-07T01:16+05:30"
+    },
+    {
+      "id": "20261207-015902-en-vip-networking",
+      "title": "Networking with the elite 🧀",
+      "topic": "VIP Networking",
+      "canonical_en": "He claims to be networking at an exclusive VIP lounge but he is waiting for free samples at a grocery store.",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "I close million-dollar deals before my coffee even brews.",
+      "duration": 30.68,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261207-015902-en-vip-networking",
+      "status": "queued",
+      "created": "2026-12-07T04:13+05:30"
     }
   ],
   "missed_slots": [
