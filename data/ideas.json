@@ -603,6 +603,15 @@
       "language": "en",
       "video_id": "20261206-165946-en-morning-routine",
       "created": "2026-12-06T18:49+05:30"
+    },
+    {
+      "canonical_en": "He claims to be integrating a high-tech haptic interface but he is just using a basic calculator.",
+      "category": "AI startup trend",
+      "hook": "Beta testing is for the weak; we ship our proprietary hardware straight to production.",
+      "twist": "I'm just checking if 5318008 still looks like 'BOOBIES' when you turn it upside down.",
+      "language": "en",
+      "video_id": "20261206-195839-en-haptic-hardware",
+      "created": "2026-12-06T23:34+05:30"
     }
   ],
   "backlog": [
@@ -707,23 +716,6 @@
       },
       "language": "hi",
       "added": "2026-12-06T09:50+05:30"
-    },
-    {
-      "canonical_en": "He claims to be integrating a high-tech haptic interface but he is just using a basic calculator.",
-      "category": "AI startup trend",
-      "hook": "Beta testing is for the weak; we ship our proprietary hardware straight to production.",
-      "setup": "The haptic feedback on our new diagnostic interface is designed for 100% user retention.",
-      "twist": "I'm just checking if 5318008 still looks like 'BOOBIES' when you turn it upside down.",
-      "visual_gag": "A close-up of a 1990s Casio calculator held with extreme professional intensity.",
-      "scores": {
-        "funny": 9,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 8,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-06T18:49+05:30"
     },
     {
       "canonical_en": "He claims to be managing a complex vesting schedule while asking his mom for lunch money.",

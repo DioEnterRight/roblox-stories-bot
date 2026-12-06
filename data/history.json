@@ -2091,6 +2091,33 @@
       "tag": "vid-20261206-165946-en-morning-routine",
       "status": "queued",
       "created": "2026-12-06T18:49+05:30"
+    },
+    {
+      "id": "20261206-195839-en-haptic-hardware",
+      "title": "Shipping custom hardware today 📟",
+      "topic": "Haptic Hardware",
+      "canonical_en": "He claims to be integrating a high-tech haptic interface but he is just using a basic calculator.",
+      "language": "en",
+      "format": "ceo",
+      "category": "AI startup trend",
+      "hook_line": "I ship hardware before anyone else.",
+      "duration": 34.35,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261206-195839-en-haptic-hardware",
+      "status": "queued",
+      "created": "2026-12-06T23:34+05:30"
     }
   ],
   "missed_slots": [
