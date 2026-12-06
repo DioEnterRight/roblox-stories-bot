@@ -1934,8 +1934,13 @@
       "critic_score": 8.0,
       "studio_score": 7.0,
       "tag": "vid-20261206-015951-en-quarterly-results",
-      "status": "queued",
-      "created": "2026-12-06T03:58+05:30"
+      "status": "published",
+      "created": "2026-12-06T03:58+05:30",
+      "slot": "2026-12-06 10:30",
+      "ig_media_id": "18405711787205670",
+      "ig_link": "https://www.instagram.com/reel/DgmDkNExRb_/",
+      "ig_state": "posted",
+      "published_at": "2026-12-06T10:32+05:30"
     },
     {
       "id": "20261206-050045-hi-phone-payments-and-cashback",
