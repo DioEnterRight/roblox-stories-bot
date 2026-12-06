@@ -585,6 +585,15 @@
       "language": "hi",
       "video_id": "20261206-110438-hi-festive-shopping-and-bonus",
       "created": "2026-12-06T13:09+05:30"
+    },
+    {
+      "canonical_en": "He negotiates rent with landlord uncle as a strategic partnership.",
+      "category": "rent day and the landlord uncle",
+      "hook": "We’re restructuring the lease to create win‑win synergy.",
+      "twist": "The slide is a doodle of a house with ‘Pay now or else’ scribbled.",
+      "language": "hi",
+      "video_id": "20261206-135838-hi-negotiating-rent-with-landlo",
+      "created": "2026-12-06T16:27+05:30"
     }
   ],
   "backlog": [
@@ -655,23 +664,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He negotiates rent with landlord uncle as a strategic partnership.",
-      "category": "rent day and the landlord uncle",
-      "hook": "We’re restructuring the lease to create win‑win synergy.",
-      "setup": "Shows a PowerPoint slide titled ‘Rent Optimization’.",
-      "twist": "The slide is a doodle of a house with ‘Pay now or else’ scribbled.",
-      "visual_gag": "Landlord uncle holding a broom, slide projected on wall.",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-06T09:50+05:30"
     },
     {
       "canonical_en": "He answers family calls with a polished CEO update about his 'salary'.",
