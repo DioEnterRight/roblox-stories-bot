@@ -1993,6 +1993,32 @@
       "tag": "vid-20261206-075525-hi-tech-innovation-parody",
       "status": "queued",
       "created": "2026-12-06T09:50+05:30"
+    },
+    {
+      "id": "20261206-110438-hi-festive-shopping-and-bonus",
+      "title": "CEO ka Festive Bonus Flash Sale 🎉",
+      "topic": "festive shopping and bonus",
+      "canonical_en": "He announces a festive bonus while empty‑cart shopping online.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "festive season bonus and big online sale shopping",
+      "hook_line": "main paanch baje uthta hoon kyunki mere impact meetings 6 baje shuru hote hain",
+      "duration": 30.68,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261206-110438-hi-festive-shopping-and-bonus",
+      "status": "queued",
+      "created": "2026-12-06T13:09+05:30"
     }
   ],
   "missed_slots": [

@@ -576,6 +576,15 @@
       "language": "hi",
       "video_id": "20261206-075525-hi-tech-innovation-parody",
       "created": "2026-12-06T09:50+05:30"
+    },
+    {
+      "canonical_en": "He announces a festive bonus while empty‑cart shopping online.",
+      "category": "festive season bonus and big online sale shopping",
+      "hook": "Our Q4 bonus is unlocking the biggest flash sale of the year.",
+      "twist": "The ‘bonus’ is a discount code he stole from his own email.",
+      "language": "hi",
+      "video_id": "20261206-110438-hi-festive-shopping-and-bonus",
+      "created": "2026-12-06T13:09+05:30"
     }
   ],
   "backlog": [
@@ -646,23 +655,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He announces a festive bonus while empty‑cart shopping online.",
-      "category": "festive season bonus and big online sale shopping",
-      "hook": "Our Q4 bonus is unlocking the biggest flash sale of the year.",
-      "setup": "Clicks ‘Add to Cart’ on every deal while on a conference call.",
-      "twist": "The ‘bonus’ is a discount code he stole from his own email.",
-      "visual_gag": "Laptop screen filled with 'Buy 1 Get 1' banners, headset on.",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-06T09:50+05:30"
     },
     {
       "canonical_en": "He negotiates rent with landlord uncle as a strategic partnership.",
