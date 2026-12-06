@@ -1996,8 +1996,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261206-075525-hi-tech-innovation-parody",
-      "status": "queued",
-      "created": "2026-12-06T09:50+05:30"
+      "status": "published",
+      "created": "2026-12-06T09:50+05:30",
+      "slot": "2026-12-06 16:30",
+      "ig_media_id": "18133976830694333",
+      "ig_link": "https://www.instagram.com/reel/DgmuG1VhmG9/",
+      "ig_state": "posted",
+      "published_at": "2026-12-06T16:44+05:30"
     },
     {
       "id": "20261206-110438-hi-festive-shopping-and-bonus",
