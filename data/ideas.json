@@ -567,6 +567,15 @@
       "language": "hi",
       "video_id": "20261206-050045-hi-phone-payments-and-cashback",
       "created": "2026-12-06T07:53+05:30"
+    },
+    {
+      "canonical_en": "He showcases a duct‑tape gadget as breakthrough innovation.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "We’ve patented a self‑adjusting workflow optimizer.",
+      "twist": "The ‘optimizer’ is just his laptop propped on a stack of books.",
+      "language": "hi",
+      "video_id": "20261206-075525-hi-tech-innovation-parody",
+      "created": "2026-12-06T09:50+05:30"
     }
   ],
   "backlog": [
@@ -637,6 +646,74 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "He announces a festive bonus while empty‑cart shopping online.",
+      "category": "festive season bonus and big online sale shopping",
+      "hook": "Our Q4 bonus is unlocking the biggest flash sale of the year.",
+      "setup": "Clicks ‘Add to Cart’ on every deal while on a conference call.",
+      "twist": "The ‘bonus’ is a discount code he stole from his own email.",
+      "visual_gag": "Laptop screen filled with 'Buy 1 Get 1' banners, headset on.",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-06T09:50+05:30"
+    },
+    {
+      "canonical_en": "He negotiates rent with landlord uncle as a strategic partnership.",
+      "category": "rent day and the landlord uncle",
+      "hook": "We’re restructuring the lease to create win‑win synergy.",
+      "setup": "Shows a PowerPoint slide titled ‘Rent Optimization’.",
+      "twist": "The slide is a doodle of a house with ‘Pay now or else’ scribbled.",
+      "visual_gag": "Landlord uncle holding a broom, slide projected on wall.",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-06T09:50+05:30"
+    },
+    {
+      "canonical_en": "He answers family calls with a polished CEO update about his 'salary'.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My earnings are scaling faster than the metro during rush hour.",
+      "setup": "Shows a spreadsheet on phone while nodding seriously.",
+      "twist": "The spreadsheet is a grocery list and the only salary is his mom’s allowance.",
+      "visual_gag": "Phone screen with rows of vegetables labeled 'Revenue'.",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-06T09:50+05:30"
+    },
+    {
+      "canonical_en": "He checks live cricket scores during a 'critical' client call.",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook": "Our client pipeline is as solid as a six on the final over.",
+      "setup": "Speaks confidently while his phone vibrates with live commentary.",
+      "twist": "The client is actually his neighbor asking for Wi‑Fi password.",
+      "visual_gag": "Phone screen showing a cricket scoreboard, background of a messy bedroom.",
+      "scores": {
+        "funny": 7,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-06T09:50+05:30"
     }
   ]
 }

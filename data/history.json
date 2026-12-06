@@ -1962,6 +1962,32 @@
       "tag": "vid-20261206-050045-hi-phone-payments-and-cashback",
       "status": "queued",
       "created": "2026-12-06T07:53+05:30"
+    },
+    {
+      "id": "20261206-075525-hi-tech-innovation-parody",
+      "title": "Secret Tech Revealed 🚀",
+      "topic": "Tech Innovation Parody",
+      "canonical_en": "He showcases a duct‑tape gadget as breakthrough innovation.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "humne ek naya self-adjusting workflow optimizer patent ke liye apply kiya hai",
+      "duration": 28.74,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261206-075525-hi-tech-innovation-parody",
+      "status": "queued",
+      "created": "2026-12-06T09:50+05:30"
     }
   ],
   "missed_slots": [
