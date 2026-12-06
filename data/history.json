@@ -2027,8 +2027,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261206-110438-hi-festive-shopping-and-bonus",
-      "status": "queued",
-      "created": "2026-12-06T13:09+05:30"
+      "status": "published",
+      "created": "2026-12-06T13:09+05:30",
+      "slot": "2026-12-06 19:30",
+      "ig_media_id": "17957242596316492",
+      "ig_link": "https://www.instagram.com/reel/DgnBYKohVa3/",
+      "ig_state": "posted",
+      "published_at": "2026-12-06T19:32+05:30"
     },
     {
       "id": "20261206-135838-hi-negotiating-rent-with-landlo",
