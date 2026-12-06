@@ -612,6 +612,15 @@
       "language": "en",
       "video_id": "20261206-195839-en-haptic-hardware",
       "created": "2026-12-06T23:34+05:30"
+    },
+    {
+      "canonical_en": "He claims to be managing a complex vesting schedule while asking his mom for lunch money.",
+      "category": "family asking about the job",
+      "hook": "My family doesn't understand the complexity of a long-term vesting schedule.",
+      "twist": "So anyway, Mom, I need ten dollars for a sandwich or I’m going to collapse.",
+      "language": "en",
+      "video_id": "20261206-233634-en-equity-and-vesting",
+      "created": "2026-12-07T01:16+05:30"
     }
   ],
   "backlog": [
@@ -716,23 +725,6 @@
       },
       "language": "hi",
       "added": "2026-12-06T09:50+05:30"
-    },
-    {
-      "canonical_en": "He claims to be managing a complex vesting schedule while asking his mom for lunch money.",
-      "category": "family asking about the job",
-      "hook": "My family doesn't understand the complexity of a long-term vesting schedule.",
-      "setup": "They see the lack of immediate cash flow, but I see the multi-million dollar exit strategy.",
-      "twist": "So anyway, Mom, I need ten dollars for a sandwich or I’m going to collapse.",
-      "visual_gag": "The CEO showing a complex 'Cap Table' drawn in crayon to a very tired-looking woman.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-06T18:49+05:30"
     },
     {
       "canonical_en": "He claims to be networking at an exclusive VIP lounge but he is waiting for free samples at a grocery store.",

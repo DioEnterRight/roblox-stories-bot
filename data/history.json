@@ -2118,6 +2118,32 @@
       "tag": "vid-20261206-195839-en-haptic-hardware",
       "status": "queued",
       "created": "2026-12-06T23:34+05:30"
+    },
+    {
+      "id": "20261206-233634-en-equity-and-vesting",
+      "title": "Long-term wealth takes patience 📈",
+      "topic": "equity and vesting",
+      "canonical_en": "He claims to be managing a complex vesting schedule while asking his mom for lunch money.",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "I wake up at five a.m. to draft the next billion-dollar exit strategy.",
+      "duration": 26.84,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261206-233634-en-equity-and-vesting",
+      "status": "queued",
+      "created": "2026-12-07T01:16+05:30"
     }
   ],
   "missed_slots": [
