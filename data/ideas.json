@@ -666,6 +666,15 @@
       "language": "hi",
       "video_id": "20261207-133503-hi-the-only-investor-is-his-mom",
       "created": "2026-12-07T15:04+05:30"
+    },
+    {
+      "canonical_en": "He claims to have a 24/7 automated workforce but it is just his robot vacuum cleaner.",
+      "category": "team and hiring",
+      "hook": "I’ve officially transitioned to a 100% automated workforce.",
+      "twist": "My Chief of Operations just hit a chair leg and is spinning in circles.",
+      "language": "en",
+      "video_id": "20261207-165922-en-automated-workforce",
+      "created": "2026-12-07T19:31+05:30"
     }
   ],
   "backlog": [
@@ -736,23 +745,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims to have a 24/7 automated workforce but it is just his robot vacuum cleaner.",
-      "category": "team and hiring",
-      "hook": "I’ve officially transitioned to a 100% automated workforce.",
-      "setup": "Human capital is volatile, so I’ve invested in a team that works 24/7 without a single HR complaint.",
-      "twist": "My Chief of Operations just hit a chair leg and is spinning in circles.",
-      "visual_gag": "A Roomba with a small 'COO' sticky note on it stuck in a corner.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 9,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-06T18:49+05:30"
     },
     {
       "canonical_en": "He claims to be liquidating corporate assets to maximize liquidity but he is selling his old clothes at a thrift store.",

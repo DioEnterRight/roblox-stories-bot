@@ -2305,6 +2305,33 @@
       "tag": "vid-20261207-133503-hi-the-only-investor-is-his-mom",
       "status": "queued",
       "created": "2026-12-07T15:04+05:30"
+    },
+    {
+      "id": "20261207-165922-en-automated-workforce",
+      "title": "Building a robotic empire 🤖",
+      "topic": "Automated workforce",
+      "canonical_en": "He claims to have a 24/7 automated workforce but it is just his robot vacuum cleaner.",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "I have officially transitioned to a one hundred percent automated workforce.",
+      "duration": 29.78,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261207-165922-en-automated-workforce",
+      "status": "queued",
+      "created": "2026-12-07T19:31+05:30"
     }
   ],
   "missed_slots": [
