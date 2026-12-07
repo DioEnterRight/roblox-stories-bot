@@ -675,6 +675,15 @@
       "language": "en",
       "video_id": "20261207-165922-en-automated-workforce",
       "created": "2026-12-07T19:31+05:30"
+    },
+    {
+      "canonical_en": "He claims to be liquidating corporate assets to maximize liquidity but he is selling his old clothes at a thrift store.",
+      "category": "salary and payday",
+      "hook": "Today I’m liquidating several underperforming assets to maximize our Q4 liquidity.",
+      "twist": "The guy at the counter said he can only give me four dollars for these socks.",
+      "language": "en",
+      "video_id": "20261207-193254-en-asset-liquidation",
+      "created": "2026-12-07T23:26+05:30"
     }
   ],
   "backlog": [
@@ -745,23 +754,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims to be liquidating corporate assets to maximize liquidity but he is selling his old clothes at a thrift store.",
-      "category": "salary and payday",
-      "hook": "Today I’m liquidating several underperforming assets to maximize our Q4 liquidity.",
-      "setup": "A lean startup is a hungry startup, and we are trimming the fat to focus on core scalability.",
-      "twist": "The guy at the counter said he can only give me four dollars for these socks.",
-      "visual_gag": "A hand-drawn sign saying 'Flash Sale' on a pile of old t-shirts in a park.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-06T18:49+05:30"
     },
     {
       "canonical_en": "He claims to have pivoted to an asset-light work-from-anywhere model because he got evicted.",

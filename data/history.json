@@ -2342,6 +2342,33 @@
       "tag": "vid-20261207-165922-en-automated-workforce",
       "status": "queued",
       "created": "2026-12-07T19:31+05:30"
+    },
+    {
+      "id": "20261207-193254-en-asset-liquidation",
+      "title": "Maximizing Q4 Liquidity 📈",
+      "topic": "Asset Liquidation",
+      "canonical_en": "He claims to be liquidating corporate assets to maximize liquidity but he is selling his old clothes at a thrift store.",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "Today I am liquidating several underperforming assets to maximize our fourth-quarter liquidity.",
+      "duration": 33.77,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261207-193254-en-asset-liquidation",
+      "status": "queued",
+      "created": "2026-12-07T23:26+05:30"
     }
   ],
   "missed_slots": [
