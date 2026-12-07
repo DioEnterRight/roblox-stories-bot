@@ -684,6 +684,15 @@
       "language": "en",
       "video_id": "20261207-193254-en-asset-liquidation",
       "created": "2026-12-07T23:26+05:30"
+    },
+    {
+      "canonical_en": "He claims to have pivoted to an asset-light work-from-anywhere model because he got evicted.",
+      "category": "rent and the landlord",
+      "hook": "We’ve officially pivoted to a 100% asset-light, work-from-anywhere model.",
+      "twist": "Does this park bench have a three-prong outlet?",
+      "language": "en",
+      "video_id": "20261207-233233-en-remote-work",
+      "created": "2026-12-08T01:46+05:30"
     }
   ],
   "backlog": [
@@ -754,23 +763,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims to have pivoted to an asset-light work-from-anywhere model because he got evicted.",
-      "category": "rent and the landlord",
-      "hook": "We’ve officially pivoted to a 100% asset-light, work-from-anywhere model.",
-      "setup": "Fixed overhead is a relic of the industrial age; agility is the only currency that matters now.",
-      "twist": "Does this park bench have a three-prong outlet?",
-      "visual_gag": "The CEO sitting on a suitcase in a public park, typing on a laptop with no battery.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-06T18:49+05:30"
     },
     {
       "canonical_en": "He claims to be conducting a high-stakes location-independent retreat but he just moved from his bed to the floor.",

@@ -2374,6 +2374,33 @@
       "tag": "vid-20261207-193254-en-asset-liquidation",
       "status": "queued",
       "created": "2026-12-07T23:26+05:30"
+    },
+    {
+      "id": "20261207-233233-en-remote-work",
+      "title": "Asset-Light Pivot: Office Upgrade?",
+      "topic": "remote work",
+      "canonical_en": "He claims to have pivoted to an asset-light work-from-anywhere model because he got evicted.",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "We’ve officially pivoted to a 100% asset-light, work-from-anywhere model.",
+      "duration": 31.57,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261207-233233-en-remote-work",
+      "status": "queued",
+      "created": "2026-12-08T01:46+05:30"
     }
   ],
   "missed_slots": [
