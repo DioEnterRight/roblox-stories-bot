@@ -2276,8 +2276,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261207-104857-hi-the-ceo-s-morning-commute",
-      "status": "queued",
-      "created": "2026-12-07T12:52+05:30"
+      "status": "published",
+      "created": "2026-12-07T12:52+05:30",
+      "slot": "2026-12-07 19:30",
+      "ig_media_id": "18198613414395588",
+      "ig_link": "https://www.instagram.com/reel/DgpmFAjOtiD/",
+      "ig_state": "posted",
+      "published_at": "2026-12-07T19:31+05:30"
     },
     {
       "id": "20261207-133503-hi-the-only-investor-is-his-mom",
