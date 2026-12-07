@@ -2183,8 +2183,13 @@
       "critic_score": 6.0,
       "studio_score": 6.5,
       "tag": "vid-20261207-015902-en-vip-networking",
-      "status": "queued",
-      "created": "2026-12-07T04:13+05:30"
+      "status": "published",
+      "created": "2026-12-07T04:13+05:30",
+      "slot": "2026-12-07 10:30",
+      "ig_media_id": "18093741716268201",
+      "ig_link": "https://www.instagram.com/reel/DgooWwBhkUD/",
+      "ig_state": "posted",
+      "published_at": "2026-12-07T10:32+05:30"
     },
     {
       "id": "20261207-050136-hi-answering-family-calls-like",
