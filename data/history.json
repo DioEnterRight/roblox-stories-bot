@@ -2242,6 +2242,32 @@
       "tag": "vid-20261207-084621-hi-cricket-score-call",
       "status": "queued",
       "created": "2026-12-07T10:47+05:30"
+    },
+    {
+      "id": "20261207-104857-hi-the-ceo-s-morning-commute",
+      "title": "Strategy on the ground 🛺",
+      "topic": "The CEO's morning commute",
+      "canonical_en": "Morning commute is a 'strategic field visit' with zero mileage.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the morning commute he calls a business trip",
+      "hook_line": "market mein presence badhane ke liye main khud strategic field visit par nikalta hoon",
+      "duration": 33.17,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261207-104857-hi-the-ceo-s-morning-commute",
+      "status": "queued",
+      "created": "2026-12-07T12:52+05:30"
     }
   ],
   "missed_slots": [
