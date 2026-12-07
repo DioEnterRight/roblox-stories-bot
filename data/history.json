@@ -2185,6 +2185,32 @@
       "tag": "vid-20261207-015902-en-vip-networking",
       "status": "queued",
       "created": "2026-12-07T04:13+05:30"
+    },
+    {
+      "id": "20261207-050136-hi-answering-family-calls-like",
+      "title": "My Quarterly Growth Report To Family 📈",
+      "topic": "Answering family calls like a startup CEO",
+      "canonical_en": "He answers family calls with a polished CEO update about his 'salary'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "meri earnings metro se bhi tez scale ho rahi hain",
+      "duration": 32.09,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261207-050136-hi-answering-family-calls-like",
+      "status": "queued",
+      "created": "2026-12-07T08:43+05:30"
     }
   ],
   "missed_slots": [

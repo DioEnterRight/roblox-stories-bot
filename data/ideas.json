@@ -630,6 +630,15 @@
       "language": "en",
       "video_id": "20261207-015902-en-vip-networking",
       "created": "2026-12-07T04:13+05:30"
+    },
+    {
+      "canonical_en": "He answers family calls with a polished CEO update about his 'salary'.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My earnings are scaling faster than the metro during rush hour.",
+      "twist": "The spreadsheet is a grocery list and the only salary is his mom’s allowance.",
+      "language": "hi",
+      "video_id": "20261207-050136-hi-answering-family-calls-like",
+      "created": "2026-12-07T08:43+05:30"
     }
   ],
   "backlog": [
@@ -700,23 +709,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He answers family calls with a polished CEO update about his 'salary'.",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "My earnings are scaling faster than the metro during rush hour.",
-      "setup": "Shows a spreadsheet on phone while nodding seriously.",
-      "twist": "The spreadsheet is a grocery list and the only salary is his mom’s allowance.",
-      "visual_gag": "Phone screen with rows of vegetables labeled 'Revenue'.",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-06T09:50+05:30"
     },
     {
       "canonical_en": "He checks live cricket scores during a 'critical' client call.",
