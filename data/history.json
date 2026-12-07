@@ -2406,6 +2406,32 @@
       "tag": "vid-20261207-233233-en-remote-work",
       "status": "queued",
       "created": "2026-12-08T01:46+05:30"
+    },
+    {
+      "id": "20261208-015005-en-vacation-and-leave",
+      "title": "CEO's Strategic Relocation 😎",
+      "topic": "vacation and leave",
+      "canonical_en": "He claims to be conducting a high-stakes location-independent retreat but he just moved from his bed to the floor.",
+      "language": "en",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "I don't do holidays; I do location-independent deep work cycles.",
+      "duration": 29.27,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261208-015005-en-vacation-and-leave",
+      "status": "queued",
+      "created": "2026-12-08T04:38+05:30"
     }
   ],
   "missed_slots": [
