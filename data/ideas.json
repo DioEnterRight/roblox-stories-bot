@@ -639,6 +639,15 @@
       "language": "hi",
       "video_id": "20261207-050136-hi-answering-family-calls-like",
       "created": "2026-12-07T08:43+05:30"
+    },
+    {
+      "canonical_en": "He checks live cricket scores during a 'critical' client call.",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook": "Our client pipeline is as solid as a six on the final over.",
+      "twist": "The client is actually his neighbor asking for Wi‑Fi password.",
+      "language": "hi",
+      "video_id": "20261207-084621-hi-cricket-score-call",
+      "created": "2026-12-07T10:47+05:30"
     }
   ],
   "backlog": [
@@ -709,23 +718,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He checks live cricket scores during a 'critical' client call.",
-      "category": "checking the cricket score on his phone during office hours",
-      "hook": "Our client pipeline is as solid as a six on the final over.",
-      "setup": "Speaks confidently while his phone vibrates with live commentary.",
-      "twist": "The client is actually his neighbor asking for Wi‑Fi password.",
-      "visual_gag": "Phone screen showing a cricket scoreboard, background of a messy bedroom.",
-      "scores": {
-        "funny": 7,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-06T09:50+05:30"
     },
     {
       "canonical_en": "He claims to have a 24/7 automated workforce but it is just his robot vacuum cleaner.",

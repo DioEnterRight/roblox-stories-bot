@@ -2216,6 +2216,32 @@
       "tag": "vid-20261207-050136-hi-answering-family-calls-like",
       "status": "queued",
       "created": "2026-12-07T08:43+05:30"
+    },
+    {
+      "id": "20261207-084621-hi-cricket-score-call",
+      "title": "Cricket and Client Calls 🏏",
+      "topic": "cricket_score_call",
+      "canonical_en": "He checks live cricket scores during a 'critical' client call.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook_line": "meri client pipeline hamesha 100 percent full rehti hai",
+      "duration": 31.7,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261207-084621-hi-cricket-score-call",
+      "status": "queued",
+      "created": "2026-12-07T10:47+05:30"
     }
   ],
   "missed_slots": [
