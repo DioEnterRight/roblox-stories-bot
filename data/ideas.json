@@ -747,6 +747,15 @@
       "language": "en",
       "video_id": "20261208-172859-en-social-media-flexing",
       "created": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "He claims he is in a fierce bidding war between three major capital firms for his Series A, but he is just choosing which credit card to max out.",
+      "category": "investors and funding",
+      "hook": "Right now, I’m managing a high-stakes bidding war between three major financial institutions for our Series A.",
+      "twist": "he is holding three different maxed-out credit cards in front of a self-checkout machine",
+      "language": "en",
+      "video_id": "20261208-211056-en-series-a-bidding-war",
+      "created": "2026-12-09T00:46+05:30"
     }
   ],
   "backlog": [
@@ -817,23 +826,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he is in a fierce bidding war between three major capital firms for his Series A, but he is just choosing which credit card to max out.",
-      "category": "investors and funding",
-      "hook": "Right now, I’m managing a high-stakes bidding war between three major financial institutions for our Series A.",
-      "setup": "says the terms are aggressive and he needs to decide which partner aligns with his long-term vision",
-      "twist": "he is holding three different maxed-out credit cards in front of a self-checkout machine",
-      "visual_gag": "the card reader screen showing 'DECLINED' in bright red letters",
-      "scores": {
-        "funny": 9,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-08T21:08+05:30"
     },
     {
       "canonical_en": "He claims he moved his headquarters to a high-traffic, neutral hub for better leverage, but he is sitting on a public bus.",

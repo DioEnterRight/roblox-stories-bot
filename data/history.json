@@ -2594,6 +2594,33 @@
       "tag": "vid-20261208-172859-en-social-media-flexing",
       "status": "queued",
       "created": "2026-12-08T21:08+05:30"
+    },
+    {
+      "id": "20261208-211056-en-series-a-bidding-war",
+      "title": "Managing a $10M Bidding War 💳",
+      "topic": "Series A Bidding War",
+      "canonical_en": "He claims he is in a fierce bidding war between three major capital firms for his Series A, but he is just choosing which credit card to max out.",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I am currently managing a ten million dollar bidding war between three major capital firms.",
+      "duration": 30.85,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261208-211056-en-series-a-bidding-war",
+      "status": "queued",
+      "created": "2026-12-09T00:46+05:30"
     }
   ],
   "missed_slots": [
