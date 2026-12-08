@@ -2532,6 +2532,32 @@
       "tag": "vid-20261208-122522-hi-his-premium-office-is-a-cafe",
       "status": "queued",
       "created": "2026-12-08T15:10+05:30"
+    },
+    {
+      "id": "20261208-151255-hi-strategic-festive-shopping",
+      "title": "CEO's Festive Q4 Strategy 📈",
+      "topic": "Strategic Festive Shopping",
+      "canonical_en": "He calls his festive shopping cart his Q4 acquisition strategy.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "Q4 ka matlab hai aggressive acquisition aur inventory expansion.",
+      "duration": 32.34,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261208-151255-hi-strategic-festive-shopping",
+      "status": "queued",
+      "created": "2026-12-08T17:27+05:30"
     }
   ],
   "missed_slots": [
