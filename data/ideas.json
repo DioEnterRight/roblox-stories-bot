@@ -738,6 +738,15 @@
       "language": "hi",
       "video_id": "20261208-151255-hi-strategic-festive-shopping",
       "created": "2026-12-08T17:27+05:30"
+    },
+    {
+      "canonical_en": "He claims he doesn't post for likes but to document a global evolution, while he has a fake verification badge on his screen.",
+      "category": "social media flexing",
+      "hook": "I don't post for vanity metrics; I post to document the architectural evolution of a global conglomerate.",
+      "twist": "he has a tiny blue star sticker physically stuck onto his phone screen over his profile picture",
+      "language": "en",
+      "video_id": "20261208-172859-en-social-media-flexing",
+      "created": "2026-12-08T21:08+05:30"
     }
   ],
   "backlog": [
@@ -808,6 +817,108 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "He claims he is in a fierce bidding war between three major capital firms for his Series A, but he is just choosing which credit card to max out.",
+      "category": "investors and funding",
+      "hook": "Right now, I’m managing a high-stakes bidding war between three major financial institutions for our Series A.",
+      "setup": "says the terms are aggressive and he needs to decide which partner aligns with his long-term vision",
+      "twist": "he is holding three different maxed-out credit cards in front of a self-checkout machine",
+      "visual_gag": "the card reader screen showing 'DECLINED' in bright red letters",
+      "scores": {
+        "funny": 9,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "He claims he moved his headquarters to a high-traffic, neutral hub for better leverage, but he is sitting on a public bus.",
+      "category": "meetings",
+      "hook": "I’ve shifted our operations to a high-traffic urban hub to maintain maximum tactical flexibility.",
+      "setup": "says the dynamic environment allows him to oversee multiple sectors of the city simultaneously",
+      "twist": "he is sitting in the back of a city bus, using the seat in front of him as a desk",
+      "visual_gag": "an elderly woman with a grocery bag sitting right next to him looking annoyed",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 9,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "He boasts about his advanced AI neural network predicting market trends when he is actually just using basic phone autocorrect.",
+      "category": "the AI startup trend",
+      "hook": "Our proprietary neural network is now so advanced it predicts market shifts before the data even hits the wire.",
+      "setup": "claims the 'AI' is currently drafting a complex market entry strategy for the Asian sector",
+      "twist": "he is typing 'I am' into a text message and just clicking the middle autocorrect suggestion repeatedly",
+      "visual_gag": "his phone screen showing a nonsense sentence like 'I am going to the the the the the'",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 9,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "He claims his 4 AM ritual involves a deep-tissue neural reset for peak performance, but he is just hitting snooze with his face.",
+      "category": "morning routine",
+      "hook": "My 4 AM ritual begins with a deep-tissue neural reset to prime my subconscious for the trading day.",
+      "setup": "describes the intense mental discipline required to master the early hours",
+      "twist": "he is face-down on a mattress, hitting the snooze button with his chin",
+      "visual_gag": "the phone screen showing 14 unread 'Snooze' notifications",
+      "scores": {
+        "funny": 7,
+        "relatable": 10,
+        "originality": 6,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "He claims his website traffic has seen a 400% increase in one morning, but he is just refreshing his own browser tab.",
+      "category": "quarterly results",
+      "hook": "We’ve seen a 400% surge in unique visitor engagement since the markets opened this morning.",
+      "setup": "claims the server load is testing the limits of their current infrastructure",
+      "twist": "he is frantically clicking the 'Refresh' button on his laptop over and over",
+      "visual_gag": "the browser's 'Views' counter going from 1 to 2 to 3 to 4",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "He says he has outsourced his entire administrative department to focus on strategy, but he is just talking to a voice assistant.",
+      "category": "team and hiring",
+      "hook": "I’ve completely decentralized my administrative layer to ensure 100% operational efficiency.",
+      "setup": "mentions his 'executive assistant' is handling all scheduling and logistics with zero margin for error",
+      "twist": "he is shouting at a small smart speaker to remind him to eat bread",
+      "visual_gag": "a dusty Alexa blinking red because it didn't understand the command",
+      "scores": {
+        "funny": 6,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-08T21:08+05:30"
     }
   ]
 }

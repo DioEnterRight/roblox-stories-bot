@@ -2563,6 +2563,33 @@
       "tag": "vid-20261208-151255-hi-strategic-festive-shopping",
       "status": "queued",
       "created": "2026-12-08T17:27+05:30"
+    },
+    {
+      "id": "20261208-172859-en-social-media-flexing",
+      "title": "The secret to verification 📈",
+      "topic": "social media flexing",
+      "canonical_en": "He claims he doesn't post for likes but to document a global evolution, while he has a fake verification badge on his screen.",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "I map the growth of my empire, one spreadsheet at a time.",
+      "duration": 30.57,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#7CFF6B",
+        "locations": [
+          "nook",
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261208-172859-en-social-media-flexing",
+      "status": "queued",
+      "created": "2026-12-08T21:08+05:30"
     }
   ],
   "missed_slots": [
