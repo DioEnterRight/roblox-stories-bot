@@ -2624,8 +2624,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261208-211056-en-series-a-bidding-war",
-      "status": "queued",
-      "created": "2026-12-09T00:46+05:30"
+      "status": "published",
+      "created": "2026-12-09T00:46+05:30",
+      "slot": "2026-12-09 04:30",
+      "ig_media_id": "18651394120054473",
+      "ig_link": "https://www.instagram.com/reel/DgtIvuUh3XV/",
+      "ig_state": "posted",
+      "published_at": "2026-12-09T04:32+05:30"
     },
     {
       "id": "20261209-004849-en-hq-relocation",
