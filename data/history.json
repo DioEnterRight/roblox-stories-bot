@@ -2435,8 +2435,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261208-015005-en-vacation-and-leave",
-      "status": "queued",
-      "created": "2026-12-08T04:38+05:30"
+      "status": "published",
+      "created": "2026-12-08T04:38+05:30",
+      "slot": "2026-12-08 10:30",
+      "ig_media_id": "18668676100063258",
+      "ig_link": "https://www.instagram.com/reel/DgrNQq7M5dM/",
+      "ig_state": "posted",
+      "published_at": "2026-12-08T10:33+05:30"
     },
     {
       "id": "20261208-044231-hi-chai-board-meeting",
