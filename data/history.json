@@ -2626,6 +2626,32 @@
       "tag": "vid-20261208-211056-en-series-a-bidding-war",
       "status": "queued",
       "created": "2026-12-09T00:46+05:30"
+    },
+    {
+      "id": "20261209-004849-en-hq-relocation",
+      "title": "CEO Moves HQ to the City Bus 🚍",
+      "topic": "HQ relocation",
+      "canonical_en": "He claims he moved his headquarters to a high-traffic, neutral hub for better leverage, but he is sitting on a public bus.",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "I’ve shifted our operations to a hightraffic urban hub for maximum tactical flexibility.",
+      "duration": 28.5,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261209-004849-en-hq-relocation",
+      "status": "queued",
+      "created": "2026-12-09T03:14+05:30"
     }
   ],
   "missed_slots": [

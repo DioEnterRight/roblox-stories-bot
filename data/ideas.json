@@ -756,6 +756,15 @@
       "language": "en",
       "video_id": "20261208-211056-en-series-a-bidding-war",
       "created": "2026-12-09T00:46+05:30"
+    },
+    {
+      "canonical_en": "He claims he moved his headquarters to a high-traffic, neutral hub for better leverage, but he is sitting on a public bus.",
+      "category": "meetings",
+      "hook": "I’ve shifted our operations to a high-traffic urban hub to maintain maximum tactical flexibility.",
+      "twist": "he is sitting in the back of a city bus, using the seat in front of him as a desk",
+      "language": "en",
+      "video_id": "20261209-004849-en-hq-relocation",
+      "created": "2026-12-09T03:14+05:30"
     }
   ],
   "backlog": [
@@ -826,23 +835,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he moved his headquarters to a high-traffic, neutral hub for better leverage, but he is sitting on a public bus.",
-      "category": "meetings",
-      "hook": "I’ve shifted our operations to a high-traffic urban hub to maintain maximum tactical flexibility.",
-      "setup": "says the dynamic environment allows him to oversee multiple sectors of the city simultaneously",
-      "twist": "he is sitting in the back of a city bus, using the seat in front of him as a desk",
-      "visual_gag": "an elderly woman with a grocery bag sitting right next to him looking annoyed",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 9,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-08T21:08+05:30"
     },
     {
       "canonical_en": "He boasts about his advanced AI neural network predicting market trends when he is actually just using basic phone autocorrect.",
