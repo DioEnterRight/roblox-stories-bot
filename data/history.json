@@ -2561,9 +2561,12 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261208-151255-hi-strategic-festive-shopping",
-      "status": "queued",
+      "status": "published",
       "created": "2026-12-08T17:27+05:30",
-      "slot": "2026-12-08 22:30"
+      "slot": "2026-12-08 22:30",
+      "ig_media_id": "18397020616227225",
+      "ig_state": "posted",
+      "published_at": "2026-12-08T23:01+05:30"
     },
     {
       "id": "20261208-172859-en-social-media-flexing",
