@@ -2657,6 +2657,32 @@
       "tag": "vid-20261209-004849-en-hq-relocation",
       "status": "queued",
       "created": "2026-12-09T03:14+05:30"
+    },
+    {
+      "id": "20261209-031642-en-a-5-a-m-routine-for-a-compan",
+      "title": "The 5 a.m. CEO routine ☕",
+      "topic": "a 5 a.m. routine for a company that does not exist",
+      "canonical_en": "A founder's strict 5 a.m. routine ends with him back in bed because the company does not exist",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I wake up at five a.m. because empires don't build themselves.",
+      "duration": 22.91,
+      "look": {
+        "main": "street",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": null,
+      "studio_score": 5.0,
+      "tag": "vid-20261209-031642-en-a-5-a-m-routine-for-a-compan",
+      "status": "queued",
+      "created": "2026-12-09T04:55+05:30"
     }
   ],
   "missed_slots": [
