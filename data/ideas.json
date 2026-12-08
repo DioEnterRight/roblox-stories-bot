@@ -702,6 +702,15 @@
       "language": "en",
       "video_id": "20261208-015005-en-vacation-and-leave",
       "created": "2026-12-08T04:38+05:30"
+    },
+    {
+      "canonical_en": "He calls his cutting chai break a high-level strategic board briefing.",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook": "Board briefings should be raw, hot, and unfiltered.",
+      "twist": "He's at a roadside tea stall, and his 'associates' are two stray goats.",
+      "language": "hi",
+      "video_id": "20261208-044231-hi-chai-board-meeting",
+      "created": "2026-12-08T07:09+05:30"
     }
   ],
   "backlog": [
@@ -772,6 +781,40 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "He calls his mom's demand for groceries a B2B supply chain audit.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "Supply chain transparency is the only way to maintain operational flow.",
+      "setup": "He is taking notes on a clipboard as a 'senior partner' gives him a list of requirements.",
+      "twist": "His mother is yelling at him to get 1kg of onions and two lemons from the market.",
+      "visual_gag": "The clipboard has 'LOGISTICS' written in big letters, followed by a drawing of a potato.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-08T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls his festive shopping cart his Q4 acquisition strategy.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "Q4 is the time for aggressive acquisition and inventory expansion.",
+      "setup": "He is clicking 'Add to Portfolio' with lightning speed on a laptop.",
+      "twist": "He is just adding five identical white shirts to a 'Big Billion Sale' cart he can't afford.",
+      "visual_gag": "The screen shows 'Insufficient Balance' on a cart containing a single pair of socks.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-08T07:09+05:30"
     }
   ]
 }

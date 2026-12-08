@@ -2432,6 +2432,32 @@
       "tag": "vid-20261208-015005-en-vacation-and-leave",
       "status": "queued",
       "created": "2026-12-08T04:38+05:30"
+    },
+    {
+      "id": "20261208-044231-hi-chai-board-meeting",
+      "title": "Board Meeting at Tapri ☕",
+      "topic": "chai board meeting",
+      "canonical_en": "He calls his cutting chai break a high-level strategic board briefing.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook_line": "main subah paanch baje uthta hoon kyunki empire traffic ka intezar nahi karta",
+      "duration": 35.65,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261208-044231-hi-chai-board-meeting",
+      "status": "queued",
+      "created": "2026-12-08T07:09+05:30"
     }
   ],
   "missed_slots": [
