@@ -2500,6 +2500,33 @@
       "tag": "vid-20261208-085849-hi-supply-chain-audit",
       "status": "queued",
       "created": "2026-12-08T12:23+05:30"
+    },
+    {
+      "id": "20261208-122522-hi-his-premium-office-is-a-cafe",
+      "title": "Mera premium office tour ☕",
+      "topic": "his premium office is a cafe (Hindi)",
+      "canonical_en": "A desi founder shows off his premium office which is a cafe he has been sitting in since Monday",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "har successful founder ko ek premium office chahiye.",
+      "duration": 26.71,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": null,
+      "studio_score": 6.5,
+      "tag": "vid-20261208-122522-hi-his-premium-office-is-a-cafe",
+      "status": "queued",
+      "created": "2026-12-08T15:10+05:30"
     }
   ],
   "missed_slots": [
