@@ -711,6 +711,15 @@
       "language": "hi",
       "video_id": "20261208-044231-hi-chai-board-meeting",
       "created": "2026-12-08T07:09+05:30"
+    },
+    {
+      "canonical_en": "He calls his mom's demand for groceries a B2B supply chain audit.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "Supply chain transparency is the only way to maintain operational flow.",
+      "twist": "His mother is yelling at him to get 1kg of onions and two lemons from the market.",
+      "language": "hi",
+      "video_id": "20261208-085849-hi-supply-chain-audit",
+      "created": "2026-12-08T12:23+05:30"
     }
   ],
   "backlog": [
@@ -781,23 +790,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He calls his mom's demand for groceries a B2B supply chain audit.",
-      "category": "mummy calling to ask what he actually does",
-      "hook": "Supply chain transparency is the only way to maintain operational flow.",
-      "setup": "He is taking notes on a clipboard as a 'senior partner' gives him a list of requirements.",
-      "twist": "His mother is yelling at him to get 1kg of onions and two lemons from the market.",
-      "visual_gag": "The clipboard has 'LOGISTICS' written in big letters, followed by a drawing of a potato.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-08T07:09+05:30"
     },
     {
       "canonical_en": "He calls his festive shopping cart his Q4 acquisition strategy.",

@@ -2468,6 +2468,33 @@
       "tag": "vid-20261208-044231-hi-chai-board-meeting",
       "status": "queued",
       "created": "2026-12-08T07:09+05:30"
+    },
+    {
+      "id": "20261208-085849-hi-supply-chain-audit",
+      "title": "Mummy ka B2B ऑडिट 🍋",
+      "topic": "Supply Chain Audit",
+      "canonical_en": "He calls his mom's demand for groceries a B2B supply chain audit.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki mere employees ko mere vision ki zaroorat hai",
+      "duration": 35.11,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261208-085849-hi-supply-chain-audit",
+      "status": "queued",
+      "created": "2026-12-08T12:23+05:30"
     }
   ],
   "missed_slots": [
