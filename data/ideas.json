@@ -828,6 +828,15 @@
       "language": "en",
       "video_id": "20261209-205840-en-morning-routine",
       "created": "2026-12-09T23:09+05:30"
+    },
+    {
+      "canonical_en": "He claims his website traffic has seen a 400% increase in one morning, but he is just refreshing his own browser tab.",
+      "category": "quarterly results",
+      "hook": "We’ve seen a 400% surge in unique visitor engagement since the markets opened this morning.",
+      "twist": "he is frantically clicking the 'Refresh' button on his laptop over and over",
+      "language": "en",
+      "video_id": "20261209-231756-en-quarterly-results",
+      "created": "2026-12-10T01:48+05:30"
     }
   ],
   "backlog": [
@@ -898,23 +907,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims his website traffic has seen a 400% increase in one morning, but he is just refreshing his own browser tab.",
-      "category": "quarterly results",
-      "hook": "We’ve seen a 400% surge in unique visitor engagement since the markets opened this morning.",
-      "setup": "claims the server load is testing the limits of their current infrastructure",
-      "twist": "he is frantically clicking the 'Refresh' button on his laptop over and over",
-      "visual_gag": "the browser's 'Views' counter going from 1 to 2 to 3 to 4",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-08T21:08+05:30"
     },
     {
       "canonical_en": "He says he has outsourced his entire administrative department to focus on strategy, but he is just talking to a voice assistant.",

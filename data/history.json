@@ -2878,6 +2878,32 @@
       "tag": "vid-20261209-205840-en-morning-routine",
       "status": "queued",
       "created": "2026-12-09T23:09+05:30"
+    },
+    {
+      "id": "20261209-231756-en-quarterly-results",
+      "title": "400% Traffic Surge... Or Not 🚀",
+      "topic": "Quarterly Results",
+      "canonical_en": "He claims his website traffic has seen a 400% increase in one morning, but he is just refreshing his own browser tab.",
+      "language": "en",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "We've hit a four hundred percent traffic surge this morning.",
+      "duration": 27.78,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#5CE1FF",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261209-231756-en-quarterly-results",
+      "status": "queued",
+      "created": "2026-12-10T01:48+05:30"
     }
   ],
   "missed_slots": [
