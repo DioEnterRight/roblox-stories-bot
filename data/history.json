@@ -2782,6 +2782,33 @@
       "tag": "vid-20261209-115144-hi-seed-round-chai-debunked",
       "status": "queued",
       "created": "2026-12-09T14:28+05:30"
+    },
+    {
+      "id": "20261209-143337-hi-ceo-bragging-salary",
+      "title": "Vertical Integration Ka Naya Tadka 😅",
+      "topic": "CEO bragging salary",
+      "canonical_en": "CEO bragging six‑figure salary thanks to 'vertical integration'",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "meri quarterly kamai ab chhah ankoun mein vertical integration ki badolat.",
+      "duration": 35.48,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261209-143337-hi-ceo-bragging-salary",
+      "status": "queued",
+      "created": "2026-12-09T18:30+05:30"
     }
   ],
   "missed_slots": [

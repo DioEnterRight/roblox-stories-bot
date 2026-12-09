@@ -801,6 +801,15 @@
       "language": "hi",
       "video_id": "20261209-115144-hi-seed-round-chai-debunked",
       "created": "2026-12-09T14:28+05:30"
+    },
+    {
+      "canonical_en": "CEO bragging six‑figure salary thanks to 'vertical integration'",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My quarterly earnings are now in six figures, thanks to vertical integration.",
+      "twist": "He’s talking about stacking his own dosa plates.",
+      "language": "hi",
+      "video_id": "20261209-143337-hi-ceo-bragging-salary",
+      "created": "2026-12-09T18:30+05:30"
     }
   ],
   "backlog": [
@@ -939,23 +948,6 @@
       },
       "language": "en",
       "added": "2026-12-08T21:08+05:30"
-    },
-    {
-      "canonical_en": "CEO bragging six‑figure salary thanks to 'vertical integration'",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "My quarterly earnings are now in six figures, thanks to vertical integration.",
-      "setup": "Boasts a six‑figure income and a tech‑sounding growth hack.",
-      "twist": "He’s talking about stacking his own dosa plates.",
-      "visual_gag": "Mother on speakerphone while a tower of plates teeters in the background.",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-09T06:48+05:30"
     },
     {
       "canonical_en": "CEO secures partnership with housing society power committee",
