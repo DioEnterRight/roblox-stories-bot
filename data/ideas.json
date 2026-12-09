@@ -810,6 +810,15 @@
       "language": "hi",
       "video_id": "20261209-143337-hi-ceo-bragging-salary",
       "created": "2026-12-09T18:30+05:30"
+    },
+    {
+      "canonical_en": "He boasts about his advanced AI neural network predicting market trends when he is actually just using basic phone autocorrect.",
+      "category": "the AI startup trend",
+      "hook": "Our proprietary neural network is now so advanced it predicts market shifts before the data even hits the wire.",
+      "twist": "he is typing 'I am' into a text message and just clicking the middle autocorrect suggestion repeatedly",
+      "language": "en",
+      "video_id": "20261209-183146-en-ai-startup-trend",
+      "created": "2026-12-09T20:28+05:30"
     }
   ],
   "backlog": [
@@ -880,23 +889,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He boasts about his advanced AI neural network predicting market trends when he is actually just using basic phone autocorrect.",
-      "category": "the AI startup trend",
-      "hook": "Our proprietary neural network is now so advanced it predicts market shifts before the data even hits the wire.",
-      "setup": "claims the 'AI' is currently drafting a complex market entry strategy for the Asian sector",
-      "twist": "he is typing 'I am' into a text message and just clicking the middle autocorrect suggestion repeatedly",
-      "visual_gag": "his phone screen showing a nonsense sentence like 'I am going to the the the the the'",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 9,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-08T21:08+05:30"
     },
     {
       "canonical_en": "He claims his 4 AM ritual involves a deep-tissue neural reset for peak performance, but he is just hitting snooze with his face.",

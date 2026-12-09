@@ -2814,6 +2814,33 @@
       "tag": "vid-20261209-143337-hi-ceo-bragging-salary",
       "status": "queued",
       "created": "2026-12-09T18:30+05:30"
+    },
+    {
+      "id": "20261209-183146-en-ai-startup-trend",
+      "title": "My proprietary AI predicts the future 🤖",
+      "topic": "AI startup trend",
+      "canonical_en": "He boasts about his advanced AI neural network predicting market trends when he is actually just using basic phone autocorrect.",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "Our proprietary AI neural network predicts market shifts before the data hits the wire.",
+      "duration": 30.91,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261209-183146-en-ai-startup-trend",
+      "status": "queued",
+      "created": "2026-12-09T20:28+05:30"
     }
   ],
   "missed_slots": [
