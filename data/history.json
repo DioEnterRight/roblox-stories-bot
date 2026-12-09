@@ -2655,8 +2655,13 @@
       "critic_score": 6.0,
       "studio_score": 5.0,
       "tag": "vid-20261209-004849-en-hq-relocation",
-      "status": "queued",
-      "created": "2026-12-09T03:14+05:30"
+      "status": "published",
+      "created": "2026-12-09T03:14+05:30",
+      "slot": "2026-12-09 07:30",
+      "ig_media_id": "18129601073514752",
+      "ig_link": "https://www.instagram.com/reel/DgtdXVgttY6/",
+      "ig_state": "posted",
+      "published_at": "2026-12-09T07:32+05:30"
     },
     {
       "id": "20261209-031642-en-a-5-a-m-routine-for-a-compan",
