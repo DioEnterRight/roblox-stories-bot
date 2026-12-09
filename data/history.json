@@ -2876,8 +2876,13 @@
       "critic_score": 7.0,
       "studio_score": 4.5,
       "tag": "vid-20261209-205840-en-morning-routine",
-      "status": "queued",
-      "created": "2026-12-09T23:09+05:30"
+      "status": "published",
+      "created": "2026-12-09T23:09+05:30",
+      "slot": "2026-12-10 04:30",
+      "ig_media_id": "18123797075084620",
+      "ig_link": "https://www.instagram.com/reel/Dgvtk2yAuvf/",
+      "ig_state": "posted",
+      "published_at": "2026-12-10T04:32+05:30"
     },
     {
       "id": "20261209-231756-en-quarterly-results",
