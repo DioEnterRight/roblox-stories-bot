@@ -2718,8 +2718,13 @@
       "critic_score": 7.0,
       "studio_score": 4.0,
       "tag": "vid-20261209-045910-hi-ceo-negotiating-auto-fare",
-      "status": "queued",
-      "created": "2026-12-09T06:48+05:30"
+      "status": "published",
+      "created": "2026-12-09T06:48+05:30",
+      "slot": "2026-12-09 13:30",
+      "ig_media_id": "18480623602137639",
+      "ig_link": "https://www.instagram.com/reel/DguGjQRBcuP/",
+      "ig_state": "posted",
+      "published_at": "2026-12-09T13:32+05:30"
     },
     {
       "id": "20261209-075928-hi-sharma-ji-s-son-comparison",
