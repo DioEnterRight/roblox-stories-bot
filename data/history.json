@@ -2720,6 +2720,32 @@
       "tag": "vid-20261209-045910-hi-ceo-negotiating-auto-fare",
       "status": "queued",
       "created": "2026-12-09T06:48+05:30"
+    },
+    {
+      "id": "20261209-075928-hi-sharma-ji-s-son-comparison",
+      "title": "Sharma ji ka beta vs my DAU 📈",
+      "topic": "Sharma ji's son comparison",
+      "canonical_en": "CEO compares his DAU to Sharma ji’s son’s follower count",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "jab sharma ji ke bete ke do lakh followers hue, to mere do lakh daily active users the.",
+      "duration": 33.17,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261209-075928-hi-sharma-ji-s-son-comparison",
+      "status": "queued",
+      "created": "2026-12-09T11:50+05:30"
     }
   ],
   "missed_slots": [

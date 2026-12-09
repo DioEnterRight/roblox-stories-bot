@@ -783,6 +783,15 @@
       "language": "hi",
       "video_id": "20261209-045910-hi-ceo-negotiating-auto-fare",
       "created": "2026-12-09T06:48+05:30"
+    },
+    {
+      "canonical_en": "CEO compares his DAU to Sharma ji’s son’s follower count",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "When Sharma ji's son hit 2M followers, I hit 2M daily active users.",
+      "twist": "He’s counting the number of ‘Good morning’ messages from his mom.",
+      "language": "hi",
+      "video_id": "20261209-075928-hi-sharma-ji-s-son-comparison",
+      "created": "2026-12-09T11:50+05:30"
     }
   ],
   "backlog": [
@@ -921,23 +930,6 @@
       },
       "language": "en",
       "added": "2026-12-08T21:08+05:30"
-    },
-    {
-      "canonical_en": "CEO compares his DAU to Sharma ji’s son’s follower count",
-      "category": "being compared with Sharma ji's son on the family WhatsApp group",
-      "hook": "When Sharma ji's son hit 2M followers, I hit 2M daily active users.",
-      "setup": "Claims a massive user base as a status symbol.",
-      "twist": "He’s counting the number of ‘Good morning’ messages from his mom.",
-      "visual_gag": "WhatsApp chat screenshot showing dozens of mom’s greetings with timestamps.",
-      "scores": {
-        "funny": 8,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-09T06:48+05:30"
     },
     {
       "canonical_en": "CEO claims a seed round closed over cutting chai",
