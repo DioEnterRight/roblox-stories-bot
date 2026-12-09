@@ -2846,6 +2846,33 @@
       "tag": "vid-20261209-183146-en-ai-startup-trend",
       "status": "queued",
       "created": "2026-12-09T20:28+05:30"
+    },
+    {
+      "id": "20261209-205840-en-morning-routine",
+      "title": "4 a.m. Neural Reset or Snooze? ⏰",
+      "topic": "morning routine",
+      "canonical_en": "He claims his 4 AM ritual involves a deep-tissue neural reset for peak performance, but he is just hitting snooze with his face.",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "My 4 a.m. ritual is a deeptissue neural reset for peak trading.",
+      "duration": 34.71,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "cafe",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261209-205840-en-morning-routine",
+      "status": "queued",
+      "created": "2026-12-09T23:09+05:30"
     }
   ],
   "missed_slots": [

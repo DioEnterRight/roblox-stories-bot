@@ -819,6 +819,15 @@
       "language": "en",
       "video_id": "20261209-183146-en-ai-startup-trend",
       "created": "2026-12-09T20:28+05:30"
+    },
+    {
+      "canonical_en": "He claims his 4 AM ritual involves a deep-tissue neural reset for peak performance, but he is just hitting snooze with his face.",
+      "category": "morning routine",
+      "hook": "My 4 AM ritual begins with a deep-tissue neural reset to prime my subconscious for the trading day.",
+      "twist": "he is face-down on a mattress, hitting the snooze button with his chin",
+      "language": "en",
+      "video_id": "20261209-205840-en-morning-routine",
+      "created": "2026-12-09T23:09+05:30"
     }
   ],
   "backlog": [
@@ -889,23 +898,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims his 4 AM ritual involves a deep-tissue neural reset for peak performance, but he is just hitting snooze with his face.",
-      "category": "morning routine",
-      "hook": "My 4 AM ritual begins with a deep-tissue neural reset to prime my subconscious for the trading day.",
-      "setup": "describes the intense mental discipline required to master the early hours",
-      "twist": "he is face-down on a mattress, hitting the snooze button with his chin",
-      "visual_gag": "the phone screen showing 14 unread 'Snooze' notifications",
-      "scores": {
-        "funny": 7,
-        "relatable": 10,
-        "originality": 6,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-08T21:08+05:30"
     },
     {
       "canonical_en": "He claims his website traffic has seen a 400% increase in one morning, but he is just refreshing his own browser tab.",
