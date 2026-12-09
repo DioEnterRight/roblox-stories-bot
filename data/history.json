@@ -2909,6 +2909,32 @@
       "tag": "vid-20261209-231756-en-quarterly-results",
       "status": "queued",
       "created": "2026-12-10T01:48+05:30"
+    },
+    {
+      "id": "20261210-015302-en-administrative-efficiency",
+      "title": "Scaling my admin team to zero 📈",
+      "topic": "Administrative efficiency",
+      "canonical_en": "He says he has outsourced his entire administrative department to focus on strategy, but he is just talking to a voice assistant.",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "I've completely decentralized my administrative layer to ensure one hundred percent operational efficiency.",
+      "duration": 30.98,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261210-015302-en-administrative-efficiency",
+      "status": "queued",
+      "created": "2026-12-10T04:43+05:30"
     }
   ],
   "missed_slots": [

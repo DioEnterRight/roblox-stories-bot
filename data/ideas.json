@@ -837,6 +837,15 @@
       "language": "en",
       "video_id": "20261209-231756-en-quarterly-results",
       "created": "2026-12-10T01:48+05:30"
+    },
+    {
+      "canonical_en": "He says he has outsourced his entire administrative department to focus on strategy, but he is just talking to a voice assistant.",
+      "category": "team and hiring",
+      "hook": "I’ve completely decentralized my administrative layer to ensure 100% operational efficiency.",
+      "twist": "he is shouting at a small smart speaker to remind him to eat bread",
+      "language": "en",
+      "video_id": "20261210-015302-en-administrative-efficiency",
+      "created": "2026-12-10T04:43+05:30"
     }
   ],
   "backlog": [
@@ -907,23 +916,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He says he has outsourced his entire administrative department to focus on strategy, but he is just talking to a voice assistant.",
-      "category": "team and hiring",
-      "hook": "I’ve completely decentralized my administrative layer to ensure 100% operational efficiency.",
-      "setup": "mentions his 'executive assistant' is handling all scheduling and logistics with zero margin for error",
-      "twist": "he is shouting at a small smart speaker to remind him to eat bread",
-      "visual_gag": "a dusty Alexa blinking red because it didn't understand the command",
-      "scores": {
-        "funny": 6,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-08T21:08+05:30"
     },
     {
       "canonical_en": "CEO secures partnership with housing society power committee",
