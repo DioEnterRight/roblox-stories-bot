@@ -774,6 +774,15 @@
       "language": "en",
       "video_id": "20261209-031642-en-a-5-a-m-routine-for-a-compan",
       "created": "2026-12-09T04:55+05:30"
+    },
+    {
+      "canonical_en": "CEO negotiates 15% logistics cost cut with auto driver",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "Negotiated a 15% cost reduction on our logistics fleet today.",
+      "twist": "He’s just haggling over the fare of a single auto rickshaw.",
+      "language": "hi",
+      "video_id": "20261209-045910-hi-ceo-negotiating-auto-fare",
+      "created": "2026-12-09T06:48+05:30"
     }
   ],
   "backlog": [
@@ -912,6 +921,91 @@
       },
       "language": "en",
       "added": "2026-12-08T21:08+05:30"
+    },
+    {
+      "canonical_en": "CEO compares his DAU to Sharma ji’s son’s follower count",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "When Sharma ji's son hit 2M followers, I hit 2M daily active users.",
+      "setup": "Claims a massive user base as a status symbol.",
+      "twist": "He’s counting the number of ‘Good morning’ messages from his mom.",
+      "visual_gag": "WhatsApp chat screenshot showing dozens of mom’s greetings with timestamps.",
+      "scores": {
+        "funny": 8,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-09T06:48+05:30"
+    },
+    {
+      "canonical_en": "CEO claims a seed round closed over cutting chai",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook": "I just closed a $10k seed round over a cutting chai.",
+      "setup": "Claims he sealed a seed deal while sipping street tea.",
+      "twist": "He’s just ordering tea from the corner stall.",
+      "visual_gag": "Phone screen shows \"Order #1234: Cutting Chai\" with a tiny receipt.",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-09T06:48+05:30"
+    },
+    {
+      "canonical_en": "CEO bragging six‑figure salary thanks to 'vertical integration'",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My quarterly earnings are now in six figures, thanks to vertical integration.",
+      "setup": "Boasts a six‑figure income and a tech‑sounding growth hack.",
+      "twist": "He’s talking about stacking his own dosa plates.",
+      "visual_gag": "Mother on speakerphone while a tower of plates teeters in the background.",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-09T06:48+05:30"
+    },
+    {
+      "canonical_en": "CEO secures partnership with housing society power committee",
+      "category": "the housing society WhatsApp group",
+      "hook": "I just secured a strategic partnership with the society’s power committee.",
+      "setup": "Claims a high‑level partnership to improve utilities.",
+      "twist": "He’s simply asking a neighbor to switch the lights back on.",
+      "visual_gag": "Group chat message: \"Power outage again, please turn the lights on 🙏\".",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-09T06:48+05:30"
+    },
+    {
+      "canonical_en": "CEO celebrates positive cash flow after loan payment",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Today’s cash flow forecast shows a net positive after loan amortization.",
+      "setup": "Praises a profitable cash‑flow statement post‑loan.",
+      "twist": "He’s counting the single coin left in his empty wallet after paying rent.",
+      "visual_gag": "An open, crumpled wallet with one solitary rupee coin visible.",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-09T06:48+05:30"
     }
   ]
 }

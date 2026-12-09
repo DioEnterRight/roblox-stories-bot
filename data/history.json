@@ -2683,6 +2683,33 @@
       "tag": "vid-20261209-031642-en-a-5-a-m-routine-for-a-compan",
       "status": "queued",
       "created": "2026-12-09T04:55+05:30"
+    },
+    {
+      "id": "20261209-045910-hi-ceo-negotiating-auto-fare",
+      "title": "CEO Vs Auto Driver! 🚗💨",
+      "topic": "CEO negotiating auto fare",
+      "canonical_en": "CEO negotiates 15% logistics cost cut with auto driver",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "aaj humne apne logistics fleet par 15% laagat mein katauti ki baat ki.",
+      "duration": 26.18,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261209-045910-hi-ceo-negotiating-auto-fare",
+      "status": "queued",
+      "created": "2026-12-09T06:48+05:30"
     }
   ],
   "missed_slots": [
