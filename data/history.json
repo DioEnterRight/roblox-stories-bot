@@ -2751,6 +2751,32 @@
       "tag": "vid-20261209-075928-hi-sharma-ji-s-son-comparison",
       "status": "queued",
       "created": "2026-12-09T11:50+05:30"
+    },
+    {
+      "id": "20261209-115144-hi-seed-round-chai-debunked",
+      "title": "10 रुपये की चाय पर 10 हज़ार की डील?",
+      "topic": "seed_round_chai_debunked",
+      "canonical_en": "CEO claims a seed round closed over cutting chai",
+      "language": "hi",
+      "format": "ceo",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook_line": "maine cutting chai par $10k ka seed round close kar liya",
+      "duration": 29.57,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261209-115144-hi-seed-round-chai-debunked",
+      "status": "queued",
+      "created": "2026-12-09T14:28+05:30"
     }
   ],
   "missed_slots": [

@@ -792,6 +792,15 @@
       "language": "hi",
       "video_id": "20261209-075928-hi-sharma-ji-s-son-comparison",
       "created": "2026-12-09T11:50+05:30"
+    },
+    {
+      "canonical_en": "CEO claims a seed round closed over cutting chai",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook": "I just closed a $10k seed round over a cutting chai.",
+      "twist": "He’s just ordering tea from the corner stall.",
+      "language": "hi",
+      "video_id": "20261209-115144-hi-seed-round-chai-debunked",
+      "created": "2026-12-09T14:28+05:30"
     }
   ],
   "backlog": [
@@ -930,23 +939,6 @@
       },
       "language": "en",
       "added": "2026-12-08T21:08+05:30"
-    },
-    {
-      "canonical_en": "CEO claims a seed round closed over cutting chai",
-      "category": "cutting chai breaks he calls board meetings",
-      "hook": "I just closed a $10k seed round over a cutting chai.",
-      "setup": "Claims he sealed a seed deal while sipping street tea.",
-      "twist": "He’s just ordering tea from the corner stall.",
-      "visual_gag": "Phone screen shows \"Order #1234: Cutting Chai\" with a tiny receipt.",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-09T06:48+05:30"
     },
     {
       "canonical_en": "CEO bragging six‑figure salary thanks to 'vertical integration'",
