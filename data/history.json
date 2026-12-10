@@ -30,7 +30,8 @@
       "ig_media_id": "18035682023886930",
       "ig_link": "https://www.instagram.com/reel/DgNQI-Yz0S1/",
       "ig_state": "posted",
-      "published_at": "2026-11-26T19:21+05:30"
+      "published_at": "2026-11-26T19:21+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261126-191321-en-ai-startup",
@@ -3031,8 +3032,13 @@
       "critic_score": 7.0,
       "studio_score": 7.0,
       "tag": "vid-20261210-120608-hi-hostile-takeover-auto-ride",
-      "status": "queued",
-      "created": "2026-12-10T15:52+05:30"
+      "status": "published",
+      "created": "2026-12-10T15:52+05:30",
+      "slot": "2026-12-10 19:30",
+      "ig_media_id": "18142727257726482",
+      "ig_link": "https://www.instagram.com/reel/DgxUniCK8l0/",
+      "ig_state": "posted",
+      "published_at": "2026-12-10T19:32+05:30"
     },
     {
       "id": "20261210-155432-hi-boycotting-upsc-exam-for-ent",
