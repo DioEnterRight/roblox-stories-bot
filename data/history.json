@@ -3097,6 +3097,32 @@
       "tag": "vid-20261210-185903-en-remote-work-policy",
       "status": "queued",
       "created": "2026-12-10T21:14+05:30"
+    },
+    {
+      "id": "20261210-211707-en-pigeon-networking",
+      "title": "Networking with the elite 🐦",
+      "topic": "pigeon networking",
+      "canonical_en": "the CEO's high-level networking event is actually him talking to pigeons in a park",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "I close deals before sunrise because empires don't wait.",
+      "duration": 33.07,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261210-211707-en-pigeon-networking",
+      "status": "queued",
+      "created": "2026-12-11T01:06+05:30"
     }
   ],
   "missed_slots": [

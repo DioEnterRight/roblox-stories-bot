@@ -891,6 +891,15 @@
       "language": "en",
       "video_id": "20261210-185903-en-remote-work-policy",
       "created": "2026-12-10T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO's high-level networking event is actually him talking to pigeons in a park",
+      "category": "networking events",
+      "hook": "True networking isn't about who you know, it's about who needs you.",
+      "twist": "he is sitting on a bench throwing breadcrumbs at a group of pigeons",
+      "language": "en",
+      "video_id": "20261210-211707-en-pigeon-networking",
+      "created": "2026-12-11T01:06+05:30"
     }
   ],
   "backlog": [
@@ -1046,23 +1055,6 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
-    },
-    {
-      "canonical_en": "the CEO's high-level networking event is actually him talking to pigeons in a park",
-      "category": "networking events",
-      "hook": "True networking isn't about who you know, it's about who needs you.",
-      "setup": "says he only spends time with high-net-worth individuals who understand the frequency of success",
-      "twist": "he is sitting on a bench throwing breadcrumbs at a group of pigeons",
-      "visual_gag": "the CEO in a suit jacket and box head, whispering 'let's talk equity' to a pigeon",
-      "scores": {
-        "funny": 9,
-        "relatable": 6,
-        "originality": 8,
-        "visual": 9,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-10T21:14+05:30"
     },
     {
       "canonical_en": "the CEO uses a Magic 8-Ball as his proprietary AI neural network",
