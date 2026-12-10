@@ -3065,6 +3065,33 @@
       "tag": "vid-20261210-155432-hi-boycotting-upsc-exam-for-ent",
       "status": "queued",
       "created": "2026-12-10T18:56+05:30"
+    },
+    {
+      "id": "20261210-185903-en-remote-work-policy",
+      "title": "The secret to a fluid workspace 🌊",
+      "topic": "Remote work policy",
+      "canonical_en": "the CEO claims his work-from-anywhere policy is global but he's in a child's inflatable pool",
+      "language": "en",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "A change in environment is a non-negotiable requirement for high-level scaling.",
+      "duration": 34.11,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261210-185903-en-remote-work-policy",
+      "status": "queued",
+      "created": "2026-12-10T21:14+05:30"
     }
   ],
   "missed_slots": [

@@ -882,6 +882,15 @@
       "language": "hi",
       "video_id": "20261210-155432-hi-boycotting-upsc-exam-for-ent",
       "created": "2026-12-10T18:56+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims his work-from-anywhere policy is global but he's in a child's inflatable pool",
+      "category": "vacation and leave",
+      "hook": "A change in environment is a change in mindset.",
+      "twist": "he is sitting in a tiny, half-inflated plastic pool inside his bedroom",
+      "language": "en",
+      "video_id": "20261210-185903-en-remote-work-policy",
+      "created": "2026-12-10T21:14+05:30"
     }
   ],
   "backlog": [
@@ -1037,6 +1046,91 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "the CEO's high-level networking event is actually him talking to pigeons in a park",
+      "category": "networking events",
+      "hook": "True networking isn't about who you know, it's about who needs you.",
+      "setup": "says he only spends time with high-net-worth individuals who understand the frequency of success",
+      "twist": "he is sitting on a bench throwing breadcrumbs at a group of pigeons",
+      "visual_gag": "the CEO in a suit jacket and box head, whispering 'let's talk equity' to a pigeon",
+      "scores": {
+        "funny": 9,
+        "relatable": 6,
+        "originality": 8,
+        "visual": 9,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-10T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO uses a Magic 8-Ball as his proprietary AI neural network",
+      "category": "the AI startup trend",
+      "hook": "AI isn't coming for your job; it's coming for your throne.",
+      "setup": "explains that his proprietary model processes millions of variables to make real-time strategic pivots",
+      "twist": "he shakes a plastic Magic 8-Ball and it says 'Outlook Not So Good'",
+      "visual_gag": "the box-headed guy staring intensely at a cheap Magic 8-Ball toy",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-10T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he doesn't take a salary for the vision but actually has $0.07 in his bank account",
+      "category": "salary and payday",
+      "hook": "I don't look at my bank account; I look at my legacy.",
+      "setup": "claims he's reinvesting 100% of his capital into the company's ecosystem for long-term dominance",
+      "twist": "his ATM screen shows a balance of exactly seven cents",
+      "visual_gag": "a close-up of a dusty ATM screen with a 'Balance: $0.07' message",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-10T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO defines 'asynchronous deep work' as just ignoring his mom's phone calls",
+      "category": "productivity hacks",
+      "hook": "Deep work requires a total disconnection from the noise of the world.",
+      "setup": "explains his technique for silencing distractions to enter a state of high-performance flow",
+      "twist": "his phone is vibrating on the table showing 'MOM' with 14 missed calls",
+      "visual_gag": "the phone screen glowing with repeated 'Incoming Call: Mom' notifications",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 6,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-10T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he holds high-pressure strategy sessions in a crowded public elevator",
+      "category": "meetings",
+      "hook": "I perform best when the pressure is at its absolute peak.",
+      "setup": "says he conducts his most critical executive syncs in high-density environments to test mental focus",
+      "twist": "he's standing silently in a tiny, crowded elevator full of delivery guys",
+      "visual_gag": "the box-headed guy squeezed between three delivery bags and a confused commuter",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 9,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-10T21:14+05:30"
     }
   ]
 }
