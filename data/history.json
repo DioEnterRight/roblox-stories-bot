@@ -3063,8 +3063,13 @@
       "critic_score": 7.0,
       "studio_score": 6.5,
       "tag": "vid-20261210-155432-hi-boycotting-upsc-exam-for-ent",
-      "status": "queued",
-      "created": "2026-12-10T18:56+05:30"
+      "status": "published",
+      "created": "2026-12-10T18:56+05:30",
+      "slot": "2026-12-10 22:30",
+      "ig_media_id": "18104219768385344",
+      "ig_link": "https://www.instagram.com/reel/DgxpYdphZj6/",
+      "ig_state": "posted",
+      "published_at": "2026-12-10T22:34+05:30"
     },
     {
       "id": "20261210-185903-en-remote-work-policy",
