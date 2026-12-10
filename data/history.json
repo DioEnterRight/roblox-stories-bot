@@ -2969,8 +2969,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261210-044823-hi-housing-society-power-strugg",
-      "status": "queued",
-      "created": "2026-12-10T08:21+05:30"
+      "status": "published",
+      "created": "2026-12-10T08:21+05:30",
+      "slot": "2026-12-10 13:30",
+      "ig_media_id": "18148171924734183",
+      "ig_link": "https://www.instagram.com/reel/DgwswE8BIlH/",
+      "ig_state": "posted",
+      "published_at": "2026-12-10T13:44+05:30"
     },
     {
       "id": "20261210-082252-hi-cash-flow-positivity",
