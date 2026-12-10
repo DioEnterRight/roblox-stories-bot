@@ -95,7 +95,8 @@
       "ig_media_id": "18354846925268077",
       "ig_link": "https://www.instagram.com/reel/DgOBPN1hT2X/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T02:30+05:30"
+      "published_at": "2026-11-27T02:30+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261126-231827-hi-morning-routine",
@@ -3127,8 +3128,13 @@
       "critic_score": 6.0,
       "studio_score": 7.0,
       "tag": "vid-20261210-211707-en-pigeon-networking",
-      "status": "queued",
-      "created": "2026-12-11T01:06+05:30"
+      "status": "published",
+      "created": "2026-12-11T01:06+05:30",
+      "slot": "2026-12-11 04:30",
+      "ig_media_id": "18019185791973907",
+      "ig_link": "https://www.instagram.com/reel/DgySSIXBb0Y/",
+      "ig_state": "posted",
+      "published_at": "2026-12-11T04:31+05:30"
     }
   ],
   "missed_slots": [
