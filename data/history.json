@@ -3033,6 +3033,32 @@
       "tag": "vid-20261210-120608-hi-hostile-takeover-auto-ride",
       "status": "queued",
       "created": "2026-12-10T15:52+05:30"
+    },
+    {
+      "id": "20261210-155432-hi-boycotting-upsc-exam-for-ent",
+      "title": "Why I Boycotted the System 🚀",
+      "topic": "Boycotting UPSC exam for entrepreneurship",
+      "canonical_en": "He claims he boycotted the civil services exam to build an empire, but his report card shows he got single digit marks.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "maine sarkari exam isliye nahi chhoda kyonki wo mushkil tha, maine system ko boycott kiya.",
+      "duration": 35.11,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261210-155432-hi-boycotting-upsc-exam-for-ent",
+      "status": "queued",
+      "created": "2026-12-10T18:56+05:30"
     }
   ],
   "missed_slots": [

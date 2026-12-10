@@ -873,6 +873,15 @@
       "language": "hi",
       "video_id": "20261210-120608-hi-hostile-takeover-auto-ride",
       "created": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims he boycotted the civil services exam to build an empire, but his report card shows he got single digit marks.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I didn't fail the government entrance exams. I boycotted the bureaucratic system to build something bigger.",
+      "twist": "His official exam marksheet shows a total score of 3 marks out of 300.",
+      "language": "hi",
+      "video_id": "20261210-155432-hi-boycotting-upsc-exam-for-ent",
+      "created": "2026-12-10T18:56+05:30"
     }
   ],
   "backlog": [
@@ -943,23 +952,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he boycotted the civil services exam to build an empire, but his report card shows he got single digit marks.",
-      "category": "relatives asking why he never cleared the competitive exam",
-      "hook": "I didn't fail the government entrance exams. I boycotted the bureaucratic system to build something bigger.",
-      "setup": "Explaining his decision to step away from traditional civil service careers to focus on disruptive entrepreneurship.",
-      "twist": "His official exam marksheet shows a total score of 3 marks out of 300.",
-      "visual_gag": "A printed UPSC scorecard taped to his bedroom wall with '3/300' circled in thick red ink.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-10T15:52+05:30"
     },
     {
       "canonical_en": "He claims he handles high-stakes crisis communications for top stakeholders, but his mom is calling him to scold him about coriander.",
