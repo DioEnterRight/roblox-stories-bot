@@ -2940,6 +2940,32 @@
       "tag": "vid-20261210-015302-en-administrative-efficiency",
       "status": "queued",
       "created": "2026-12-10T04:43+05:30"
+    },
+    {
+      "id": "20261210-044823-hi-housing-society-power-strugg",
+      "title": "CEO solves the power crisis 💡",
+      "topic": "Housing society power struggle",
+      "canonical_en": "CEO secures partnership with housing society power committee",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "Aaj maine society ki power committee ke saath ek strategic partnership final ki hai.",
+      "duration": 31.87,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261210-044823-hi-housing-society-power-strugg",
+      "status": "queued",
+      "created": "2026-12-10T08:21+05:30"
     }
   ],
   "missed_slots": [

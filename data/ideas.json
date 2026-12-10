@@ -846,6 +846,15 @@
       "language": "en",
       "video_id": "20261210-015302-en-administrative-efficiency",
       "created": "2026-12-10T04:43+05:30"
+    },
+    {
+      "canonical_en": "CEO secures partnership with housing society power committee",
+      "category": "the housing society WhatsApp group",
+      "hook": "I just secured a strategic partnership with the society’s power committee.",
+      "twist": "He’s simply asking a neighbor to switch the lights back on.",
+      "language": "hi",
+      "video_id": "20261210-044823-hi-housing-society-power-strugg",
+      "created": "2026-12-10T08:21+05:30"
     }
   ],
   "backlog": [
@@ -916,23 +925,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "CEO secures partnership with housing society power committee",
-      "category": "the housing society WhatsApp group",
-      "hook": "I just secured a strategic partnership with the society’s power committee.",
-      "setup": "Claims a high‑level partnership to improve utilities.",
-      "twist": "He’s simply asking a neighbor to switch the lights back on.",
-      "visual_gag": "Group chat message: \"Power outage again, please turn the lights on 🙏\".",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-09T06:48+05:30"
     },
     {
       "canonical_en": "CEO celebrates positive cash flow after loan payment",
