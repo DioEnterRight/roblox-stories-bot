@@ -864,6 +864,15 @@
       "language": "hi",
       "video_id": "20261210-082252-hi-cash-flow-positivity",
       "created": "2026-12-10T12:04+05:30"
+    },
+    {
+      "canonical_en": "He claims he is executing a hostile takeover of regional transit networks, but he is begging for a shared auto ride.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "Market expansion requires aggressive negotiation with entrenched local transport monopolies.",
+      "twist": "He is begging a shared auto driver to let him squeeze in for 10 rupees instead of 15.",
+      "language": "hi",
+      "video_id": "20261210-120608-hi-hostile-takeover-auto-ride",
+      "created": "2026-12-10T15:52+05:30"
     }
   ],
   "backlog": [
@@ -934,6 +943,108 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "He claims he boycotted the civil services exam to build an empire, but his report card shows he got single digit marks.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I didn't fail the government entrance exams. I boycotted the bureaucratic system to build something bigger.",
+      "setup": "Explaining his decision to step away from traditional civil service careers to focus on disruptive entrepreneurship.",
+      "twist": "His official exam marksheet shows a total score of 3 marks out of 300.",
+      "visual_gag": "A printed UPSC scorecard taped to his bedroom wall with '3/300' circled in thick red ink.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims he handles high-stakes crisis communications for top stakeholders, but his mom is calling him to scold him about coriander.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "Crisis management isn't taught in business school. It's forged in live negotiations with core stakeholders.",
+      "setup": "He puts his phone on speaker with a serious executive expression while discussing urgent supply chain requirements.",
+      "twist": "His mom's voice blasts through the speaker yelling at him for forgetting to ask the vegetable vendor for free coriander.",
+      "visual_gag": "His phone screen showing an incoming call from 'MUMMY (DO NOT IGNORE)' with a rolling pin photo.",
+      "scores": {
+        "funny": 9,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims his proprietary thermal hardware cooling is revolutionary, but he is balancing an ice cube on his phone.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Silicon Valley spends millions on liquid cooling infrastructure. We engineered ours for zero capital expenditure.",
+      "setup": "He demonstrates his startup's advanced thermal regulation system for high-load mobile processing.",
+      "twist": "He is balancing a single melting ice cube on top of his overheating, cracked smartphone.",
+      "visual_gag": "Water from an ice cube slowly dripping into a cracked phone screen while a cheap charging cable sparks.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims his transaction ecosystem saw a 100% surge in payout yields, but he just won a 2-rupee cashback card.",
+      "category": "phone payments and cashback offers",
+      "hook": "Our automated payout ecosystem just recorded a massive 100% liquidity return in Q4.",
+      "setup": "He reviews high-yield digital asset return metrics on his mobile payment dashboard.",
+      "twist": "He aggressively swipes a digital scratch card to reveal a total reward of exactly two rupees.",
+      "visual_gag": "Payment app popup showing 'Congratulations! ₹2 credited to your wallet' with cheap virtual confetti animations.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims he distributed executive performance packages, but he bought one discounted pair of socks online during a festive sale.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "A strong founder shares Q4 yield growth directly with key executive leadership.",
+      "setup": "He unboxes his festive corporate incentive packages meant for top leadership.",
+      "twist": "He puts on a single pair of discounted ankle socks bought using a festive welcome coupon.",
+      "visual_gag": "A cardboard shipping box containing a single pair of neon socks next to an invoice showing 'Total Paid: ₹19'.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims he is analyzing real-time market volatility charts, but he is watching a free 5-minute cricket stream preview.",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook": "High-frequency operations demand real-time tracking of volatile global metrics.",
+      "setup": "He stares intently at his phone screen, tracking sudden fluctuations during core operational hours.",
+      "twist": "His free 5-minute streaming preview expires right before a crucial ball, locking him out with a paywall.",
+      "visual_gag": "Phone screen displaying 'Your 5-minute free preview has ended. Subscribe for ₹149' right as a batsman swings.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-10T15:52+05:30"
     }
   ]
 }

@@ -3002,6 +3002,32 @@
       "tag": "vid-20261210-082252-hi-cash-flow-positivity",
       "status": "queued",
       "created": "2026-12-10T12:04+05:30"
+    },
+    {
+      "id": "20261210-120608-hi-hostile-takeover-auto-ride",
+      "title": "Hostile Takeover of Auto Ride 😎",
+      "topic": "Hostile Takeover Auto Ride",
+      "canonical_en": "He claims he is executing a hostile takeover of regional transit networks, but he is begging for a shared auto ride.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "bazaar vistaar ke liye mujhe sthaaneey transport monopolyz ke saath deal karni padti hai",
+      "duration": 32.23,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261210-120608-hi-hostile-takeover-auto-ride",
+      "status": "queued",
+      "created": "2026-12-10T15:52+05:30"
     }
   ],
   "missed_slots": [
