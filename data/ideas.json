@@ -855,6 +855,15 @@
       "language": "hi",
       "video_id": "20261210-044823-hi-housing-society-power-strugg",
       "created": "2026-12-10T08:21+05:30"
+    },
+    {
+      "canonical_en": "CEO celebrates positive cash flow after loan payment",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Today’s cash flow forecast shows a net positive after loan amortization.",
+      "twist": "He’s counting the single coin left in his empty wallet after paying rent.",
+      "language": "hi",
+      "video_id": "20261210-082252-hi-cash-flow-positivity",
+      "created": "2026-12-10T12:04+05:30"
     }
   ],
   "backlog": [
@@ -925,23 +934,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "CEO celebrates positive cash flow after loan payment",
-      "category": "salary day and monthly loan instalments",
-      "hook": "Today’s cash flow forecast shows a net positive after loan amortization.",
-      "setup": "Praises a profitable cash‑flow statement post‑loan.",
-      "twist": "He’s counting the single coin left in his empty wallet after paying rent.",
-      "visual_gag": "An open, crumpled wallet with one solitary rupee coin visible.",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-09T06:48+05:30"
     }
   ]
 }

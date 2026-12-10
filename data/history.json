@@ -2971,6 +2971,32 @@
       "tag": "vid-20261210-044823-hi-housing-society-power-strugg",
       "status": "queued",
       "created": "2026-12-10T08:21+05:30"
+    },
+    {
+      "id": "20261210-082252-hi-cash-flow-positivity",
+      "title": "CEO Ka Sach 💸",
+      "topic": "cash flow positivity",
+      "canonical_en": "CEO celebrates positive cash flow after loan payment",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "main subah 5 baje uthata hoon, kyunki mere jaise ceo ke bina koi empire nahi banta",
+      "duration": 31.17,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261210-082252-hi-cash-flow-positivity",
+      "status": "queued",
+      "created": "2026-12-10T12:04+05:30"
     }
   ],
   "missed_slots": [
