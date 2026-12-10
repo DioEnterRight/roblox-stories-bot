@@ -3135,6 +3135,33 @@
       "ig_link": "https://www.instagram.com/reel/DgySSIXBb0Y/",
       "ig_state": "posted",
       "published_at": "2026-12-11T04:31+05:30"
+    },
+    {
+      "id": "20261211-011007-en-the-ai-startup-trend",
+      "title": "Scaling my proprietary AI startup 🔮",
+      "topic": "The AI Startup Trend",
+      "canonical_en": "the CEO uses a Magic 8-Ball as his proprietary AI neural network",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "AI isn't just a tool; it's the heartbeat of my entire operation.",
+      "duration": 30.4,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261211-011007-en-the-ai-startup-trend",
+      "status": "queued",
+      "created": "2026-12-11T04:47+05:30"
     }
   ],
   "missed_slots": [

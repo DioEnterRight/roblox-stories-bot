@@ -900,6 +900,15 @@
       "language": "en",
       "video_id": "20261210-211707-en-pigeon-networking",
       "created": "2026-12-11T01:06+05:30"
+    },
+    {
+      "canonical_en": "the CEO uses a Magic 8-Ball as his proprietary AI neural network",
+      "category": "the AI startup trend",
+      "hook": "AI isn't coming for your job; it's coming for your throne.",
+      "twist": "he shakes a plastic Magic 8-Ball and it says 'Outlook Not So Good'",
+      "language": "en",
+      "video_id": "20261211-011007-en-the-ai-startup-trend",
+      "created": "2026-12-11T04:47+05:30"
     }
   ],
   "backlog": [
@@ -1055,23 +1064,6 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
-    },
-    {
-      "canonical_en": "the CEO uses a Magic 8-Ball as his proprietary AI neural network",
-      "category": "the AI startup trend",
-      "hook": "AI isn't coming for your job; it's coming for your throne.",
-      "setup": "explains that his proprietary model processes millions of variables to make real-time strategic pivots",
-      "twist": "he shakes a plastic Magic 8-Ball and it says 'Outlook Not So Good'",
-      "visual_gag": "the box-headed guy staring intensely at a cheap Magic 8-Ball toy",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-10T21:14+05:30"
     },
     {
       "canonical_en": "the CEO claims he doesn't take a salary for the vision but actually has $0.07 in his bank account",
