@@ -3258,6 +3258,32 @@
       "tag": "vid-20261211-112830-hi-the-ceo-s-whole-team-is-a-po",
       "status": "queued",
       "created": "2026-12-11T13:08+05:30"
+    },
+    {
+      "id": "20261211-131052-hi-thermal-hack",
+      "title": "Zero Capital Thermal Hack ❄️",
+      "topic": "Thermal Hack",
+      "canonical_en": "He claims his proprietary thermal hardware cooling is revolutionary, but he is balancing an ice cube on his phone.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "silicon valley mein million kharch hote hain cooling mein, humne banaya zero capital mein",
+      "duration": 33.41,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FF9D2E",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261211-131052-hi-thermal-hack",
+      "status": "queued",
+      "created": "2026-12-11T15:27+05:30"
     }
   ],
   "missed_slots": [

@@ -936,6 +936,15 @@
       "language": "hi",
       "video_id": "20261211-112830-hi-the-ceo-s-whole-team-is-a-po",
       "created": "2026-12-11T13:08+05:30"
+    },
+    {
+      "canonical_en": "He claims his proprietary thermal hardware cooling is revolutionary, but he is balancing an ice cube on his phone.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Silicon Valley spends millions on liquid cooling infrastructure. We engineered ours for zero capital expenditure.",
+      "twist": "He is balancing a single melting ice cube on top of his overheating, cracked smartphone.",
+      "language": "hi",
+      "video_id": "20261211-131052-hi-thermal-hack",
+      "created": "2026-12-11T15:27+05:30"
     }
   ],
   "backlog": [
@@ -1006,23 +1015,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims his proprietary thermal hardware cooling is revolutionary, but he is balancing an ice cube on his phone.",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "Silicon Valley spends millions on liquid cooling infrastructure. We engineered ours for zero capital expenditure.",
-      "setup": "He demonstrates his startup's advanced thermal regulation system for high-load mobile processing.",
-      "twist": "He is balancing a single melting ice cube on top of his overheating, cracked smartphone.",
-      "visual_gag": "Water from an ice cube slowly dripping into a cracked phone screen while a cheap charging cable sparks.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-10T15:52+05:30"
     },
     {
       "canonical_en": "He claims his transaction ecosystem saw a 100% surge in payout yields, but he just won a 2-rupee cashback card.",
