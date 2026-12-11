@@ -289,7 +289,8 @@
       "ig_media_id": "17916254493657377",
       "ig_link": "https://www.instagram.com/reel/DgQRY3Fhp0X/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T23:29+05:30"
+      "published_at": "2026-11-27T23:29+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261127-172610-en-office",
@@ -3353,8 +3354,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261211-180214-en-productivity-hacks",
-      "status": "queued",
-      "created": "2026-12-11T20:11+05:30"
+      "status": "published",
+      "created": "2026-12-11T20:11+05:30",
+      "slot": "2026-12-12 01:30",
+      "ig_media_id": "18168710374537877",
+      "ig_link": "https://www.instagram.com/reel/Dg0ikWiykCa/",
+      "ig_state": "posted",
+      "published_at": "2026-12-12T01:32+05:30"
     },
     {
       "id": "20261211-202145-en-high-pressure-meetings",
