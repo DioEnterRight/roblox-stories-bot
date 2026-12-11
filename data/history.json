@@ -3349,6 +3349,33 @@
       "tag": "vid-20261211-180214-en-productivity-hacks",
       "status": "queued",
       "created": "2026-12-11T20:11+05:30"
+    },
+    {
+      "id": "20261211-202145-en-high-pressure-meetings",
+      "title": "Elevator Pitch at Full Capacity 🚀",
+      "topic": "high pressure meetings",
+      "canonical_en": "the CEO claims he holds high-pressure strategy sessions in a crowded public elevator",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "I perform best when the pressure is at its absolute peak.",
+      "duration": 25.92,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 3.5,
+      "tag": "vid-20261211-202145-en-high-pressure-meetings",
+      "status": "queued",
+      "created": "2026-12-11T22:35+05:30"
     }
   ],
   "missed_slots": [

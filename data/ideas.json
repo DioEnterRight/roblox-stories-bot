@@ -963,6 +963,15 @@
       "language": "en",
       "video_id": "20261211-180214-en-productivity-hacks",
       "created": "2026-12-11T20:11+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he holds high-pressure strategy sessions in a crowded public elevator",
+      "category": "meetings",
+      "hook": "I perform best when the pressure is at its absolute peak.",
+      "twist": "he's standing silently in a tiny, crowded elevator full of delivery guys",
+      "language": "en",
+      "video_id": "20261211-202145-en-high-pressure-meetings",
+      "created": "2026-12-11T22:35+05:30"
     }
   ],
   "backlog": [
@@ -1084,23 +1093,6 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims he holds high-pressure strategy sessions in a crowded public elevator",
-      "category": "meetings",
-      "hook": "I perform best when the pressure is at its absolute peak.",
-      "setup": "says he conducts his most critical executive syncs in high-density environments to test mental focus",
-      "twist": "he's standing silently in a tiny, crowded elevator full of delivery guys",
-      "visual_gag": "the box-headed guy squeezed between three delivery bags and a confused commuter",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 9,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-10T21:14+05:30"
     }
   ]
 }
