@@ -160,7 +160,8 @@
       "ig_media_id": "18149767756574217",
       "ig_link": "https://www.instagram.com/reel/DgOoYheRVyL/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T08:12+05:30"
+      "published_at": "2026-11-27T08:12+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261127-030123-en-product-launch",
@@ -3192,8 +3193,13 @@
       "critic_score": 8.0,
       "studio_score": 5.0,
       "tag": "vid-20261211-045229-en-salary",
-      "status": "queued",
-      "created": "2026-12-11T08:12+05:30"
+      "status": "published",
+      "created": "2026-12-11T08:12+05:30",
+      "slot": "2026-12-11 10:30",
+      "ig_media_id": "18106711697381936",
+      "ig_link": "https://www.instagram.com/reel/Dgy7j45Ij2g/",
+      "ig_state": "posted",
+      "published_at": "2026-12-11T10:32+05:30"
     }
   ],
   "missed_slots": [
