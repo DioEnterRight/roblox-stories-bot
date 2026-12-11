@@ -3168,6 +3168,32 @@
       "ig_link": "https://www.instagram.com/reel/DgynAWCBeNI/",
       "ig_state": "posted",
       "published_at": "2026-12-11T07:32+05:30"
+    },
+    {
+      "id": "20261211-045229-en-salary",
+      "title": "Vision Over Vital Signs 🏦",
+      "topic": "salary",
+      "canonical_en": "the CEO claims he doesn't take a salary for the vision but actually has $0.07 in his bank account",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I wake up at five AM to close deals that don't exist yet.",
+      "duration": 30.27,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261211-045229-en-salary",
+      "status": "queued",
+      "created": "2026-12-11T08:12+05:30"
     }
   ],
   "missed_slots": [

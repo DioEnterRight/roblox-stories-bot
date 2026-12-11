@@ -909,6 +909,15 @@
       "language": "en",
       "video_id": "20261211-011007-en-the-ai-startup-trend",
       "created": "2026-12-11T04:47+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he doesn't take a salary for the vision but actually has $0.07 in his bank account",
+      "category": "salary and payday",
+      "hook": "I don't look at my bank account; I look at my legacy.",
+      "twist": "his ATM screen shows a balance of exactly seven cents",
+      "language": "en",
+      "video_id": "20261211-045229-en-salary",
+      "created": "2026-12-11T08:12+05:30"
     }
   ],
   "backlog": [
@@ -1064,23 +1073,6 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims he doesn't take a salary for the vision but actually has $0.07 in his bank account",
-      "category": "salary and payday",
-      "hook": "I don't look at my bank account; I look at my legacy.",
-      "setup": "claims he's reinvesting 100% of his capital into the company's ecosystem for long-term dominance",
-      "twist": "his ATM screen shows a balance of exactly seven cents",
-      "visual_gag": "a close-up of a dusty ATM screen with a 'Balance: $0.07' message",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-10T21:14+05:30"
     },
     {
       "canonical_en": "the CEO defines 'asynchronous deep work' as just ignoring his mom's phone calls",
