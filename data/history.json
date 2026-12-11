@@ -3322,6 +3322,33 @@
       "tag": "vid-20261211-152957-hi-a-linkedin-announcement-that",
       "status": "queued",
       "created": "2026-12-11T18:00+05:30"
+    },
+    {
+      "id": "20261211-180214-en-productivity-hacks",
+      "title": "Mastering the 5 a.m. deep work flow 🤫",
+      "topic": "productivity hacks",
+      "canonical_en": "the CEO defines 'asynchronous deep work' as just ignoring his mom's phone calls",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "I start my day at five a.m. because the market never sleeps.",
+      "duration": 32.38,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261211-180214-en-productivity-hacks",
+      "status": "queued",
+      "created": "2026-12-11T20:11+05:30"
     }
   ],
   "missed_slots": [

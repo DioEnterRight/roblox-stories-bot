@@ -954,6 +954,15 @@
       "language": "hi",
       "video_id": "20261211-152957-hi-a-linkedin-announcement-that",
       "created": "2026-12-11T18:00+05:30"
+    },
+    {
+      "canonical_en": "the CEO defines 'asynchronous deep work' as just ignoring his mom's phone calls",
+      "category": "productivity hacks",
+      "hook": "Deep work requires a total disconnection from the noise of the world.",
+      "twist": "his phone is vibrating on the table showing 'MOM' with 14 missed calls",
+      "language": "en",
+      "video_id": "20261211-180214-en-productivity-hacks",
+      "created": "2026-12-11T20:11+05:30"
     }
   ],
   "backlog": [
@@ -1075,23 +1084,6 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
-    },
-    {
-      "canonical_en": "the CEO defines 'asynchronous deep work' as just ignoring his mom's phone calls",
-      "category": "productivity hacks",
-      "hook": "Deep work requires a total disconnection from the noise of the world.",
-      "setup": "explains his technique for silencing distractions to enter a state of high-performance flow",
-      "twist": "his phone is vibrating on the table showing 'MOM' with 14 missed calls",
-      "visual_gag": "the phone screen glowing with repeated 'Incoming Call: Mom' notifications",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 6,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-10T21:14+05:30"
     },
     {
       "canonical_en": "the CEO claims he holds high-pressure strategy sessions in a crowded public elevator",
