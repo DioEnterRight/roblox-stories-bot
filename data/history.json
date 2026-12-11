@@ -127,7 +127,8 @@
       "ig_media_id": "18079341992756667",
       "ig_link": "https://www.instagram.com/reel/DgOPU_kM3Wy/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T04:33+05:30"
+      "published_at": "2026-11-27T04:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261127-013625-en-product-launch",
@@ -3160,8 +3161,13 @@
       "critic_score": 6.0,
       "studio_score": 5.0,
       "tag": "vid-20261211-011007-en-the-ai-startup-trend",
-      "status": "queued",
-      "created": "2026-12-11T04:47+05:30"
+      "status": "published",
+      "created": "2026-12-11T04:47+05:30",
+      "slot": "2026-12-11 07:30",
+      "ig_media_id": "17935120221426682",
+      "ig_link": "https://www.instagram.com/reel/DgynAWCBeNI/",
+      "ig_state": "posted",
+      "published_at": "2026-12-11T07:32+05:30"
     }
   ],
   "missed_slots": [
