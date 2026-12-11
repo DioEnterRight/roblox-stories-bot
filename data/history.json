@@ -3388,6 +3388,32 @@
       "tag": "vid-20261211-202145-en-high-pressure-meetings",
       "status": "queued",
       "created": "2026-12-11T22:35+05:30"
+    },
+    {
+      "id": "20261211-223704-en-stealth-sabbatical",
+      "title": "Why true CEOs take stealth sabbaticals 🛌",
+      "topic": "stealth sabbatical",
+      "canonical_en": "He claims to take an unannounced executive stealth sabbatical, but he is sleeping in an IKEA model bedroom.",
+      "language": "en",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "True leaders don't request PTO; we take unannounced executive sabbaticals.",
+      "duration": 34.28,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261211-223704-en-stealth-sabbatical",
+      "status": "queued",
+      "created": "2026-12-12T02:33+05:30"
     }
   ],
   "missed_slots": [

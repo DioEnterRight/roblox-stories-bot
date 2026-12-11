@@ -972,6 +972,15 @@
       "language": "en",
       "video_id": "20261211-202145-en-high-pressure-meetings",
       "created": "2026-12-11T22:35+05:30"
+    },
+    {
+      "canonical_en": "He claims to take an unannounced executive stealth sabbatical, but he is sleeping in an IKEA model bedroom.",
+      "category": "vacation and leave",
+      "hook": "True leaders don't request PTO; we take unannounced stealth sabbaticals.",
+      "twist": "He is asleep fully dressed in a tie under an IKEA bedroom display while shoppers stare.",
+      "language": "en",
+      "video_id": "20261211-223704-en-stealth-sabbatical",
+      "created": "2026-12-12T02:33+05:30"
     }
   ],
   "backlog": [
@@ -1093,6 +1102,74 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
+    },
+    {
+      "canonical_en": "He claims to crash an exclusive founder summit VIP lounge, but he sneaked into a stranger's wedding reception.",
+      "category": "networking events",
+      "hook": "Networking isn't about invitations; it's about walking into the room like you own it.",
+      "setup": "Describes infiltrating an exclusive networking event for high-net-worth founders.",
+      "twist": "He sneaked into a total stranger's wedding reception buffet line.",
+      "visual_gag": "Plate piled high with buffet food while wearing a handwritten name tag reading 'Groom's Cousin?'.",
+      "scores": {
+        "funny": 9,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-12T02:33+05:30"
+    },
+    {
+      "canonical_en": "He claims to eliminate physical corporate overhead, but he is ducking below his window sil to avoid his landlord outside.",
+      "category": "rent and the landlord",
+      "hook": "In hyper-growth mode, you learn to eliminate physical overhead overnight.",
+      "setup": "Claims he optimized facility costs down to zero.",
+      "twist": "He is ducking beneath his own bedroom window so his landlord walking by doesn't see him.",
+      "visual_gag": "Crouching on the floor under the windowsill while an angry landlord knocks on the window pane.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-12T02:33+05:30"
+    },
+    {
+      "canonical_en": "He claims his proprietary generative AI engine renders instant assets, but he is shaking an Etch-a-Sketch clean.",
+      "category": "the AI startup trend",
+      "hook": "Generative AI render times are down to sub-three seconds in our core tech stack.",
+      "setup": "Boasts about instant, zero-latency visual asset generation.",
+      "twist": "He is violently shaking a red plastic Etch-a-Sketch to clear a stick-figure drawing.",
+      "visual_gag": "Shaking an Etch-a-Sketch like a madman to reset the screen.",
+      "scores": {
+        "funny": 8,
+        "relatable": 6,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-12T02:33+05:30"
+    },
+    {
+      "canonical_en": "He claims to achieve zero operating expenditure, but his electricity was shut off for non-payment.",
+      "category": "quarterly results",
+      "hook": "We just achieved a zero-dollar operating expenditure for the entire quarter.",
+      "setup": "Praises his fiscal discipline for slashing power consumption metrics.",
+      "twist": "His power was cut off and he is reading a paper notebook using a tiny birthday candle.",
+      "visual_gag": "Sitting in pitch darkness wearing his suit, illuminated only by a tiny birthday candle flame.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-12T02:33+05:30"
     }
   ]
 }
