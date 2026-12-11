@@ -257,7 +257,8 @@
       "ig_media_id": "18135380005758938",
       "ig_link": "https://www.instagram.com/reel/DgPk7WGAv9k/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T17:01+05:30"
+      "published_at": "2026-11-27T17:01+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261127-145603-hi-product-launch",
@@ -3288,8 +3289,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261211-131052-hi-thermal-hack",
-      "status": "queued",
-      "created": "2026-12-11T15:27+05:30"
+      "status": "published",
+      "created": "2026-12-11T15:27+05:30",
+      "slot": "2026-12-11 19:30",
+      "ig_media_id": "18053077532831071",
+      "ig_link": "https://www.instagram.com/reel/Dgz5Veepgyp/",
+      "ig_state": "posted",
+      "published_at": "2026-12-11T19:32+05:30"
     },
     {
       "id": "20261211-152957-hi-a-linkedin-announcement-that",
