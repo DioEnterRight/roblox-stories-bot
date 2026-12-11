@@ -3414,6 +3414,33 @@
       "tag": "vid-20261211-223704-en-stealth-sabbatical",
       "status": "queued",
       "created": "2026-12-12T02:33+05:30"
+    },
+    {
+      "id": "20261212-023610-en-wedding-networking",
+      "title": "How I crashed an elite founder lounge 🍽️",
+      "topic": "Wedding networking",
+      "canonical_en": "He claims to crash an exclusive founder summit VIP lounge, but he sneaked into a stranger's wedding reception.",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "Networking isn't about invitations; it's about walking in like you own the building.",
+      "duration": 26.71,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261212-023610-en-wedding-networking",
+      "status": "queued",
+      "created": "2026-12-12T04:21+05:30"
     }
   ],
   "missed_slots": [

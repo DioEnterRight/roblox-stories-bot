@@ -981,6 +981,15 @@
       "language": "en",
       "video_id": "20261211-223704-en-stealth-sabbatical",
       "created": "2026-12-12T02:33+05:30"
+    },
+    {
+      "canonical_en": "He claims to crash an exclusive founder summit VIP lounge, but he sneaked into a stranger's wedding reception.",
+      "category": "networking events",
+      "hook": "Networking isn't about invitations; it's about walking into the room like you own it.",
+      "twist": "He sneaked into a total stranger's wedding reception buffet line.",
+      "language": "en",
+      "video_id": "20261212-023610-en-wedding-networking",
+      "created": "2026-12-12T04:21+05:30"
     }
   ],
   "backlog": [
@@ -1102,23 +1111,6 @@
       },
       "language": "hi",
       "added": "2026-12-10T15:52+05:30"
-    },
-    {
-      "canonical_en": "He claims to crash an exclusive founder summit VIP lounge, but he sneaked into a stranger's wedding reception.",
-      "category": "networking events",
-      "hook": "Networking isn't about invitations; it's about walking into the room like you own it.",
-      "setup": "Describes infiltrating an exclusive networking event for high-net-worth founders.",
-      "twist": "He sneaked into a total stranger's wedding reception buffet line.",
-      "visual_gag": "Plate piled high with buffet food while wearing a handwritten name tag reading 'Groom's Cousin?'.",
-      "scores": {
-        "funny": 9,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 9,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-12T02:33+05:30"
     },
     {
       "canonical_en": "He claims to eliminate physical corporate overhead, but he is ducking below his window sil to avoid his landlord outside.",
