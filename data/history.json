@@ -193,7 +193,8 @@
       "ig_media_id": "17902591479611301",
       "ig_link": "https://www.instagram.com/reel/DgPSUwLNoRT/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T14:18+05:30"
+      "published_at": "2026-11-27T14:18+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261127-043802-hi-team-hiring",
@@ -3256,8 +3257,13 @@
       "critic_score": null,
       "studio_score": 6.0,
       "tag": "vid-20261211-112830-hi-the-ceo-s-whole-team-is-a-po",
-      "status": "queued",
-      "created": "2026-12-11T13:08+05:30"
+      "status": "published",
+      "created": "2026-12-11T13:08+05:30",
+      "slot": "2026-12-11 16:30",
+      "ig_media_id": "18024539291971086",
+      "ig_link": "https://www.instagram.com/reel/DgzkzkUzjX8/",
+      "ig_state": "posted",
+      "published_at": "2026-12-11T16:32+05:30"
     },
     {
       "id": "20261211-131052-hi-thermal-hack",
