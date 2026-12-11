@@ -321,7 +321,8 @@
       "ig_media_id": "18102314768654076",
       "ig_link": "https://www.instagram.com/reel/DgP40w_MyAQ/",
       "ig_state": "posted",
-      "published_at": "2026-11-27T19:55+05:30"
+      "published_at": "2026-11-27T19:55+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261127-192633-en-office-view",
@@ -3320,8 +3321,13 @@
       "critic_score": null,
       "studio_score": 6.5,
       "tag": "vid-20261211-152957-hi-a-linkedin-announcement-that",
-      "status": "queued",
-      "created": "2026-12-11T18:00+05:30"
+      "status": "published",
+      "created": "2026-12-11T18:00+05:30",
+      "slot": "2026-12-11 22:30",
+      "ig_media_id": "18030224579869238",
+      "ig_link": "https://www.instagram.com/reel/Dg0Ofbjqbwf/",
+      "ig_state": "posted",
+      "published_at": "2026-12-11T22:37+05:30"
     },
     {
       "id": "20261211-180214-en-productivity-hacks",
