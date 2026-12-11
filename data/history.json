@@ -3290,6 +3290,32 @@
       "tag": "vid-20261211-131052-hi-thermal-hack",
       "status": "queued",
       "created": "2026-12-11T15:27+05:30"
+    },
+    {
+      "id": "20261211-152957-hi-a-linkedin-announcement-that",
+      "title": "Naya chapter shuru 🙏",
+      "topic": "a LinkedIn announcement that is really getting fired (Hindi)",
+      "canonical_en": "A humble desi LinkedIn post about a new venture is really about being fired this morning",
+      "language": "hi",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "aaj main bahut humbled hoon ek naya chapter shuru karte hue.",
+      "duration": 24.7,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": null,
+      "studio_score": 6.5,
+      "tag": "vid-20261211-152957-hi-a-linkedin-announcement-that",
+      "status": "queued",
+      "created": "2026-12-11T18:00+05:30"
     }
   ],
   "missed_slots": [
