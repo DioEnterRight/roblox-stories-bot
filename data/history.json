@@ -3200,6 +3200,32 @@
       "ig_link": "https://www.instagram.com/reel/Dgy7j45Ij2g/",
       "ig_state": "posted",
       "published_at": "2026-12-11T10:32+05:30"
+    },
+    {
+      "id": "20261211-081415-hi-handling-a-high-stakes-call",
+      "title": "Crisis Management with Stakeholders 🌿",
+      "topic": "Handling a high-stakes call from a stakeholder",
+      "canonical_en": "He claims he handles high-stakes crisis communications for top stakeholders, but his mom is calling him to scold him about coriander.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "crisis management kisi business school mein nahi sikhaya jaata",
+      "duration": 26.07,
+      "look": {
+        "main": "street",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261211-081415-hi-handling-a-high-stakes-call",
+      "status": "queued",
+      "created": "2026-12-11T11:26+05:30"
     }
   ],
   "missed_slots": [

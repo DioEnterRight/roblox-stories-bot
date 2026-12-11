@@ -918,6 +918,15 @@
       "language": "en",
       "video_id": "20261211-045229-en-salary",
       "created": "2026-12-11T08:12+05:30"
+    },
+    {
+      "canonical_en": "He claims he handles high-stakes crisis communications for top stakeholders, but his mom is calling him to scold him about coriander.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "Crisis management isn't taught in business school. It's forged in live negotiations with core stakeholders.",
+      "twist": "His mom's voice blasts through the speaker yelling at him for forgetting to ask the vegetable vendor for free coriander.",
+      "language": "hi",
+      "video_id": "20261211-081415-hi-handling-a-high-stakes-call",
+      "created": "2026-12-11T11:26+05:30"
     }
   ],
   "backlog": [
@@ -988,23 +997,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he handles high-stakes crisis communications for top stakeholders, but his mom is calling him to scold him about coriander.",
-      "category": "mummy calling to ask what he actually does",
-      "hook": "Crisis management isn't taught in business school. It's forged in live negotiations with core stakeholders.",
-      "setup": "He puts his phone on speaker with a serious executive expression while discussing urgent supply chain requirements.",
-      "twist": "His mom's voice blasts through the speaker yelling at him for forgetting to ask the vegetable vendor for free coriander.",
-      "visual_gag": "His phone screen showing an incoming call from 'MUMMY (DO NOT IGNORE)' with a rolling pin photo.",
-      "scores": {
-        "funny": 9,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-10T15:52+05:30"
     },
     {
       "canonical_en": "He claims his proprietary thermal hardware cooling is revolutionary, but he is balancing an ice cube on his phone.",
