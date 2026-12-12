@@ -518,7 +518,8 @@
       "ig_media_id": "18080885315727323",
       "ig_link": "https://www.instagram.com/reel/DgSJfXYoLUj/",
       "ig_state": "posted",
-      "published_at": "2026-11-28T16:59+05:30"
+      "published_at": "2026-11-28T16:59+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261128-162010-en-linkedin-flex",
@@ -3547,8 +3548,13 @@
       "critic_score": 5.0,
       "studio_score": 4.5,
       "tag": "vid-20261212-111939-hi-checking-cricket-stream-prev",
-      "status": "queued",
-      "created": "2026-12-12T14:20+05:30"
+      "status": "published",
+      "created": "2026-12-12T14:20+05:30",
+      "slot": "2026-12-12 19:30",
+      "ig_media_id": "17979353082206764",
+      "ig_link": "https://www.instagram.com/reel/Dg2eD7awzXh/",
+      "ig_state": "posted",
+      "published_at": "2026-12-12T19:31+05:30"
     },
     {
       "id": "20261212-142218-hi-matrimonial-profile",
