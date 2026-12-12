@@ -1035,6 +1035,15 @@
       "language": "en",
       "video_id": "20261212-163358-en-facility-cost-optimization",
       "created": "2026-12-12T20:43+05:30"
+    },
+    {
+      "canonical_en": "He claims his proprietary generative AI engine renders instant assets, but he is shaking an Etch-a-Sketch clean.",
+      "category": "the AI startup trend",
+      "hook": "Generative AI render times are down to sub-three seconds in our core tech stack.",
+      "twist": "He is violently shaking a red plastic Etch-a-Sketch to clear a stick-figure drawing.",
+      "language": "en",
+      "video_id": "20261212-204439-en-the-zero-latency-ai-startup",
+      "created": "2026-12-13T00:50+05:30"
     }
   ],
   "backlog": [
@@ -1105,23 +1114,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims his proprietary generative AI engine renders instant assets, but he is shaking an Etch-a-Sketch clean.",
-      "category": "the AI startup trend",
-      "hook": "Generative AI render times are down to sub-three seconds in our core tech stack.",
-      "setup": "Boasts about instant, zero-latency visual asset generation.",
-      "twist": "He is violently shaking a red plastic Etch-a-Sketch to clear a stick-figure drawing.",
-      "visual_gag": "Shaking an Etch-a-Sketch like a madman to reset the screen.",
-      "scores": {
-        "funny": 8,
-        "relatable": 6,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-12T02:33+05:30"
     },
     {
       "canonical_en": "He claims to achieve zero operating expenditure, but his electricity was shut off for non-payment.",

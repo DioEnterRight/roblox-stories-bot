@@ -3614,6 +3614,32 @@
       "tag": "vid-20261212-163358-en-facility-cost-optimization",
       "status": "queued",
       "created": "2026-12-12T20:43+05:30"
+    },
+    {
+      "id": "20261212-204439-en-the-zero-latency-ai-startup",
+      "title": "My proprietary AI renders faster than yours ⚡",
+      "topic": "The zero-latency AI startup",
+      "canonical_en": "He claims his proprietary generative AI engine renders instant assets, but he is shaking an Etch-a-Sketch clean.",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "I wake up at five a.m. to run the fastest AI render farm on a coffee shop table.",
+      "duration": 34.67,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261212-204439-en-the-zero-latency-ai-startup",
+      "status": "queued",
+      "created": "2026-12-13T00:50+05:30"
     }
   ],
   "missed_slots": [
