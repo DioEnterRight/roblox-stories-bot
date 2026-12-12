@@ -3517,6 +3517,32 @@
       "tag": "vid-20261212-085923-hi-festive-season-bonus-and-onl",
       "status": "queued",
       "created": "2026-12-12T11:18+05:30"
+    },
+    {
+      "id": "20261212-111939-hi-checking-cricket-stream-prev",
+      "title": "CEO of Nothing: 5-Minute Office Crisis 😅",
+      "topic": "checking cricket stream preview during office hours",
+      "canonical_en": "He claims he is analyzing real-time market volatility charts, but he is watching a free 5-minute cricket stream preview.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook_line": "main paanch baje uthta hoon, kyunki mere ‘startup’ ko kabhi neend nahi aati.",
+      "duration": 31.62,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261212-111939-hi-checking-cricket-stream-prev",
+      "status": "queued",
+      "created": "2026-12-12T14:20+05:30"
     }
   ],
   "missed_slots": [
