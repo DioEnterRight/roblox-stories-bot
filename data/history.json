@@ -3485,6 +3485,32 @@
       "tag": "vid-20261212-050259-hi-phone-payments-and-cashback",
       "status": "queued",
       "created": "2026-12-12T07:15+05:30"
+    },
+    {
+      "id": "20261212-085923-hi-festive-season-bonus-and-onl",
+      "title": "CEO ka Bonus",
+      "topic": "Festive season bonus and online sale shopping",
+      "canonical_en": "He claims he distributed executive performance packages, but he bought one discounted pair of socks online during a festive sale.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "ek mazboot founder Q4 yield growth seedhe team ko batata hai.",
+      "duration": 35.05,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261212-085923-hi-festive-season-bonus-and-onl",
+      "status": "queued",
+      "created": "2026-12-12T11:18+05:30"
     }
   ],
   "missed_slots": [

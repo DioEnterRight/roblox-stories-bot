@@ -999,6 +999,15 @@
       "language": "hi",
       "video_id": "20261212-050259-hi-phone-payments-and-cashback",
       "created": "2026-12-12T07:15+05:30"
+    },
+    {
+      "canonical_en": "He claims he distributed executive performance packages, but he bought one discounted pair of socks online during a festive sale.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "A strong founder shares Q4 yield growth directly with key executive leadership.",
+      "twist": "He puts on a single pair of discounted ankle socks bought using a festive welcome coupon.",
+      "language": "hi",
+      "video_id": "20261212-085923-hi-festive-season-bonus-and-onl",
+      "created": "2026-12-12T11:18+05:30"
     }
   ],
   "backlog": [
@@ -1069,23 +1078,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims he distributed executive performance packages, but he bought one discounted pair of socks online during a festive sale.",
-      "category": "the festive season bonus and big online sale shopping",
-      "hook": "A strong founder shares Q4 yield growth directly with key executive leadership.",
-      "setup": "He unboxes his festive corporate incentive packages meant for top leadership.",
-      "twist": "He puts on a single pair of discounted ankle socks bought using a festive welcome coupon.",
-      "visual_gag": "A cardboard shipping box containing a single pair of neon socks next to an invoice showing 'Total Paid: ₹19'.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-10T15:52+05:30"
     },
     {
       "canonical_en": "He claims he is analyzing real-time market volatility charts, but he is watching a free 5-minute cricket stream preview.",
