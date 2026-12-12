@@ -485,7 +485,8 @@
       "ig_media_id": "18096962585182416",
       "ig_link": "https://www.instagram.com/reel/DgR1Z5rBTGy/",
       "ig_state": "posted",
-      "published_at": "2026-11-28T14:03+05:30"
+      "published_at": "2026-11-28T14:03+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261128-114028-hi-social-media-flexing",
@@ -3515,8 +3516,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261212-085923-hi-festive-season-bonus-and-onl",
-      "status": "queued",
-      "created": "2026-12-12T11:18+05:30"
+      "status": "published",
+      "created": "2026-12-12T11:18+05:30",
+      "slot": "2026-12-12 16:30",
+      "ig_media_id": "17926426077448562",
+      "ig_link": "https://www.instagram.com/reel/Dg2K5tRy8No/",
+      "ig_state": "posted",
+      "published_at": "2026-12-12T16:44+05:30"
     },
     {
       "id": "20261212-111939-hi-checking-cricket-stream-prev",
