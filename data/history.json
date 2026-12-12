@@ -420,7 +420,8 @@
       "ig_media_id": "17869491342675541",
       "ig_link": "https://www.instagram.com/reel/DgRkP-wSY5l/",
       "ig_state": "posted",
-      "published_at": "2026-11-28T11:33+05:30"
+      "published_at": "2026-11-28T11:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261128-043520-en-salary-and-payday",
@@ -3483,8 +3484,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261212-050259-hi-phone-payments-and-cashback",
-      "status": "queued",
-      "created": "2026-12-12T07:15+05:30"
+      "status": "published",
+      "created": "2026-12-12T07:15+05:30",
+      "slot": "2026-12-12 13:30",
+      "ig_media_id": "18028166330717972",
+      "ig_link": "https://www.instagram.com/reel/Dg108Y1BE5P/",
+      "ig_state": "posted",
+      "published_at": "2026-12-12T13:32+05:30"
     },
     {
       "id": "20261212-085923-hi-festive-season-bonus-and-onl",
