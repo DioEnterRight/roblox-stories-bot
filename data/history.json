@@ -3543,6 +3543,32 @@
       "tag": "vid-20261212-111939-hi-checking-cricket-stream-prev",
       "status": "queued",
       "created": "2026-12-12T14:20+05:30"
+    },
+    {
+      "id": "20261212-142218-hi-matrimonial-profile",
+      "title": "Startup Style Rishta 💍",
+      "topic": "Matrimonial Profile",
+      "canonical_en": "The CEO describes his matrimonial profile as a prospectus for a high-value cultural merger.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook_line": "main subah paanch baje uthta hoon, kyonki mere entrepreneurial impact ko koi sleep nahi deta.",
+      "duration": 29.44,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261212-142218-hi-matrimonial-profile",
+      "status": "queued",
+      "created": "2026-12-12T16:28+05:30"
     }
   ],
   "missed_slots": [

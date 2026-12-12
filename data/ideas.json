@@ -1017,6 +1017,15 @@
       "language": "hi",
       "video_id": "20261212-111939-hi-checking-cricket-stream-prev",
       "created": "2026-12-12T14:20+05:30"
+    },
+    {
+      "canonical_en": "The CEO describes his matrimonial profile as a prospectus for a high-value cultural merger.",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook": "When looking for a long-term merger, you need a partner with a high appetite for risk.",
+      "twist": "A Rishta Aunty has replied saying 'Larka jobless hai, matches nahi milenge'.",
+      "language": "hi",
+      "video_id": "20261212-142218-hi-matrimonial-profile",
+      "created": "2026-12-12T16:28+05:30"
     }
   ],
   "backlog": [
@@ -1138,6 +1147,74 @@
       },
       "language": "en",
       "added": "2026-12-12T02:33+05:30"
+    },
+    {
+      "canonical_en": "The CEO claims he is managing a complex debt-equity swap, but he is just avoiding his landlord.",
+      "category": "rent day and the landlord uncle",
+      "hook": "Restructuring your debt is a strategic move to ensure long-term liquidity.",
+      "setup": "He explains how he is negotiating a moratorium on fixed costs with a senior real estate stakeholder.",
+      "twist": "He is hiding under his desk while the landlord bangs on the door yelling about three months of rent.",
+      "visual_gag": "The CEO’s box-head peeking out from under a table while a heavy set of keys jingles outside.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-12T16:28+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his failure in competitive exams a strategic avoidance of the saturated government sector.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I didn't fail the system; I chose to bypass a saturated market with zero scalability.",
+      "setup": "He claims his academic records are proprietary data showing he was overqualified for public sector roles.",
+      "twist": "He is looking at an old marksheet where he scored 12/100 in General Knowledge.",
+      "visual_gag": "A dusty 'UPSC Preparation' book being used as a coaster for a cold cup of tea.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-12T16:28+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a broken plastic chair held together by tape a 'modular ergonomic prototype'.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "True innovation is about squeezing maximum utility out of minimal hardware.",
+      "setup": "He showcases his new 'adaptive seating solution' designed for high-pressure decision making.",
+      "twist": "He sits down and the heavily taped chair leg immediately buckles under him.",
+      "visual_gag": "A bright blue plastic chair wrapped in an entire roll of silver duct tape.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 10,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-12T16:28+05:30"
+    },
+    {
+      "canonical_en": "The CEO claims he is managing a high-density urban infrastructure project but is just arguing in the society WhatsApp group.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Conflict resolution at the grassroots level is the hallmark of a true leader.",
+      "setup": "He explains how he is mediating a high-stakes dispute between local stakeholders regarding resource allocation.",
+      "twist": "He is typing a 400-word paragraph in the 'Gokul Dham Society' group about who left their trash in the lobby.",
+      "visual_gag": "The phone screen shows 99+ notifications and a message saying 'Secretary Uncle removed you'.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-12T16:28+05:30"
     }
   ]
 }
