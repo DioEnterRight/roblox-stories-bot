@@ -1044,6 +1044,15 @@
       "language": "en",
       "video_id": "20261212-204439-en-the-zero-latency-ai-startup",
       "created": "2026-12-13T00:50+05:30"
+    },
+    {
+      "canonical_en": "He claims to achieve zero operating expenditure, but his electricity was shut off for non-payment.",
+      "category": "quarterly results",
+      "hook": "We just achieved a zero-dollar operating expenditure for the entire quarter.",
+      "twist": "His power was cut off and he is reading a paper notebook using a tiny birthday candle.",
+      "language": "en",
+      "video_id": "20261213-005202-en-zero-cost-operation",
+      "created": "2026-12-13T05:05+05:30"
     }
   ],
   "backlog": [
@@ -1114,23 +1123,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims to achieve zero operating expenditure, but his electricity was shut off for non-payment.",
-      "category": "quarterly results",
-      "hook": "We just achieved a zero-dollar operating expenditure for the entire quarter.",
-      "setup": "Praises his fiscal discipline for slashing power consumption metrics.",
-      "twist": "His power was cut off and he is reading a paper notebook using a tiny birthday candle.",
-      "visual_gag": "Sitting in pitch darkness wearing his suit, illuminated only by a tiny birthday candle flame.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-12T02:33+05:30"
     },
     {
       "canonical_en": "The CEO claims he is managing a complex debt-equity swap, but he is just avoiding his landlord.",

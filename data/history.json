@@ -3652,6 +3652,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg3b38OtsjR/",
       "ig_state": "posted",
       "published_at": "2026-12-13T04:31+05:30"
+    },
+    {
+      "id": "20261213-005202-en-zero-cost-operation",
+      "title": "Cutting costs like a pro 🕯️",
+      "topic": "zero cost operation",
+      "canonical_en": "He claims to achieve zero operating expenditure, but his electricity was shut off for non-payment.",
+      "language": "en",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "We just achieved a zero-dollar operating expenditure for the entire fiscal quarter.",
+      "duration": 34.99,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#7CFF6B",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261213-005202-en-zero-cost-operation",
+      "status": "queued",
+      "created": "2026-12-13T05:05+05:30"
     }
   ],
   "missed_slots": [
