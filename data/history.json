@@ -614,7 +614,8 @@
       "ig_media_id": "18001192479012820",
       "ig_link": "https://www.instagram.com/reel/DgS1PCSMs3I/",
       "ig_state": "posted",
-      "published_at": "2026-11-28T23:21+05:30"
+      "published_at": "2026-11-28T23:21+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261129-001707-hi-quarterly-results",
@@ -3612,8 +3613,13 @@
       "critic_score": 7.0,
       "studio_score": 4.5,
       "tag": "vid-20261212-163358-en-facility-cost-optimization",
-      "status": "queued",
-      "created": "2026-12-12T20:43+05:30"
+      "status": "published",
+      "created": "2026-12-12T20:43+05:30",
+      "slot": "2026-12-13 01:30",
+      "ig_media_id": "18120301142571014",
+      "ig_link": "https://www.instagram.com/reel/Dg3HYvFhUBv/",
+      "ig_state": "posted",
+      "published_at": "2026-12-13T01:33+05:30"
     },
     {
       "id": "20261212-204439-en-the-zero-latency-ai-startup",
