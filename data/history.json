@@ -3581,6 +3581,33 @@
       "tag": "vid-20261212-142218-hi-matrimonial-profile",
       "status": "queued",
       "created": "2026-12-12T16:28+05:30"
+    },
+    {
+      "id": "20261212-163358-en-facility-cost-optimization",
+      "title": "How to optimize your office costs 📉",
+      "topic": "facility cost optimization",
+      "canonical_en": "He claims to eliminate physical corporate overhead, but he is ducking below his window sil to avoid his landlord outside.",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "In hyper-growth mode, you must learn to eliminate physical overhead overnight.",
+      "duration": 35.71,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#5CE1FF",
+        "locations": [
+          "cafe",
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261212-163358-en-facility-cost-optimization",
+      "status": "queued",
+      "created": "2026-12-12T20:43+05:30"
     }
   ],
   "missed_slots": [

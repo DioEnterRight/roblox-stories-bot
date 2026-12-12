@@ -1026,6 +1026,15 @@
       "language": "hi",
       "video_id": "20261212-142218-hi-matrimonial-profile",
       "created": "2026-12-12T16:28+05:30"
+    },
+    {
+      "canonical_en": "He claims to eliminate physical corporate overhead, but he is ducking below his window sil to avoid his landlord outside.",
+      "category": "rent and the landlord",
+      "hook": "In hyper-growth mode, you learn to eliminate physical overhead overnight.",
+      "twist": "He is ducking beneath his own bedroom window so his landlord walking by doesn't see him.",
+      "language": "en",
+      "video_id": "20261212-163358-en-facility-cost-optimization",
+      "created": "2026-12-12T20:43+05:30"
     }
   ],
   "backlog": [
@@ -1096,23 +1105,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims to eliminate physical corporate overhead, but he is ducking below his window sil to avoid his landlord outside.",
-      "category": "rent and the landlord",
-      "hook": "In hyper-growth mode, you learn to eliminate physical overhead overnight.",
-      "setup": "Claims he optimized facility costs down to zero.",
-      "twist": "He is ducking beneath his own bedroom window so his landlord walking by doesn't see him.",
-      "visual_gag": "Crouching on the floor under the windowsill while an angry landlord knocks on the window pane.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-12T02:33+05:30"
     },
     {
       "canonical_en": "He claims his proprietary generative AI engine renders instant assets, but he is shaking an Etch-a-Sketch clean.",
