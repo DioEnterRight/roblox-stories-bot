@@ -3448,6 +3448,32 @@
       "tag": "vid-20261212-023610-en-wedding-networking",
       "status": "queued",
       "created": "2026-12-12T04:21+05:30"
+    },
+    {
+      "id": "20261212-050259-hi-phone-payments-and-cashback",
+      "title": "100% Growth Milestone 🤑",
+      "topic": "phone payments and cashback offers",
+      "canonical_en": "He claims his transaction ecosystem saw a 100% surge in payout yields, but he just won a 2-rupee cashback card.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki mere portfolio ko sleep mode nahi chahiye.",
+      "duration": 32.68,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261212-050259-hi-phone-payments-and-cashback",
+      "status": "queued",
+      "created": "2026-12-12T07:15+05:30"
     }
   ],
   "missed_slots": [

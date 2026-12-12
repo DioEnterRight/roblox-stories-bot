@@ -990,6 +990,15 @@
       "language": "en",
       "video_id": "20261212-023610-en-wedding-networking",
       "created": "2026-12-12T04:21+05:30"
+    },
+    {
+      "canonical_en": "He claims his transaction ecosystem saw a 100% surge in payout yields, but he just won a 2-rupee cashback card.",
+      "category": "phone payments and cashback offers",
+      "hook": "Our automated payout ecosystem just recorded a massive 100% liquidity return in Q4.",
+      "twist": "He aggressively swipes a digital scratch card to reveal a total reward of exactly two rupees.",
+      "language": "hi",
+      "video_id": "20261212-050259-hi-phone-payments-and-cashback",
+      "created": "2026-12-12T07:15+05:30"
     }
   ],
   "backlog": [
@@ -1060,23 +1069,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He claims his transaction ecosystem saw a 100% surge in payout yields, but he just won a 2-rupee cashback card.",
-      "category": "phone payments and cashback offers",
-      "hook": "Our automated payout ecosystem just recorded a massive 100% liquidity return in Q4.",
-      "setup": "He reviews high-yield digital asset return metrics on his mobile payment dashboard.",
-      "twist": "He aggressively swipes a digital scratch card to reveal a total reward of exactly two rupees.",
-      "visual_gag": "Payment app popup showing 'Congratulations! ₹2 credited to your wallet' with cheap virtual confetti animations.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-10T15:52+05:30"
     },
     {
       "canonical_en": "He claims he distributed executive performance packages, but he bought one discounted pair of socks online during a festive sale.",
