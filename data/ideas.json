@@ -1098,6 +1098,15 @@
       "language": "hi",
       "video_id": "20261213-175836-hi-the-housing-society-whatsapp",
       "created": "2026-12-13T20:51+05:30"
+    },
+    {
+      "canonical_en": "His “Bali retreat” is a balcony with a plastic palm tree",
+      "category": "vacation and leave",
+      "hook": "I’m on a strategic retreat in Bali to calibrate our global expansion roadmap",
+      "twist": "He’s on his Delhi balcony in a Hawaiian shirt holding a cheap plastic palm",
+      "language": "en",
+      "video_id": "20261213-210619-en-strategic-retreat",
+      "created": "2026-12-14T00:46+05:30"
     }
   ],
   "backlog": [
@@ -1168,23 +1177,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His “Bali retreat” is a balcony with a plastic palm tree",
-      "category": "vacation and leave",
-      "hook": "I’m on a strategic retreat in Bali to calibrate our global expansion roadmap",
-      "setup": "Claims an exotic, high‑impact retreat for strategic planning",
-      "twist": "He’s on his Delhi balcony in a Hawaiian shirt holding a cheap plastic palm",
-      "visual_gag": "Balcony view with a plastic palm tree and a cityscape behind",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-13T09:04+05:30"
     },
     {
       "canonical_en": "All his cross‑functional syncs are just him talking to himself on Zoom",
