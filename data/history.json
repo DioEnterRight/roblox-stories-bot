@@ -838,7 +838,8 @@
       "ig_media_id": "18079576808495285",
       "ig_link": "https://www.instagram.com/reel/DgVaNlVBC6f/",
       "ig_state": "posted",
-      "published_at": "2026-11-29T23:23+05:30"
+      "published_at": "2026-11-29T23:23+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261129-194207-hi-morning-routine",
@@ -3868,8 +3869,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261213-210619-en-strategic-retreat",
-      "status": "queued",
-      "created": "2026-12-14T00:46+05:30"
+      "status": "published",
+      "created": "2026-12-14T00:46+05:30",
+      "slot": "2026-12-14 01:30",
+      "ig_media_id": "18133926056477019",
+      "ig_link": "https://www.instagram.com/reel/Dg5sDAPtkxo/",
+      "ig_state": "posted",
+      "published_at": "2026-12-14T01:31+05:30"
     }
   ],
   "missed_slots": [
