@@ -3876,6 +3876,33 @@
       "ig_link": "https://www.instagram.com/reel/Dg5sDAPtkxo/",
       "ig_state": "posted",
       "published_at": "2026-12-14T01:31+05:30"
+    },
+    {
+      "id": "20261214-004744-en-cross-functional-meetings",
+      "title": "How I run efficient 1-on-1 meetings 💼",
+      "topic": "cross-functional meetings",
+      "canonical_en": "All his cross‑functional syncs are just him talking to himself on Zoom",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "My calendar is jam-packed with cross-functional syncs that drive exponential growth.",
+      "duration": 31.81,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261214-004744-en-cross-functional-meetings",
+      "status": "queued",
+      "created": "2026-12-14T04:38+05:30"
     }
   ],
   "missed_slots": [

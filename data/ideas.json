@@ -1107,6 +1107,15 @@
       "language": "en",
       "video_id": "20261213-210619-en-strategic-retreat",
       "created": "2026-12-14T00:46+05:30"
+    },
+    {
+      "canonical_en": "All his cross‑functional syncs are just him talking to himself on Zoom",
+      "category": "meetings",
+      "hook": "My calendar is jam‑packed with cross‑functional syncs that drive exponential growth",
+      "twist": "Every ‘meeting’ is a split‑screen Zoom call with himself, both muted",
+      "language": "en",
+      "video_id": "20261214-004744-en-cross-functional-meetings",
+      "created": "2026-12-14T04:38+05:30"
     }
   ],
   "backlog": [
@@ -1177,23 +1186,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "All his cross‑functional syncs are just him talking to himself on Zoom",
-      "category": "meetings",
-      "hook": "My calendar is jam‑packed with cross‑functional syncs that drive exponential growth",
-      "setup": "Boasts a packed schedule of strategic meetings with various teams",
-      "twist": "Every ‘meeting’ is a split‑screen Zoom call with himself, both muted",
-      "visual_gag": "Laptop screen showing two identical box‑heads labeled “CEO”",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-13T09:04+05:30"
     },
     {
       "canonical_en": "His LinkedIn followers are generic bot names",
