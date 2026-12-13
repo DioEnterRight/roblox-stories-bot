@@ -807,7 +807,8 @@
       "ig_media_id": "18110172050636793",
       "ig_link": "https://www.instagram.com/reel/DgVvIyGBDdM/",
       "ig_state": "posted",
-      "published_at": "2026-11-30T02:25+05:30"
+      "published_at": "2026-11-30T02:25+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261129-175021-hi-team-and-hiring",
@@ -3901,8 +3902,13 @@
       "critic_score": 8.0,
       "studio_score": 5.0,
       "tag": "vid-20261214-004744-en-cross-functional-meetings",
-      "status": "queued",
-      "created": "2026-12-14T04:38+05:30"
+      "status": "published",
+      "created": "2026-12-14T04:38+05:30",
+      "slot": "2026-12-14 04:30",
+      "ig_media_id": "18060305060810727",
+      "ig_link": "https://www.instagram.com/reel/Dg6BnisBRxE/",
+      "ig_state": "posted",
+      "published_at": "2026-12-14T04:40+05:30"
     }
   ],
   "missed_slots": [
