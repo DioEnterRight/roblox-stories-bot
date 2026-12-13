@@ -1080,6 +1080,15 @@
       "language": "hi",
       "video_id": "20261213-112022-hi-competitive-exam-avoidance",
       "created": "2026-12-13T15:02+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a broken plastic chair held together by tape a 'modular ergonomic prototype'.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "True innovation is about squeezing maximum utility out of minimal hardware.",
+      "twist": "He sits down and the heavily taped chair leg immediately buckles under him.",
+      "language": "hi",
+      "video_id": "20261213-150449-hi-startup-humor",
+      "created": "2026-12-13T17:36+05:30"
     }
   ],
   "backlog": [
@@ -1150,23 +1159,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls a broken plastic chair held together by tape a 'modular ergonomic prototype'.",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "True innovation is about squeezing maximum utility out of minimal hardware.",
-      "setup": "He showcases his new 'adaptive seating solution' designed for high-pressure decision making.",
-      "twist": "He sits down and the heavily taped chair leg immediately buckles under him.",
-      "visual_gag": "A bright blue plastic chair wrapped in an entire roll of silver duct tape.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 10,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-12T16:28+05:30"
     },
     {
       "canonical_en": "The CEO claims he is managing a high-density urban infrastructure project but is just arguing in the society WhatsApp group.",
