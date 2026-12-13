@@ -3708,8 +3708,13 @@
       "critic_score": 6.0,
       "studio_score": 4.5,
       "tag": "vid-20261213-051205-en-family-asking-about-the-job",
-      "status": "queued",
-      "created": "2026-12-13T09:04+05:30"
+      "status": "published",
+      "created": "2026-12-13T09:04+05:30",
+      "slot": "2026-12-13 10:30",
+      "ig_media_id": "18118571261146061",
+      "ig_link": "https://www.instagram.com/reel/Dg4FFceBwzS/",
+      "ig_state": "posted",
+      "published_at": "2026-12-13T10:31+05:30"
     }
   ],
   "missed_slots": [
