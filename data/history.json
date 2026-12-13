@@ -679,7 +679,8 @@
       "ig_media_id": "18031523264700133",
       "ig_link": "https://www.instagram.com/reel/DgUJByMhd6D/",
       "ig_state": "posted",
-      "published_at": "2026-11-29T11:33+05:30"
+      "published_at": "2026-11-29T11:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261129-100031-hi-vacation-hustle",
@@ -3739,8 +3740,13 @@
       "critic_score": 8.0,
       "studio_score": 6.5,
       "tag": "vid-20261213-090608-hi-rent-negotiation",
-      "status": "queued",
-      "created": "2026-12-13T11:18+05:30"
+      "status": "published",
+      "created": "2026-12-13T11:18+05:30",
+      "slot": "2026-12-13 13:30",
+      "ig_media_id": "18145023676593950",
+      "ig_link": "https://www.instagram.com/reel/Dg4aTjDBnDm/",
+      "ig_state": "posted",
+      "published_at": "2026-12-13T13:37+05:30"
     }
   ],
   "missed_slots": [
