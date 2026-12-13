@@ -3684,6 +3684,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg3wiPdCEeb/",
       "ig_state": "posted",
       "published_at": "2026-12-13T07:32+05:30"
+    },
+    {
+      "id": "20261213-051205-en-family-asking-about-the-job",
+      "title": "Scaling to 100 Million 📈",
+      "topic": "family asking about the job",
+      "canonical_en": "He scales a tower of cereal boxes when aunt asks about revenue",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "When my aunt asks about the business, I tell her we are scaling to one hundred million.",
+      "duration": 31.98,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261213-051205-en-family-asking-about-the-job",
+      "status": "queued",
+      "created": "2026-12-13T09:04+05:30"
     }
   ],
   "missed_slots": [

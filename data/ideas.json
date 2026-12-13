@@ -1053,6 +1053,15 @@
       "language": "en",
       "video_id": "20261213-005202-en-zero-cost-operation",
       "created": "2026-12-13T05:05+05:30"
+    },
+    {
+      "canonical_en": "He scales a tower of cereal boxes when aunt asks about revenue",
+      "category": "family asking about the job",
+      "hook": "When my aunt asks how the business is doing, I tell her we’re scaling to a hundred million",
+      "twist": "He’s literally stacking cereal boxes to reach the ceiling",
+      "language": "en",
+      "video_id": "20261213-051205-en-family-asking-about-the-job",
+      "created": "2026-12-13T09:04+05:30"
     }
   ],
   "backlog": [
@@ -1191,6 +1200,91 @@
       },
       "language": "hi",
       "added": "2026-12-12T16:28+05:30"
+    },
+    {
+      "canonical_en": "His “Bali retreat” is a balcony with a plastic palm tree",
+      "category": "vacation and leave",
+      "hook": "I’m on a strategic retreat in Bali to calibrate our global expansion roadmap",
+      "setup": "Claims an exotic, high‑impact retreat for strategic planning",
+      "twist": "He’s on his Delhi balcony in a Hawaiian shirt holding a cheap plastic palm",
+      "visual_gag": "Balcony view with a plastic palm tree and a cityscape behind",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-13T09:04+05:30"
+    },
+    {
+      "canonical_en": "All his cross‑functional syncs are just him talking to himself on Zoom",
+      "category": "meetings",
+      "hook": "My calendar is jam‑packed with cross‑functional syncs that drive exponential growth",
+      "setup": "Boasts a packed schedule of strategic meetings with various teams",
+      "twist": "Every ‘meeting’ is a split‑screen Zoom call with himself, both muted",
+      "visual_gag": "Laptop screen showing two identical box‑heads labeled “CEO”",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-13T09:04+05:30"
+    },
+    {
+      "canonical_en": "His LinkedIn followers are generic bot names",
+      "category": "social media flexing",
+      "hook": "My LinkedIn follower count just hit 10k, proof that the market trusts my brand",
+      "setup": "Brags about a massive, engaged follower base",
+      "twist": "All 10k followers are bots named “John Doe”",
+      "visual_gag": "Phone screen showing a follower list of identical generic names",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-13T09:04+05:30"
+    },
+    {
+      "canonical_en": "He meditates on pizza to align his vision with the market",
+      "category": "morning routine",
+      "hook": "I start every day with a 4‑am power meditation that aligns my vision with the market",
+      "setup": "Claims a high‑performance meditation that syncs his mind with market trends",
+      "twist": "He’s actually meditating on a couch with a half‑eaten pizza",
+      "visual_gag": "Pizza box with the word \"Vision\" written on it",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 8,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-13T09:04+05:30"
+    },
+    {
+      "canonical_en": "His fintech app launch is just a dressed‑up calculator",
+      "category": "product launch",
+      "hook": "We just launched the beta of our AI‑driven fintech app that will redefine payments",
+      "setup": "Announces a groundbreaking AI fintech product",
+      "twist": "The ‘app’ is a screenshot of his phone’s calculator with fancy fonts",
+      "visual_gag": "Phone displaying a calculator screen with “FinTech AI” overlay",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-13T09:04+05:30"
     }
   ]
 }
