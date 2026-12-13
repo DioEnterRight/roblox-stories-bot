@@ -3715,6 +3715,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg4FFceBwzS/",
       "ig_state": "posted",
       "published_at": "2026-12-13T10:31+05:30"
+    },
+    {
+      "id": "20261213-090608-hi-rent-negotiation",
+      "title": "Debt Swap vs Rent Day 🚪",
+      "topic": "rent negotiation",
+      "canonical_en": "The CEO claims he is managing a complex debt-equity swap, but he is just avoiding his landlord.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "rent day and the landlord uncle",
+      "hook_line": "subah ke paanch baje uthta hoon, kyunki debt-equity swap mera primary focus hai.",
+      "duration": 30.34,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261213-090608-hi-rent-negotiation",
+      "status": "queued",
+      "created": "2026-12-13T11:18+05:30"
     }
   ],
   "missed_slots": [

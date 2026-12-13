@@ -1062,6 +1062,15 @@
       "language": "en",
       "video_id": "20261213-051205-en-family-asking-about-the-job",
       "created": "2026-12-13T09:04+05:30"
+    },
+    {
+      "canonical_en": "The CEO claims he is managing a complex debt-equity swap, but he is just avoiding his landlord.",
+      "category": "rent day and the landlord uncle",
+      "hook": "Restructuring your debt is a strategic move to ensure long-term liquidity.",
+      "twist": "He is hiding under his desk while the landlord bangs on the door yelling about three months of rent.",
+      "language": "hi",
+      "video_id": "20261213-090608-hi-rent-negotiation",
+      "created": "2026-12-13T11:18+05:30"
     }
   ],
   "backlog": [
@@ -1132,23 +1141,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO claims he is managing a complex debt-equity swap, but he is just avoiding his landlord.",
-      "category": "rent day and the landlord uncle",
-      "hook": "Restructuring your debt is a strategic move to ensure long-term liquidity.",
-      "setup": "He explains how he is negotiating a moratorium on fixed costs with a senior real estate stakeholder.",
-      "twist": "He is hiding under his desk while the landlord bangs on the door yelling about three months of rent.",
-      "visual_gag": "The CEO’s box-head peeking out from under a table while a heavy set of keys jingles outside.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-12T16:28+05:30"
     },
     {
       "canonical_en": "The CEO calls his failure in competitive exams a strategic avoidance of the saturated government sector.",
