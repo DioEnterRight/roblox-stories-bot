@@ -1089,6 +1089,15 @@
       "language": "hi",
       "video_id": "20261213-150449-hi-startup-humor",
       "created": "2026-12-13T17:36+05:30"
+    },
+    {
+      "canonical_en": "The CEO claims he is managing a high-density urban infrastructure project but is just arguing in the society WhatsApp group.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Conflict resolution at the grassroots level is the hallmark of a true leader.",
+      "twist": "He is typing a 400-word paragraph in the 'Gokul Dham Society' group about who left their trash in the lobby.",
+      "language": "hi",
+      "video_id": "20261213-175836-hi-the-housing-society-whatsapp",
+      "created": "2026-12-13T20:51+05:30"
     }
   ],
   "backlog": [
@@ -1159,23 +1168,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO claims he is managing a high-density urban infrastructure project but is just arguing in the society WhatsApp group.",
-      "category": "the housing society WhatsApp group",
-      "hook": "Conflict resolution at the grassroots level is the hallmark of a true leader.",
-      "setup": "He explains how he is mediating a high-stakes dispute between local stakeholders regarding resource allocation.",
-      "twist": "He is typing a 400-word paragraph in the 'Gokul Dham Society' group about who left their trash in the lobby.",
-      "visual_gag": "The phone screen shows 99+ notifications and a message saying 'Secretary Uncle removed you'.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-12T16:28+05:30"
     },
     {
       "canonical_en": "His “Bali retreat” is a balcony with a plastic palm tree",

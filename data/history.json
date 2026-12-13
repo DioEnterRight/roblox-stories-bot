@@ -3812,6 +3812,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg5EUN3Bzw-/",
       "ig_state": "posted",
       "published_at": "2026-12-13T19:44+05:30"
+    },
+    {
+      "id": "20261213-175836-hi-the-housing-society-whatsapp",
+      "title": "CEO की स्टीथ मोड स्ट्रैटेजी 🤫",
+      "topic": "the housing society WhatsApp group",
+      "canonical_en": "The CEO claims he is managing a high-density urban infrastructure project but is just arguing in the society WhatsApp group.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "main subah panch baje uthta hun kyunki mere empire ko coffee nahi chahiye",
+      "duration": 30.02,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261213-175836-hi-the-housing-society-whatsapp",
+      "status": "queued",
+      "created": "2026-12-13T20:51+05:30"
     }
   ],
   "missed_slots": [
