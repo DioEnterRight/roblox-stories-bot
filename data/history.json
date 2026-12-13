@@ -3747,6 +3747,33 @@
       "ig_link": "https://www.instagram.com/reel/Dg4aTjDBnDm/",
       "ig_state": "posted",
       "published_at": "2026-12-13T13:37+05:30"
+    },
+    {
+      "id": "20261213-112022-hi-competitive-exam-avoidance",
+      "title": "Strategic Exam Avoidance 🤷‍♂️",
+      "topic": "competitive exam avoidance",
+      "canonical_en": "The CEO calls his failure in competitive exams a strategic avoidance of the saturated government sector.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "main system mein fail nahi hua, maine saturated market ko bypass karne ka chunav kiya.",
+      "duration": 31.91,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261213-112022-hi-competitive-exam-avoidance",
+      "status": "queued",
+      "created": "2026-12-13T15:02+05:30"
     }
   ],
   "missed_slots": [

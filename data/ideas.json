@@ -1071,6 +1071,15 @@
       "language": "hi",
       "video_id": "20261213-090608-hi-rent-negotiation",
       "created": "2026-12-13T11:18+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his failure in competitive exams a strategic avoidance of the saturated government sector.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I didn't fail the system; I chose to bypass a saturated market with zero scalability.",
+      "twist": "He is looking at an old marksheet where he scored 12/100 in General Knowledge.",
+      "language": "hi",
+      "video_id": "20261213-112022-hi-competitive-exam-avoidance",
+      "created": "2026-12-13T15:02+05:30"
     }
   ],
   "backlog": [
@@ -1141,23 +1150,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls his failure in competitive exams a strategic avoidance of the saturated government sector.",
-      "category": "relatives asking why he never cleared the competitive exam",
-      "hook": "I didn't fail the system; I chose to bypass a saturated market with zero scalability.",
-      "setup": "He claims his academic records are proprietary data showing he was overqualified for public sector roles.",
-      "twist": "He is looking at an old marksheet where he scored 12/100 in General Knowledge.",
-      "visual_gag": "A dusty 'UPSC Preparation' book being used as a coaster for a cold cup of tea.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-12T16:28+05:30"
     },
     {
       "canonical_en": "The CEO calls a broken plastic chair held together by tape a 'modular ergonomic prototype'.",
