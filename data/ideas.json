@@ -1116,6 +1116,15 @@
       "language": "en",
       "video_id": "20261214-004744-en-cross-functional-meetings",
       "created": "2026-12-14T04:38+05:30"
+    },
+    {
+      "canonical_en": "His LinkedIn followers are generic bot names",
+      "category": "social media flexing",
+      "hook": "My LinkedIn follower count just hit 10k, proof that the market trusts my brand",
+      "twist": "All 10k followers are bots named “John Doe”",
+      "language": "en",
+      "video_id": "20261214-044245-en-linkedin-bot-followers",
+      "created": "2026-12-14T06:41+05:30"
     }
   ],
   "backlog": [
@@ -1186,23 +1195,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His LinkedIn followers are generic bot names",
-      "category": "social media flexing",
-      "hook": "My LinkedIn follower count just hit 10k, proof that the market trusts my brand",
-      "setup": "Brags about a massive, engaged follower base",
-      "twist": "All 10k followers are bots named “John Doe”",
-      "visual_gag": "Phone screen showing a follower list of identical generic names",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-13T09:04+05:30"
     },
     {
       "canonical_en": "He meditates on pizza to align his vision with the market",

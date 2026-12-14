@@ -3909,6 +3909,33 @@
       "ig_link": "https://www.instagram.com/reel/Dg6BnisBRxE/",
       "ig_state": "posted",
       "published_at": "2026-12-14T04:40+05:30"
+    },
+    {
+      "id": "20261214-044245-en-linkedin-bot-followers",
+      "title": "The secret to ten thousand followers 📈",
+      "topic": "LinkedIn Bot Followers",
+      "canonical_en": "His LinkedIn followers are generic bot names",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "My LinkedIn follower count just hit ten thousand, proof that the market trusts my brand.",
+      "duration": 28.35,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261214-044245-en-linkedin-bot-followers",
+      "status": "queued",
+      "created": "2026-12-14T06:41+05:30"
     }
   ],
   "missed_slots": [
