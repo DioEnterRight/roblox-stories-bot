@@ -1134,6 +1134,15 @@
       "language": "en",
       "video_id": "20261214-064332-en-morning-routine",
       "created": "2026-12-14T09:04+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls fixing the TV remote for his mom providing technical consultancy to the legacy infrastructure department.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "As a leader, you're never too big to handle critical infrastructure failures.",
+      "twist": "His mom is yelling from the other room because the TV remote buttons are stuck with chai stains.",
+      "language": "hi",
+      "video_id": "20261214-090547-hi-technical-consultancy-for-mo",
+      "created": "2026-12-14T12:45+05:30"
     }
   ],
   "backlog": [
@@ -1221,6 +1230,91 @@
       },
       "language": "en",
       "added": "2026-12-13T09:04+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls finding a 50-rupee note in an old pair of jeans a discovery of dormant liquid assets during a portfolio rebalance.",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Portfolio rebalancing often reveals hidden pockets of liquidity.",
+      "setup": "Claims his quarterly audit has successfully uncovered dormant capital reserves.",
+      "twist": "He found a crumpled, washed-out 50-rupee note in the pocket of his jeans from last winter.",
+      "visual_gag": "Him smoothing out a very wrinkled, wet-looking currency note on his desk.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-14T12:45+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls bargaining for one single banana a test of price elasticity for essential commodities.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "In a volatile market, you have to test the price elasticity of every asset.",
+      "setup": "Claims he is negotiating a high-volume procurement deal with a primary vendor.",
+      "twist": "He is arguing with a fruit seller to get one single banana for 4 rupees instead of 5.",
+      "visual_gag": "Him intensely staring at a single banana while the vendor looks bored out of his mind.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-14T12:45+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls searching for his birth certificate an audit of founding documents to check eligibility for a government contract.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "Due diligence is the backbone of any successful acquisition.",
+      "setup": "Claims he is auditing the company's founding documents to re-verify long-term eligibility.",
+      "twist": "He is desperately digging through a dusty cupboard for his birth certificate to see if he's crossed the age limit for the UPSC exam.",
+      "visual_gag": "Him pulling a yellowed, crumbling paper out of an old 'Class 10' file.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-14T12:45+05:30"
+    },
+    {
+      "canonical_en": "The CEO claims he ignores competitor vanity metrics while his mom reads out Sharma ji's son's LinkedIn promotion.",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "I don't let external vanity metrics dictate my internal growth strategy.",
+      "setup": "Claims he is filtering out market noise to stay focused on his own roadmap.",
+      "twist": "His mom is loudly reading a WhatsApp message about Sharma ji's son getting a 30% hike and a 'Senior Manager' title.",
+      "visual_gag": "A phone screen showing a 'Family Group' with a photo of a guy in a corporate office.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-14T12:45+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a matchmaker aunty a high-level executive headhunter for a strategic placement.",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook": "We've engaged a premier executive search firm for a high-level placement.",
+      "setup": "Claims he is vetting candidates for a long-term strategic partnership.",
+      "twist": "He is on the phone with 'Shanti Aunty,' trying to explain why his 'startup CEO' status should be on his matrimonial biodata.",
+      "visual_gag": "A WhatsApp contact named 'Shanti Rishta Aunty' sending a 'Biodata.pdf' file.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 9,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-14T12:45+05:30"
     }
   ]
 }
