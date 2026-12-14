@@ -1170,6 +1170,15 @@
       "language": "hi",
       "video_id": "20261214-182522-hi-upsc-age-limit-audit",
       "created": "2026-12-14T20:56+05:30"
+    },
+    {
+      "canonical_en": "His fintech app launch is just a dressed‑up calculator",
+      "category": "product launch",
+      "hook": "We just launched the beta of our AI‑driven fintech app that will redefine payments",
+      "twist": "The ‘app’ is a screenshot of his phone’s calculator with fancy fonts",
+      "language": "en",
+      "video_id": "20261214-205841-en-product-launch",
+      "created": "2026-12-14T23:48+05:30"
     }
   ],
   "backlog": [
@@ -1240,23 +1249,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His fintech app launch is just a dressed‑up calculator",
-      "category": "product launch",
-      "hook": "We just launched the beta of our AI‑driven fintech app that will redefine payments",
-      "setup": "Announces a groundbreaking AI fintech product",
-      "twist": "The ‘app’ is a screenshot of his phone’s calculator with fancy fonts",
-      "visual_gag": "Phone displaying a calculator screen with “FinTech AI” overlay",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-13T09:04+05:30"
     },
     {
       "canonical_en": "The CEO claims he ignores competitor vanity metrics while his mom reads out Sharma ji's son's LinkedIn promotion.",

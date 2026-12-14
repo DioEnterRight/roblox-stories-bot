@@ -4101,6 +4101,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg78SmByrpf/",
       "ig_state": "posted",
       "published_at": "2026-12-14T22:32+05:30"
+    },
+    {
+      "id": "20261214-205841-en-product-launch",
+      "title": "FinTech AI beta is just a calculator 📱",
+      "topic": "product launch",
+      "canonical_en": "His fintech app launch is just a dressed‑up calculator",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "I wake up at 5 am to launch the AIfintech that will replace banks.",
+      "duration": 29.38,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261214-205841-en-product-launch",
+      "status": "queued",
+      "created": "2026-12-14T23:48+05:30"
     }
   ],
   "missed_slots": [
