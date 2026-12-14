@@ -969,7 +969,8 @@
       "ig_media_id": "18117672091861534",
       "ig_link": "https://www.instagram.com/reel/DgWsqY6hpBW/",
       "ig_state": "posted",
-      "published_at": "2026-11-30T11:23+05:30"
+      "published_at": "2026-11-30T11:23+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261130-095212-hi-vacation-hustle",
@@ -3997,8 +3998,13 @@
       "critic_score": 5.0,
       "studio_score": 5.0,
       "tag": "vid-20261214-090547-hi-technical-consultancy-for-mo",
-      "status": "queued",
-      "created": "2026-12-14T12:45+05:30"
+      "status": "published",
+      "created": "2026-12-14T12:45+05:30",
+      "slot": "2026-12-14 13:30",
+      "ig_media_id": "18119991464024525",
+      "ig_link": "https://www.instagram.com/reel/Dg6-i35JiJ1/",
+      "ig_state": "posted",
+      "published_at": "2026-12-14T13:32+05:30"
     }
   ],
   "missed_slots": [
