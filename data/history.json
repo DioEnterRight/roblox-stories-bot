@@ -4160,6 +4160,32 @@
       "tag": "vid-20261215-003128-en-meetings",
       "status": "queued",
       "created": "2026-12-15T02:37+05:30"
+    },
+    {
+      "id": "20261215-024146-en-fundraising",
+      "title": "Seed Round Surprise 🥤",
+      "topic": "Fundraising",
+      "canonical_en": "He says he closed a $2 million seed round, but the ‘VC’ was a vending machine that gave him a snack.",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "Just closed a two million dollar seed round from a toptier VC.",
+      "duration": 22.14,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261215-024146-en-fundraising",
+      "status": "queued",
+      "created": "2026-12-15T04:16+05:30"
     }
   ],
   "missed_slots": [
