@@ -4133,6 +4133,33 @@
       "ig_link": "https://www.instagram.com/reel/Dg8REL8y7XD/",
       "ig_state": "posted",
       "published_at": "2026-12-15T01:33+05:30"
+    },
+    {
+      "id": "20261215-003128-en-meetings",
+      "title": "Mirror Stand‑up: CEO’s Daily Sync 🤝",
+      "topic": "Meetings",
+      "canonical_en": "He runs a massive daily stand‑up that’s really just him talking to his own reflection on Zoom.",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "I run daily standups with a fiftyperson global squad.",
+      "duration": 31.51,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261215-003128-en-meetings",
+      "status": "queued",
+      "created": "2026-12-15T02:37+05:30"
     }
   ],
   "missed_slots": [

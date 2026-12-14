@@ -1179,6 +1179,15 @@
       "language": "en",
       "video_id": "20261214-205841-en-product-launch",
       "created": "2026-12-14T23:48+05:30"
+    },
+    {
+      "canonical_en": "He runs a massive daily stand‑up that’s really just him talking to his own reflection on Zoom.",
+      "category": "meetings",
+      "hook": "I run daily stand‑ups with a 50‑person global squad.",
+      "twist": "only his reflection in a Zoom grid",
+      "language": "en",
+      "video_id": "20261215-003128-en-meetings",
+      "created": "2026-12-15T02:37+05:30"
     }
   ],
   "backlog": [
@@ -1283,6 +1292,91 @@
       },
       "language": "hi",
       "added": "2026-12-14T12:45+05:30"
+    },
+    {
+      "canonical_en": "He says he closed a $2 million seed round, but the ‘VC’ was a vending machine that gave him a snack.",
+      "category": "investors and funding",
+      "hook": "Just closed a $2 million seed round from a top‑tier VC.",
+      "setup": "claims big seed round",
+      "twist": "VC is a vending machine dispensing a soda",
+      "visual_gag": "him holding a soda can with a printed VC logo",
+      "scores": {
+        "funny": 7,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-15T02:37+05:30"
+    },
+    {
+      "canonical_en": "He boasts a 10‑story tech hub, yet his “HQ” is a tiny kitchen counter with a cardboard sign.",
+      "category": "the office",
+      "hook": "Our HQ is a 10‑story tech hub with open‑air workspaces.",
+      "setup": "claims impressive headquarters",
+      "twist": "actually a cramped kitchen desk",
+      "visual_gag": "tiny kitchen counter with laptop and a handmade \"HQ\" sign",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-15T02:37+05:30"
+    },
+    {
+      "canonical_en": "His hiring funnel is so deep he’s interviewing his houseplant for a senior engineer role.",
+      "category": "team and hiring",
+      "hook": "Our hiring funnel is so deep we’re onboarding talent from Mars.",
+      "setup": "claims huge hiring pipeline",
+      "twist": "interviewing a potted plant",
+      "visual_gag": "CEO holding a houseplant while pointing at a laptop screen",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-15T02:37+05:30"
+    },
+    {
+      "canonical_en": "He announces a six‑figure bonus, which turns out to be a free coffee voucher.",
+      "category": "salary and payday",
+      "hook": "I just received my bonus check for a six‑figure performance.",
+      "setup": "claims huge bonus check",
+      "twist": "the check is a coffee shop coupon",
+      "visual_gag": "large‑print coffee voucher with exaggerated numbers",
+      "scores": {
+        "funny": 6,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-15T02:37+05:30"
+    },
+    {
+      "canonical_en": "His LinkedIn post supposedly got 10k shares, but they’re literal wooden game pieces stacked on his desk.",
+      "category": "social media flexing",
+      "hook": "My LinkedIn post just hit 10k organic shares, algorithm loves me.",
+      "setup": "claims viral LinkedIn post",
+      "twist": "shares are board‑game pieces",
+      "visual_gag": "stack of wooden “share” tokens labeled 10k",
+      "scores": {
+        "funny": 6,
+        "relatable": 5,
+        "originality": 5,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-15T02:37+05:30"
     }
   ]
 }
