@@ -1035,7 +1035,8 @@
       "ig_media_id": "18085917626567888",
       "ig_link": "https://www.instagram.com/reel/DgXswdIhtje/",
       "ig_state": "posted",
-      "published_at": "2026-11-30T20:43+05:30"
+      "published_at": "2026-11-30T20:43+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261130-180736-en-startup-buzzwords",
@@ -4093,8 +4094,13 @@
       "critic_score": 4.0,
       "studio_score": 4.5,
       "tag": "vid-20261214-182522-hi-upsc-age-limit-audit",
-      "status": "queued",
-      "created": "2026-12-14T20:56+05:30"
+      "status": "published",
+      "created": "2026-12-14T20:56+05:30",
+      "slot": "2026-12-14 22:30",
+      "ig_media_id": "18513808369101583",
+      "ig_link": "https://www.instagram.com/reel/Dg78SmByrpf/",
+      "ig_state": "posted",
+      "published_at": "2026-12-14T22:32+05:30"
     }
   ],
   "missed_slots": [
