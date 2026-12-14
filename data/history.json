@@ -872,7 +872,8 @@
       "ig_media_id": "18110938160201329",
       "ig_link": "https://www.instagram.com/reel/DgWDXGLMamT/",
       "ig_state": "posted",
-      "published_at": "2026-11-30T05:22+05:30"
+      "published_at": "2026-11-30T05:22+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261130-022850-en-productivity-hacks",
@@ -3934,8 +3935,13 @@
       "critic_score": 8.0,
       "studio_score": 5.5,
       "tag": "vid-20261214-044245-en-linkedin-bot-followers",
-      "status": "queued",
-      "created": "2026-12-14T06:41+05:30"
+      "status": "published",
+      "created": "2026-12-14T06:41+05:30",
+      "slot": "2026-12-14 07:30",
+      "ig_media_id": "17893887012475310",
+      "ig_link": "https://www.instagram.com/reel/Dg6VQAshGXL/",
+      "ig_state": "posted",
+      "published_at": "2026-12-14T07:31+05:30"
     }
   ],
   "missed_slots": [
