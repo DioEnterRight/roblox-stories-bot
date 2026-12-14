@@ -1143,6 +1143,15 @@
       "language": "hi",
       "video_id": "20261214-090547-hi-technical-consultancy-for-mo",
       "created": "2026-12-14T12:45+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls finding a 50-rupee note in an old pair of jeans a discovery of dormant liquid assets during a portfolio rebalance.",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Portfolio rebalancing often reveals hidden pockets of liquidity.",
+      "twist": "He found a crumpled, washed-out 50-rupee note in the pocket of his jeans from last winter.",
+      "language": "hi",
+      "video_id": "20261214-124645-hi-finding-money-in-old-clothes",
+      "created": "2026-12-14T15:22+05:30"
     }
   ],
   "backlog": [
@@ -1230,23 +1239,6 @@
       },
       "language": "en",
       "added": "2026-12-13T09:04+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls finding a 50-rupee note in an old pair of jeans a discovery of dormant liquid assets during a portfolio rebalance.",
-      "category": "salary day and monthly loan instalments",
-      "hook": "Portfolio rebalancing often reveals hidden pockets of liquidity.",
-      "setup": "Claims his quarterly audit has successfully uncovered dormant capital reserves.",
-      "twist": "He found a crumpled, washed-out 50-rupee note in the pocket of his jeans from last winter.",
-      "visual_gag": "Him smoothing out a very wrinkled, wet-looking currency note on his desk.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-14T12:45+05:30"
     },
     {
       "canonical_en": "The CEO calls bargaining for one single banana a test of price elasticity for essential commodities.",

@@ -4005,6 +4005,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg6-i35JiJ1/",
       "ig_state": "posted",
       "published_at": "2026-12-14T13:32+05:30"
+    },
+    {
+      "id": "20261214-124645-hi-finding-money-in-old-clothes",
+      "title": "CEO finds hidden funding 💸",
+      "topic": "Finding money in old clothes",
+      "canonical_en": "The CEO calls finding a 50-rupee note in an old pair of jeans a discovery of dormant liquid assets during a portfolio rebalance.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "portfolio rebalancing long-term growth ke liye bahut zaroori hai.",
+      "duration": 29.18,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261214-124645-hi-finding-money-in-old-clothes",
+      "status": "queued",
+      "created": "2026-12-14T15:22+05:30"
     }
   ],
   "missed_slots": [
