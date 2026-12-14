@@ -1002,7 +1002,8 @@
       "ig_media_id": "18234172711326490",
       "ig_link": "https://www.instagram.com/reel/DgXXthnv2zG/",
       "ig_state": "posted",
-      "published_at": "2026-11-30T17:39+05:30"
+      "published_at": "2026-11-30T17:39+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261130-160430-en-startup-buzzwords",
@@ -4061,8 +4062,13 @@
       "critic_score": 2.0,
       "studio_score": 4.5,
       "tag": "vid-20261214-155850-hi-strategic-bargaining",
-      "status": "queued",
-      "created": "2026-12-14T18:23+05:30"
+      "status": "published",
+      "created": "2026-12-14T18:23+05:30",
+      "slot": "2026-12-14 19:30",
+      "ig_media_id": "18668627269005398",
+      "ig_link": "https://www.instagram.com/reel/Dg7nxi2Au8K/",
+      "ig_state": "posted",
+      "published_at": "2026-12-14T19:32+05:30"
     }
   ],
   "missed_slots": [
