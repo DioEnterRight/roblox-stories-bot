@@ -3942,6 +3942,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg6VQAshGXL/",
       "ig_state": "posted",
       "published_at": "2026-12-14T07:31+05:30"
+    },
+    {
+      "id": "20261214-064332-en-morning-routine",
+      "title": "Meditating on Pizza to Sync with the Market 🍕",
+      "topic": "Morning Routine",
+      "canonical_en": "He meditates on pizza to align his vision with the market",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I start every day with a 4am power meditation that aligns my vision with the market.",
+      "duration": 33.39,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261214-064332-en-morning-routine",
+      "status": "queued",
+      "created": "2026-12-14T09:04+05:30"
     }
   ],
   "missed_slots": [

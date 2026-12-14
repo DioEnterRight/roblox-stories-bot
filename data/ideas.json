@@ -1125,6 +1125,15 @@
       "language": "en",
       "video_id": "20261214-044245-en-linkedin-bot-followers",
       "created": "2026-12-14T06:41+05:30"
+    },
+    {
+      "canonical_en": "He meditates on pizza to align his vision with the market",
+      "category": "morning routine",
+      "hook": "I start every day with a 4‑am power meditation that aligns my vision with the market",
+      "twist": "He’s actually meditating on a couch with a half‑eaten pizza",
+      "language": "en",
+      "video_id": "20261214-064332-en-morning-routine",
+      "created": "2026-12-14T09:04+05:30"
     }
   ],
   "backlog": [
@@ -1195,23 +1204,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He meditates on pizza to align his vision with the market",
-      "category": "morning routine",
-      "hook": "I start every day with a 4‑am power meditation that aligns my vision with the market",
-      "setup": "Claims a high‑performance meditation that syncs his mind with market trends",
-      "twist": "He’s actually meditating on a couch with a half‑eaten pizza",
-      "visual_gag": "Pizza box with the word \"Vision\" written on it",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 8,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-13T09:04+05:30"
     },
     {
       "canonical_en": "His fintech app launch is just a dressed‑up calculator",
