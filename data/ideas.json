@@ -1161,6 +1161,15 @@
       "language": "hi",
       "video_id": "20261214-155850-hi-strategic-bargaining",
       "created": "2026-12-14T18:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls searching for his birth certificate an audit of founding documents to check eligibility for a government contract.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "Due diligence is the backbone of any successful acquisition.",
+      "twist": "He is desperately digging through a dusty cupboard for his birth certificate to see if he's crossed the age limit for the UPSC exam.",
+      "language": "hi",
+      "video_id": "20261214-182522-hi-upsc-age-limit-audit",
+      "created": "2026-12-14T20:56+05:30"
     }
   ],
   "backlog": [
@@ -1248,23 +1257,6 @@
       },
       "language": "en",
       "added": "2026-12-13T09:04+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls searching for his birth certificate an audit of founding documents to check eligibility for a government contract.",
-      "category": "relatives asking why he never cleared the competitive exam",
-      "hook": "Due diligence is the backbone of any successful acquisition.",
-      "setup": "Claims he is auditing the company's founding documents to re-verify long-term eligibility.",
-      "twist": "He is desperately digging through a dusty cupboard for his birth certificate to see if he's crossed the age limit for the UPSC exam.",
-      "visual_gag": "Him pulling a yellowed, crumbling paper out of an old 'Class 10' file.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-14T12:45+05:30"
     },
     {
       "canonical_en": "The CEO claims he ignores competitor vanity metrics while his mom reads out Sharma ji's son's LinkedIn promotion.",

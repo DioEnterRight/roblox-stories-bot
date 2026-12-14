@@ -4069,6 +4069,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg7nxi2Au8K/",
       "ig_state": "posted",
       "published_at": "2026-12-14T19:32+05:30"
+    },
+    {
+      "id": "20261214-182522-hi-upsc-age-limit-audit",
+      "title": "Government Contract Strategy 📑",
+      "topic": "UPSC age limit audit",
+      "canonical_en": "The CEO calls searching for his birth certificate an audit of founding documents to check eligibility for a government contract.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "saphal acquisition ki neev due diligence par tiki hoti hai.",
+      "duration": 33.17,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FF9D2E",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261214-182522-hi-upsc-age-limit-audit",
+      "status": "queued",
+      "created": "2026-12-14T20:56+05:30"
     }
   ],
   "missed_slots": [
