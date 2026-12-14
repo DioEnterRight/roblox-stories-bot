@@ -4037,6 +4037,32 @@
       "ig_link": "https://www.instagram.com/reel/Dg7TLzUtw2N/",
       "ig_state": "posted",
       "published_at": "2026-12-14T16:32+05:30"
+    },
+    {
+      "id": "20261214-155850-hi-strategic-bargaining",
+      "title": "Mastering Price Elasticity 🍌",
+      "topic": "Strategic Bargaining",
+      "canonical_en": "The CEO calls bargaining for one single banana a test of price elasticity for essential commodities.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "market volatile ho toh asset ki price elasticity check karna zaroori hai",
+      "duration": 31.87,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 2.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261214-155850-hi-strategic-bargaining",
+      "status": "queued",
+      "created": "2026-12-14T18:23+05:30"
     }
   ],
   "missed_slots": [

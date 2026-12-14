@@ -1152,6 +1152,15 @@
       "language": "hi",
       "video_id": "20261214-124645-hi-finding-money-in-old-clothes",
       "created": "2026-12-14T15:22+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls bargaining for one single banana a test of price elasticity for essential commodities.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "In a volatile market, you have to test the price elasticity of every asset.",
+      "twist": "He is arguing with a fruit seller to get one single banana for 4 rupees instead of 5.",
+      "language": "hi",
+      "video_id": "20261214-155850-hi-strategic-bargaining",
+      "created": "2026-12-14T18:23+05:30"
     }
   ],
   "backlog": [
@@ -1239,23 +1248,6 @@
       },
       "language": "en",
       "added": "2026-12-13T09:04+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls bargaining for one single banana a test of price elasticity for essential commodities.",
-      "category": "bargaining with an auto driver on the street",
-      "hook": "In a volatile market, you have to test the price elasticity of every asset.",
-      "setup": "Claims he is negotiating a high-volume procurement deal with a primary vendor.",
-      "twist": "He is arguing with a fruit seller to get one single banana for 4 rupees instead of 5.",
-      "visual_gag": "Him intensely staring at a single banana while the vendor looks bored out of his mind.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-14T12:45+05:30"
     },
     {
       "canonical_en": "The CEO calls searching for his birth certificate an audit of founding documents to check eligibility for a government contract.",
