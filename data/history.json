@@ -4385,8 +4385,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261215-180707-en-senior-engineer-hiring",
-      "status": "queued",
-      "created": "2026-12-15T20:11+05:30"
+      "status": "published",
+      "created": "2026-12-15T20:11+05:30",
+      "slot": "2026-12-16 01:30",
+      "ig_media_id": "18665159125023829",
+      "ig_link": "https://www.instagram.com/reel/Dg-2HprOdFd/",
+      "ig_state": "posted",
+      "published_at": "2026-12-16T01:35+05:30"
     },
     {
       "id": "20261215-201347-en-salary-and-payday",
