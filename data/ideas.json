@@ -1251,6 +1251,15 @@
       "language": "en",
       "video_id": "20261215-180707-en-senior-engineer-hiring",
       "created": "2026-12-15T20:11+05:30"
+    },
+    {
+      "canonical_en": "He announces a six‑figure bonus, which turns out to be a free coffee voucher.",
+      "category": "salary and payday",
+      "hook": "I just received my bonus check for a six‑figure performance.",
+      "twist": "the check is a coffee shop coupon",
+      "language": "en",
+      "video_id": "20261215-201347-en-salary-and-payday",
+      "created": "2026-12-15T22:14+05:30"
     }
   ],
   "backlog": [
@@ -1321,23 +1330,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He announces a six‑figure bonus, which turns out to be a free coffee voucher.",
-      "category": "salary and payday",
-      "hook": "I just received my bonus check for a six‑figure performance.",
-      "setup": "claims huge bonus check",
-      "twist": "the check is a coffee shop coupon",
-      "visual_gag": "large‑print coffee voucher with exaggerated numbers",
-      "scores": {
-        "funny": 6,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-15T02:37+05:30"
     },
     {
       "canonical_en": "His LinkedIn post supposedly got 10k shares, but they’re literal wooden game pieces stacked on his desk.",

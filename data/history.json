@@ -4381,6 +4381,33 @@
       "tag": "vid-20261215-180707-en-senior-engineer-hiring",
       "status": "queued",
       "created": "2026-12-15T20:11+05:30"
+    },
+    {
+      "id": "20261215-201347-en-salary-and-payday",
+      "title": "My Six-Figure Payday ☕",
+      "topic": "Salary and Payday",
+      "canonical_en": "He announces a six‑figure bonus, which turns out to be a free coffee voucher.",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I wake up at five a.m. because empires don't build themselves.",
+      "duration": 27.37,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261215-201347-en-salary-and-payday",
+      "status": "queued",
+      "created": "2026-12-15T22:14+05:30"
     }
   ],
   "missed_slots": [
