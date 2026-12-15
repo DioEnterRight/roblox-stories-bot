@@ -1259,7 +1259,8 @@
       "ig_media_id": "18404168962160148",
       "ig_link": "https://www.instagram.com/reel/DgZ6enHO9io/",
       "ig_state": "posted",
-      "published_at": "2026-12-01T17:21+05:30"
+      "published_at": "2026-12-01T17:21+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261201-152341-en-funding-napkin",
@@ -4321,8 +4322,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261215-123212-hi-elevator-pitch",
-      "status": "queued",
-      "created": "2026-12-15T15:44+05:30"
+      "status": "published",
+      "created": "2026-12-15T15:44+05:30",
+      "slot": "2026-12-15 19:30",
+      "ig_media_id": "18124441684964868",
+      "ig_link": "https://www.instagram.com/reel/Dg-MoV0vvOR/",
+      "ig_state": "posted",
+      "published_at": "2026-12-15T19:33+05:30"
     },
     {
       "id": "20261215-154855-hi-ceo-announces-dividend-payou",
