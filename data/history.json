@@ -1162,7 +1162,8 @@
       "ig_media_id": "18134099896695879",
       "ig_link": "https://www.instagram.com/reel/DgYpIZnsh4n/",
       "ig_state": "posted",
-      "published_at": "2026-12-01T05:31+05:30"
+      "published_at": "2026-12-01T05:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261201-051616-hi-meetings",
@@ -4190,8 +4191,13 @@
       "critic_score": 7.0,
       "studio_score": 6.5,
       "tag": "vid-20261215-024146-en-fundraising",
-      "status": "queued",
-      "created": "2026-12-15T04:16+05:30"
+      "status": "published",
+      "created": "2026-12-15T04:16+05:30",
+      "slot": "2026-12-15 07:30",
+      "ig_media_id": "18132643063844381",
+      "ig_link": "https://www.instagram.com/reel/Dg86DzkI4JG/",
+      "ig_state": "posted",
+      "published_at": "2026-12-15T07:31+05:30"
     },
     {
       "id": "20261215-045754-en-the-office",
