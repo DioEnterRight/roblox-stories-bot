@@ -1233,6 +1233,15 @@
       "language": "hi",
       "video_id": "20261215-123212-hi-elevator-pitch",
       "created": "2026-12-15T15:44+05:30"
+    },
+    {
+      "canonical_en": "CEO announces dividend payout, actually handing out noodles",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Our shareholders are thrilled—dividends are rolling out this quarter.",
+      "twist": "The packets are instant noodle sachets, not cash.",
+      "language": "hi",
+      "video_id": "20261215-154855-hi-ceo-announces-dividend-payou",
+      "created": "2026-12-15T18:05+05:30"
     }
   ],
   "backlog": [
@@ -1354,23 +1363,6 @@
       },
       "language": "en",
       "added": "2026-12-15T02:37+05:30"
-    },
-    {
-      "canonical_en": "CEO announces dividend payout, actually handing out noodles",
-      "category": "salary day and monthly loan instalments",
-      "hook": "Our shareholders are thrilled—dividends are rolling out this quarter.",
-      "setup": "He holds a stack of packets, talks about ROI, smiles confidently.",
-      "twist": "The packets are instant noodle sachets, not cash.",
-      "visual_gag": "CEO distributing noodle packs to confused friends, with a chart titled 'Dividends' in the background.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-15T15:44+05:30"
     },
     {
       "canonical_en": "CEO calls a plastic bottle a cloud storage server",

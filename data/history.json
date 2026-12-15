@@ -4323,6 +4323,32 @@
       "tag": "vid-20261215-123212-hi-elevator-pitch",
       "status": "queued",
       "created": "2026-12-15T15:44+05:30"
+    },
+    {
+      "id": "20261215-154855-hi-ceo-announces-dividend-payou",
+      "title": "CEO distributing dividends 🍜",
+      "topic": "CEO announces dividend payout, actually handing out noodles",
+      "canonical_en": "CEO announces dividend payout, actually handing out noodles",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "hamare shareholders bahut khush hain is quarter dividends roll out ho rahe hain",
+      "duration": 30.78,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261215-154855-hi-ceo-announces-dividend-payou",
+      "status": "queued",
+      "created": "2026-12-15T18:05+05:30"
     }
   ],
   "missed_slots": [
