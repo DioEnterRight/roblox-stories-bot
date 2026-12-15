@@ -1291,7 +1291,8 @@
       "ig_media_id": "18101157905430470",
       "ig_link": "https://www.instagram.com/reel/DgaKkzvhDRo/",
       "ig_state": "posted",
-      "published_at": "2026-12-01T19:42+05:30"
+      "published_at": "2026-12-01T19:42+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261201-235400-en-zoom-boardroom",
@@ -4353,8 +4354,13 @@
       "critic_score": 7.0,
       "studio_score": 4.5,
       "tag": "vid-20261215-154855-hi-ceo-announces-dividend-payou",
-      "status": "queued",
-      "created": "2026-12-15T18:05+05:30"
+      "status": "published",
+      "created": "2026-12-15T18:05+05:30",
+      "slot": "2026-12-15 22:30",
+      "ig_media_id": "17876963928679392",
+      "ig_link": "https://www.instagram.com/reel/Dg-hHo2hCIQ/",
+      "ig_state": "posted",
+      "published_at": "2026-12-15T22:32+05:30"
     },
     {
       "id": "20261215-180707-en-senior-engineer-hiring",
