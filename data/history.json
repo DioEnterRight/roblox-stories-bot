@@ -1195,7 +1195,8 @@
       "ig_media_id": "18034170803917026",
       "ig_link": "https://www.instagram.com/reel/DgZVZPZiQky/",
       "ig_state": "posted",
-      "published_at": "2026-12-01T11:57+05:30"
+      "published_at": "2026-12-01T11:57+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261201-094234-en-payday",
@@ -4256,8 +4257,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261215-063844-hi-jobless-ceo",
-      "status": "queued",
-      "created": "2026-12-15T08:24+05:30"
+      "status": "published",
+      "created": "2026-12-15T08:24+05:30",
+      "slot": "2026-12-15 13:30",
+      "ig_media_id": "18104787356539343",
+      "ig_link": "https://www.instagram.com/reel/Dg9jWSdOfeO/",
+      "ig_state": "posted",
+      "published_at": "2026-12-15T13:32+05:30"
     },
     {
       "id": "20261215-082646-hi-marriage-biodata-through-a-m",
