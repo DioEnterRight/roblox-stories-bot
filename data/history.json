@@ -4290,6 +4290,33 @@
       "tag": "vid-20261215-082646-hi-marriage-biodata-through-a-m",
       "status": "queued",
       "created": "2026-12-15T12:30+05:30"
+    },
+    {
+      "id": "20261215-123212-hi-elevator-pitch",
+      "title": "Elevator Pitch Stuck in Real Elevator 🚪",
+      "topic": "elevator pitch",
+      "canonical_en": "CEO does an elevator pitch while stuck in an actual elevator",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "hamara market validation ab live hai realtime zero latency",
+      "duration": 28.01,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FF9D2E",
+        "locations": [
+          "street",
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261215-123212-hi-elevator-pitch",
+      "status": "queued",
+      "created": "2026-12-15T15:44+05:30"
     }
   ],
   "missed_slots": [

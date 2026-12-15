@@ -1224,6 +1224,15 @@
       "language": "hi",
       "video_id": "20261215-082646-hi-marriage-biodata-through-a-m",
       "created": "2026-12-15T12:30+05:30"
+    },
+    {
+      "canonical_en": "CEO does an elevator pitch while stuck in an actual elevator",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Our market validation just went live—real‑time, zero latency.",
+      "twist": "The elevator is stuck, and the only audience is a bored security guard.",
+      "language": "hi",
+      "video_id": "20261215-123212-hi-elevator-pitch",
+      "created": "2026-12-15T15:44+05:30"
     }
   ],
   "backlog": [
@@ -1345,6 +1354,91 @@
       },
       "language": "en",
       "added": "2026-12-15T02:37+05:30"
+    },
+    {
+      "canonical_en": "CEO announces dividend payout, actually handing out noodles",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Our shareholders are thrilled—dividends are rolling out this quarter.",
+      "setup": "He holds a stack of packets, talks about ROI, smiles confidently.",
+      "twist": "The packets are instant noodle sachets, not cash.",
+      "visual_gag": "CEO distributing noodle packs to confused friends, with a chart titled 'Dividends' in the background.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-15T15:44+05:30"
+    },
+    {
+      "canonical_en": "CEO calls a plastic bottle a cloud storage server",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "I just deployed a scalable edge‑computing solution on a budget.",
+      "setup": "He points to a clear PET bottle with a USB stick inside, describes latency benefits.",
+      "twist": "It's just a water bottle holding his old USB drive.",
+      "visual_gag": "A water bottle on a desk with a USB stick dangling out, labeled 'Edge Server'.",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-15T15:44+05:30"
+    },
+    {
+      "canonical_en": "CEO celebrates clearing a loan with a single coin",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Just hit a major milestone—debt free after strategic cash optimization.",
+      "setup": "He holds up a tiny coin, declares the loan cleared, gestures like a CFO.",
+      "twist": "He gives the landlord a single rupee as the final payment.",
+      "visual_gag": "CEO handing a single rupee coin to a bewildered landlord holding a stack of bills.",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-15T15:44+05:30"
+    },
+    {
+      "canonical_en": "CEO builds a standing desk from a cardboard box",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "We've adopted a modular workspace to boost agile sprint velocity.",
+      "setup": "He assembles a makeshift desk from a large box, adjusts height, talks about ergonomics.",
+      "twist": "The 'desk' collapses under his laptop, revealing just a cardboard box.",
+      "visual_gag": "CEO standing on a wobbly cardboard box with laptop perched precariously.",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-15T15:44+05:30"
+    },
+    {
+      "canonical_en": "CEO patches cracked laptop screen with tape as a UI upgrade",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Our product just got a transparent UI overlay for better user insight.",
+      "setup": "He smooths clear tape over a cracked laptop screen, talks about seamless integration.",
+      "twist": "The tape is literally a makeshift screen repair.",
+      "visual_gag": "Close‑up of laptop screen with clear tape covering cracks, CEO smiling proudly.",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-15T15:44+05:30"
     }
   ]
 }
