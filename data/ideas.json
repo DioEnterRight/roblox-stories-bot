@@ -1206,6 +1206,15 @@
       "language": "en",
       "video_id": "20261215-045754-en-the-office",
       "created": "2026-12-15T06:36+05:30"
+    },
+    {
+      "canonical_en": "The CEO claims he ignores competitor vanity metrics while his mom reads out Sharma ji's son's LinkedIn promotion.",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "I don't let external vanity metrics dictate my internal growth strategy.",
+      "twist": "His mom is loudly reading a WhatsApp message about Sharma ji's son getting a 30% hike and a 'Senior Manager' title.",
+      "language": "hi",
+      "video_id": "20261215-063844-hi-jobless-ceo",
+      "created": "2026-12-15T08:24+05:30"
     }
   ],
   "backlog": [
@@ -1276,23 +1285,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO claims he ignores competitor vanity metrics while his mom reads out Sharma ji's son's LinkedIn promotion.",
-      "category": "being compared with Sharma ji's son on the family WhatsApp group",
-      "hook": "I don't let external vanity metrics dictate my internal growth strategy.",
-      "setup": "Claims he is filtering out market noise to stay focused on his own roadmap.",
-      "twist": "His mom is loudly reading a WhatsApp message about Sharma ji's son getting a 30% hike and a 'Senior Manager' title.",
-      "visual_gag": "A phone screen showing a 'Family Group' with a photo of a guy in a corporate office.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-14T12:45+05:30"
     },
     {
       "canonical_en": "The CEO calls a matchmaker aunty a high-level executive headhunter for a strategic placement.",

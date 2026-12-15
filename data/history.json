@@ -4225,6 +4225,33 @@
       "tag": "vid-20261215-045754-en-the-office",
       "status": "queued",
       "created": "2026-12-15T06:36+05:30"
+    },
+    {
+      "id": "20261215-063844-hi-jobless-ceo",
+      "title": "Asli CEO Growth Hack 😎",
+      "topic": "jobless CEO",
+      "canonical_en": "The CEO claims he ignores competitor vanity metrics while his mom reads out Sharma ji's son's LinkedIn promotion.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "main external validation ke chakkar mein apni core values ko kabhi ignore nahi karta.",
+      "duration": 27.67,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261215-063844-hi-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-15T08:24+05:30"
     }
   ],
   "missed_slots": [
