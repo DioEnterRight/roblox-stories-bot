@@ -1242,6 +1242,15 @@
       "language": "hi",
       "video_id": "20261215-154855-hi-ceo-announces-dividend-payou",
       "created": "2026-12-15T18:05+05:30"
+    },
+    {
+      "canonical_en": "His hiring funnel is so deep he’s interviewing his houseplant for a senior engineer role.",
+      "category": "team and hiring",
+      "hook": "Our hiring funnel is so deep we’re onboarding talent from Mars.",
+      "twist": "interviewing a potted plant",
+      "language": "en",
+      "video_id": "20261215-180707-en-senior-engineer-hiring",
+      "created": "2026-12-15T20:11+05:30"
     }
   ],
   "backlog": [
@@ -1312,23 +1321,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His hiring funnel is so deep he’s interviewing his houseplant for a senior engineer role.",
-      "category": "team and hiring",
-      "hook": "Our hiring funnel is so deep we’re onboarding talent from Mars.",
-      "setup": "claims huge hiring pipeline",
-      "twist": "interviewing a potted plant",
-      "visual_gag": "CEO holding a houseplant while pointing at a laptop screen",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-15T02:37+05:30"
     },
     {
       "canonical_en": "He announces a six‑figure bonus, which turns out to be a free coffee voucher.",

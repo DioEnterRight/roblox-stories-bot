@@ -4355,6 +4355,32 @@
       "tag": "vid-20261215-154855-hi-ceo-announces-dividend-payou",
       "status": "queued",
       "created": "2026-12-15T18:05+05:30"
+    },
+    {
+      "id": "20261215-180707-en-senior-engineer-hiring",
+      "title": "How to hire top talent 🪴",
+      "topic": "Senior Engineer Hiring",
+      "canonical_en": "His hiring funnel is so deep he’s interviewing his houseplant for a senior engineer role.",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "Most founders settle for talent, but I look for total alignment.",
+      "duration": 30.91,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261215-180707-en-senior-engineer-hiring",
+      "status": "queued",
+      "created": "2026-12-15T20:11+05:30"
     }
   ],
   "missed_slots": [
