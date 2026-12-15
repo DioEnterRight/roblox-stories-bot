@@ -4258,6 +4258,32 @@
       "tag": "vid-20261215-063844-hi-jobless-ceo",
       "status": "queued",
       "created": "2026-12-15T08:24+05:30"
+    },
+    {
+      "id": "20261215-082646-hi-marriage-biodata-through-a-m",
+      "title": "Hiring a Life Partner like a Boss 💍",
+      "topic": "Marriage biodata through a matchmaker",
+      "canonical_en": "The CEO calls a matchmaker aunty a high-level executive headhunter for a strategic placement.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook_line": "humne ek premium headhunter firm ko engage kiya hai ek high-level placement ke liye",
+      "duration": 33.77,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FF9D2E",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261215-082646-hi-marriage-biodata-through-a-m",
+      "status": "queued",
+      "created": "2026-12-15T12:30+05:30"
     }
   ],
   "missed_slots": [

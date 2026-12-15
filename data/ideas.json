@@ -1215,6 +1215,15 @@
       "language": "hi",
       "video_id": "20261215-063844-hi-jobless-ceo",
       "created": "2026-12-15T08:24+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a matchmaker aunty a high-level executive headhunter for a strategic placement.",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook": "We've engaged a premier executive search firm for a high-level placement.",
+      "twist": "He is on the phone with 'Shanti Aunty,' trying to explain why his 'startup CEO' status should be on his matrimonial biodata.",
+      "language": "hi",
+      "video_id": "20261215-082646-hi-marriage-biodata-through-a-m",
+      "created": "2026-12-15T12:30+05:30"
     }
   ],
   "backlog": [
@@ -1285,23 +1294,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls a matchmaker aunty a high-level executive headhunter for a strategic placement.",
-      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
-      "hook": "We've engaged a premier executive search firm for a high-level placement.",
-      "setup": "Claims he is vetting candidates for a long-term strategic partnership.",
-      "twist": "He is on the phone with 'Shanti Aunty,' trying to explain why his 'startup CEO' status should be on his matrimonial biodata.",
-      "visual_gag": "A WhatsApp contact named 'Shanti Rishta Aunty' sending a 'Biodata.pdf' file.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 9,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-14T12:45+05:30"
     },
     {
       "canonical_en": "His hiring funnel is so deep he’s interviewing his houseplant for a senior engineer role.",
