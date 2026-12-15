@@ -4192,6 +4192,33 @@
       "tag": "vid-20261215-024146-en-fundraising",
       "status": "queued",
       "created": "2026-12-15T04:16+05:30"
+    },
+    {
+      "id": "20261215-045754-en-the-office",
+      "title": "Inside my ten‑story HQ… in a kitchen 🏢",
+      "topic": "the office",
+      "canonical_en": "He boasts a 10‑story tech hub, yet his “HQ” is a tiny kitchen counter with a cardboard sign.",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "I built a tenstory HQ for free.",
+      "duration": 25.0,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261215-045754-en-the-office",
+      "status": "queued",
+      "created": "2026-12-15T06:36+05:30"
     }
   ],
   "missed_slots": [

@@ -1197,6 +1197,15 @@
       "language": "en",
       "video_id": "20261215-024146-en-fundraising",
       "created": "2026-12-15T04:16+05:30"
+    },
+    {
+      "canonical_en": "He boasts a 10‑story tech hub, yet his “HQ” is a tiny kitchen counter with a cardboard sign.",
+      "category": "the office",
+      "hook": "Our HQ is a 10‑story tech hub with open‑air workspaces.",
+      "twist": "actually a cramped kitchen desk",
+      "language": "en",
+      "video_id": "20261215-045754-en-the-office",
+      "created": "2026-12-15T06:36+05:30"
     }
   ],
   "backlog": [
@@ -1301,23 +1310,6 @@
       },
       "language": "hi",
       "added": "2026-12-14T12:45+05:30"
-    },
-    {
-      "canonical_en": "He boasts a 10‑story tech hub, yet his “HQ” is a tiny kitchen counter with a cardboard sign.",
-      "category": "the office",
-      "hook": "Our HQ is a 10‑story tech hub with open‑air workspaces.",
-      "setup": "claims impressive headquarters",
-      "twist": "actually a cramped kitchen desk",
-      "visual_gag": "tiny kitchen counter with laptop and a handmade \"HQ\" sign",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-15T02:37+05:30"
     },
     {
       "canonical_en": "His hiring funnel is so deep he’s interviewing his houseplant for a senior engineer role.",
