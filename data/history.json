@@ -4419,6 +4419,33 @@
       "tag": "vid-20261215-201347-en-salary-and-payday",
       "status": "queued",
       "created": "2026-12-15T22:14+05:30"
+    },
+    {
+      "id": "20261215-225859-en-viral-linkedin-post",
+      "title": "Mastering the LinkedIn Algorithm 📈",
+      "topic": "viral linkedin post",
+      "canonical_en": "His LinkedIn post supposedly got 10k shares, but they’re literal wooden game pieces stacked on his desk.",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "My LinkedIn post just hit ten thousand organic shares, the algorithm loves me.",
+      "duration": 32.87,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 4.7,
+      "tag": "vid-20261215-225859-en-viral-linkedin-post",
+      "status": "queued",
+      "created": "2026-12-16T03:04+05:30"
     }
   ],
   "missed_slots": [

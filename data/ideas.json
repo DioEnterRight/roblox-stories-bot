@@ -1260,6 +1260,15 @@
       "language": "en",
       "video_id": "20261215-201347-en-salary-and-payday",
       "created": "2026-12-15T22:14+05:30"
+    },
+    {
+      "canonical_en": "His LinkedIn post supposedly got 10k shares, but they’re literal wooden game pieces stacked on his desk.",
+      "category": "social media flexing",
+      "hook": "My LinkedIn post just hit 10k organic shares, algorithm loves me.",
+      "twist": "shares are board‑game pieces",
+      "language": "en",
+      "video_id": "20261215-225859-en-viral-linkedin-post",
+      "created": "2026-12-16T03:04+05:30"
     }
   ],
   "backlog": [
@@ -1330,23 +1339,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His LinkedIn post supposedly got 10k shares, but they’re literal wooden game pieces stacked on his desk.",
-      "category": "social media flexing",
-      "hook": "My LinkedIn post just hit 10k organic shares, algorithm loves me.",
-      "setup": "claims viral LinkedIn post",
-      "twist": "shares are board‑game pieces",
-      "visual_gag": "stack of wooden “share” tokens labeled 10k",
-      "scores": {
-        "funny": 6,
-        "relatable": 5,
-        "originality": 5,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-15T02:37+05:30"
     },
     {
       "canonical_en": "CEO calls a plastic bottle a cloud storage server",
