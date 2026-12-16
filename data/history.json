@@ -4700,6 +4700,32 @@
       "tag": "vid-20261216-224021-en-pizza-revenue",
       "status": "queued",
       "created": "2026-12-17T00:56+05:30"
+    },
+    {
+      "id": "20261217-015938-en-funding",
+      "title": "CEO of Nothing 🤷‍♂️",
+      "topic": "Funding",
+      "canonical_en": "the CEO claims he secured a micro-grant from a legacy institution but he just asked his grandma for ten dollars",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I wake up at five a.m. to close deals before sunrise.",
+      "duration": 24.28,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261217-015938-en-funding",
+      "status": "queued",
+      "created": "2026-12-17T03:37+05:30"
     }
   ],
   "missed_slots": [

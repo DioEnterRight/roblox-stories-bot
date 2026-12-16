@@ -1341,6 +1341,15 @@
       "language": "en",
       "video_id": "20261216-224021-en-pizza-revenue",
       "created": "2026-12-17T00:56+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he secured a micro-grant from a legacy institution but he just asked his grandma for ten dollars",
+      "category": "investors and funding",
+      "hook": "Diversifying your capital stack is essential for early-stage survival.",
+      "twist": "He is holding a crumpled ten-dollar bill while his grandmother’s hand is seen pinching his cheek.",
+      "language": "en",
+      "video_id": "20261217-015938-en-funding",
+      "created": "2026-12-17T03:37+05:30"
     }
   ],
   "backlog": [
@@ -1411,6 +1420,125 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims his team has zero churn but he has just taped googly eyes onto his laundry basket",
+      "category": "team and hiring",
+      "hook": "Our retention rate is 100% because I only hire for absolute loyalty.",
+      "setup": "I don't look for resumes. I look for consistency. My head of logistics has been by my side for months and hasn't complained about the workload once.",
+      "twist": "He pats a plastic laundry basket that has two giant googly eyes taped to the front.",
+      "visual_gag": "The laundry basket is overflowing with dirty socks and has a name tag that says 'CHIEF OPERATING OFFICER'.",
+      "scores": {
+        "funny": 9,
+        "relatable": 6,
+        "originality": 8,
+        "visual": 9,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he uses physical encryption for his hardware but he just wrapped his phone in tinfoil to hide from calls",
+      "category": "product launch",
+      "hook": "Cybersecurity isn't a software problem; it’s a physical reality.",
+      "setup": "I’ve implemented a zero-trust, analog encryption layer for all executive communications. No hacker in the world can penetrate this proprietary shield.",
+      "twist": "He reveals his smartphone completely wrapped in kitchen aluminum foil.",
+      "visual_gag": "A lumpy, shiny tinfoil brick sitting on a fancy mahogany desk.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 9,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a 180-degree strategic pivot just turning his chair to face the corner of the room",
+      "category": "startup buzzwords",
+      "hook": "A great leader knows when the current roadmap leads to a dead end.",
+      "setup": "We’ve analyzed the KPIs and realized the old direction was stagnant. Today, we executed a full 180-degree strategic pivot to change our perspective on the market.",
+      "twist": "He aggressively swivels his office chair so he is facing the literal corner of the room.",
+      "visual_gag": "He sits deadpan, staring two inches away from a dusty corner with a spiderweb.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims his AI produces physical assets from scratch but he is cutting letters out of a magazine",
+      "category": "the AI startup trend",
+      "hook": "Our AI doesn't just generate pixels; it generates physical reality.",
+      "setup": "We’ve moved past digital-only LLMs. Our proprietary engine creates high-impact, tangible messaging assets that are impossible for the competition to ignore.",
+      "twist": "He is using safety scissors to cut a letter 'B' out of a colorful grocery flyer.",
+      "visual_gag": "A table covered in tiny paper scraps and a glue stick, with a half-finished 'Hire Me' note.",
+      "scores": {
+        "funny": 8,
+        "relatable": 6,
+        "originality": 9,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls drinking leftover cereal milk a proprietary high-performance nutrition stack",
+      "category": "morning routine",
+      "hook": "Empires aren't built on coffee; they're built on optimized cellular fuel.",
+      "setup": "I’ve spent months perfecting my morning stack for maximum cognitive endurance. Most founders waste time on solid food. I prefer a pre-liquefied glucose-heavy matrix.",
+      "twist": "He picks up a soggy bowl of colorful cereal and drinks the pink leftover milk.",
+      "visual_gag": "A close-up of a bowl with three floating cereal loops and greyish-pink milk.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls his grocery store line 'high-velocity networking' in a high-traffic commerce hub",
+      "category": "networking events",
+      "hook": "I don't go to networking events. I go where the real liquidity flows.",
+      "setup": "If you want to understand market demand, you need to be in the trenches of the high-velocity commerce hubs. The data here is raw, unfiltered, and immediate.",
+      "twist": "He is standing in the 'Express Lane: 10 Items or Less' line holding a single onion.",
+      "visual_gag": "He is wearing a suit while an annoyed clerk scans a single, loose onion.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he has optimized his burn rate to zero but he is working by the light of a birthday candle",
+      "category": "quarterly results",
+      "hook": "Proficiency is what you do with capital. Mastery is what you do without it.",
+      "setup": "This quarter, I’ve achieved the impossible: a zero-cost utility footprint. By eliminating reliance on legacy power grids, I’ve freed up 100% of my overhead.",
+      "twist": "He is typing on a laptop that isn't plugged in, illuminated only by a single flickering birthday candle.",
+      "visual_gag": "The room is pitch black except for the CEO’s box-head glowing in the tiny flame of a 'Number 5' candle.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 9,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-17T03:37+05:30"
     }
   ]
 }
