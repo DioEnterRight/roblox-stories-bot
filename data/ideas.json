@@ -1332,6 +1332,15 @@
       "language": "en",
       "video_id": "20261216-204834-en-productivity-hacks",
       "created": "2026-12-16T22:37+05:30"
+    },
+    {
+      "canonical_en": "He reports quarterly revenue, which is actually his pizza delivery totals.",
+      "category": "family asking about the job",
+      "hook": "Last quarter we hit $120K in ARR, thanks to our growth engine.",
+      "twist": "ARR stands for 'Average Roundup of Ravi’s pizza orders'",
+      "language": "en",
+      "video_id": "20261216-224021-en-pizza-revenue",
+      "created": "2026-12-17T00:56+05:30"
     }
   ],
   "backlog": [
@@ -1402,23 +1411,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He reports quarterly revenue, which is actually his pizza delivery totals.",
-      "category": "family asking about the job",
-      "hook": "Last quarter we hit $120K in ARR, thanks to our growth engine.",
-      "setup": "shares impressive revenue figure",
-      "twist": "ARR stands for 'Average Roundup of Ravi’s pizza orders'",
-      "visual_gag": "Spreadsheet with pizza slice icons and total amount, mom looking confused",
-      "scores": {
-        "funny": 7,
-        "relatable": 5,
-        "originality": 7,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-16T06:53+05:30"
     }
   ]
 }
