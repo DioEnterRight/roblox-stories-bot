@@ -4643,6 +4643,32 @@
       "tag": "vid-20261216-180856-en-office-lease-negotiation",
       "status": "queued",
       "created": "2026-12-16T20:46+05:30"
+    },
+    {
+      "id": "20261216-204834-en-productivity-hacks",
+      "title": "My secret to a perfect calendar 📅",
+      "topic": "productivity hacks",
+      "canonical_en": "His 'time‑blocking' hack blocks out all his work time for naps.",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "I double my output by mastering the art of time-blocking.",
+      "duration": 25.98,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261216-204834-en-productivity-hacks",
+      "status": "queued",
+      "created": "2026-12-16T22:37+05:30"
     }
   ],
   "missed_slots": [

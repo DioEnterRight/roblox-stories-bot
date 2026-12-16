@@ -1323,6 +1323,15 @@
       "language": "en",
       "video_id": "20261216-180856-en-office-lease-negotiation",
       "created": "2026-12-16T20:46+05:30"
+    },
+    {
+      "canonical_en": "His 'time‑blocking' hack blocks out all his work time for naps.",
+      "category": "productivity hacks",
+      "hook": "I double my output by mastering time‑blocking.",
+      "twist": "the blocks are all labeled 'nap' on his calendar",
+      "language": "en",
+      "video_id": "20261216-204834-en-productivity-hacks",
+      "created": "2026-12-16T22:37+05:30"
     }
   ],
   "backlog": [
@@ -1393,23 +1402,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His 'time‑blocking' hack blocks out all his work time for naps.",
-      "category": "productivity hacks",
-      "hook": "I double my output by mastering time‑blocking.",
-      "setup": "claims to allocate focused blocks for tasks",
-      "twist": "the blocks are all labeled 'nap' on his calendar",
-      "visual_gag": "Phone calendar filled with 9‑AM to 5‑PM slots titled 'Nap'",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-16T06:53+05:30"
     },
     {
       "canonical_en": "He reports quarterly revenue, which is actually his pizza delivery totals.",
