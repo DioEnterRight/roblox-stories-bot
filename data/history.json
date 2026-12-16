@@ -4452,6 +4452,33 @@
       "tag": "vid-20261215-225859-en-viral-linkedin-post",
       "status": "queued",
       "created": "2026-12-16T03:04+05:30"
+    },
+    {
+      "id": "20261216-030636-en-product-launch",
+      "title": "How to launch a global beta 🚀",
+      "topic": "product launch",
+      "canonical_en": "He launches a 'beta app' that’s just a spreadsheet of his grocery list.",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "Shipping is more than a milestone; it is a statement of intent.",
+      "duration": 31.91,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261216-030636-en-product-launch",
+      "status": "queued",
+      "created": "2026-12-16T06:53+05:30"
     }
   ],
   "missed_slots": [

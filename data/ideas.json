@@ -1269,6 +1269,15 @@
       "language": "en",
       "video_id": "20261215-225859-en-viral-linkedin-post",
       "created": "2026-12-16T03:04+05:30"
+    },
+    {
+      "canonical_en": "He launches a 'beta app' that’s just a spreadsheet of his grocery list.",
+      "category": "product launch",
+      "hook": "Today we ship our beta to early adopters worldwide.",
+      "twist": "the beta is a Google Sheet titled 'Grocery List v0.1'",
+      "language": "en",
+      "video_id": "20261216-030636-en-product-launch",
+      "created": "2026-12-16T06:53+05:30"
     }
   ],
   "backlog": [
@@ -1407,6 +1416,57 @@
       },
       "language": "hi",
       "added": "2026-12-15T15:44+05:30"
+    },
+    {
+      "canonical_en": "He renegotiates the lease by moving his desk to a neighbor’s couch.",
+      "category": "rent and the landlord",
+      "hook": "We just secured a 30% reduction in our operating lease.",
+      "setup": "claims to cut rent costs",
+      "twist": "the reduction is because he stopped paying rent and now works from the neighbor’s couch",
+      "visual_gag": "CEO sitting on a couch with laptop, landlord peeking through window holding an eviction notice",
+      "scores": {
+        "funny": 8,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-16T06:53+05:30"
+    },
+    {
+      "canonical_en": "His 'time‑blocking' hack blocks out all his work time for naps.",
+      "category": "productivity hacks",
+      "hook": "I double my output by mastering time‑blocking.",
+      "setup": "claims to allocate focused blocks for tasks",
+      "twist": "the blocks are all labeled 'nap' on his calendar",
+      "visual_gag": "Phone calendar filled with 9‑AM to 5‑PM slots titled 'Nap'",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-16T06:53+05:30"
+    },
+    {
+      "canonical_en": "He reports quarterly revenue, which is actually his pizza delivery totals.",
+      "category": "family asking about the job",
+      "hook": "Last quarter we hit $120K in ARR, thanks to our growth engine.",
+      "setup": "shares impressive revenue figure",
+      "twist": "ARR stands for 'Average Roundup of Ravi’s pizza orders'",
+      "visual_gag": "Spreadsheet with pizza slice icons and total amount, mom looking confused",
+      "scores": {
+        "funny": 7,
+        "relatable": 5,
+        "originality": 7,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-16T06:53+05:30"
     }
   ]
 }
