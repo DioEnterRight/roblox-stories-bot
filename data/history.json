@@ -4579,6 +4579,33 @@
       "tag": "vid-20261216-115901-hi-innovation-jugaad",
       "status": "queued",
       "created": "2026-12-16T15:41+05:30"
+    },
+    {
+      "id": "20261216-154406-hi-creative-laptop-repair-as-in",
+      "title": "Laptop UI Upgrade 2024 💻",
+      "topic": "Creative laptop repair as innovation",
+      "canonical_en": "CEO patches cracked laptop screen with tape as a UI upgrade",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "aaj ke daur mein sabko transparency chahiye isliye mera ui bhi upgrade ho gaya hai",
+      "duration": 34.07,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FF9D2E",
+        "locations": [
+          "boardroom",
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261216-154406-hi-creative-laptop-repair-as-in",
+      "status": "queued",
+      "created": "2026-12-16T18:07+05:30"
     }
   ],
   "missed_slots": [

@@ -1305,6 +1305,15 @@
       "language": "hi",
       "video_id": "20261216-115901-hi-innovation-jugaad",
       "created": "2026-12-16T15:41+05:30"
+    },
+    {
+      "canonical_en": "CEO patches cracked laptop screen with tape as a UI upgrade",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Our product just got a transparent UI overlay for better user insight.",
+      "twist": "The tape is literally a makeshift screen repair.",
+      "language": "hi",
+      "video_id": "20261216-154406-hi-creative-laptop-repair-as-in",
+      "created": "2026-12-16T18:07+05:30"
     }
   ],
   "backlog": [
@@ -1375,23 +1384,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "CEO patches cracked laptop screen with tape as a UI upgrade",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "Our product just got a transparent UI overlay for better user insight.",
-      "setup": "He smooths clear tape over a cracked laptop screen, talks about seamless integration.",
-      "twist": "The tape is literally a makeshift screen repair.",
-      "visual_gag": "Close‑up of laptop screen with clear tape covering cracks, CEO smiling proudly.",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-15T15:44+05:30"
     },
     {
       "canonical_en": "He renegotiates the lease by moving his desk to a neighbor’s couch.",
