@@ -4577,8 +4577,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261216-115901-hi-innovation-jugaad",
-      "status": "queued",
-      "created": "2026-12-16T15:41+05:30"
+      "status": "published",
+      "created": "2026-12-16T15:41+05:30",
+      "slot": "2026-12-16 19:30",
+      "ig_media_id": "18132837257513504",
+      "ig_link": "https://www.instagram.com/reel/DhAxTy3N4vA/",
+      "ig_state": "posted",
+      "published_at": "2026-12-16T19:32+05:30"
     },
     {
       "id": "20261216-154406-hi-creative-laptop-repair-as-in",
