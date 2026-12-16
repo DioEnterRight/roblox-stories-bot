@@ -4450,8 +4450,13 @@
       "critic_score": 5.0,
       "studio_score": 4.7,
       "tag": "vid-20261215-225859-en-viral-linkedin-post",
-      "status": "queued",
-      "created": "2026-12-16T03:04+05:30"
+      "status": "published",
+      "created": "2026-12-16T03:04+05:30",
+      "slot": "2026-12-16 07:30",
+      "ig_media_id": "17969278047214753",
+      "ig_link": "https://www.instagram.com/reel/Dg_e-BnCkk2/",
+      "ig_state": "posted",
+      "published_at": "2026-12-16T07:32+05:30"
     },
     {
       "id": "20261216-030636-en-product-launch",
