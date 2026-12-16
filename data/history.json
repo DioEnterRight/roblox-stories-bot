@@ -4484,6 +4484,33 @@
       "tag": "vid-20261216-030636-en-product-launch",
       "status": "queued",
       "created": "2026-12-16T06:53+05:30"
+    },
+    {
+      "id": "20261216-065538-hi-cloud-storage-solution",
+      "title": "मेरा क्लाउड सर्वर, मेरी मर्ज़ी! ☁️",
+      "topic": "Cloud storage solution",
+      "canonical_en": "CEO calls a plastic bottle a cloud storage server",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "maine bas ek budget par scalable edge-computing solution deploy kiya hai.",
+      "duration": 26.58,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261216-065538-hi-cloud-storage-solution",
+      "status": "queued",
+      "created": "2026-12-16T08:43+05:30"
     }
   ],
   "missed_slots": [

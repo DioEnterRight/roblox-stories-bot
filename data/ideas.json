@@ -1278,6 +1278,15 @@
       "language": "en",
       "video_id": "20261216-030636-en-product-launch",
       "created": "2026-12-16T06:53+05:30"
+    },
+    {
+      "canonical_en": "CEO calls a plastic bottle a cloud storage server",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "I just deployed a scalable edge‑computing solution on a budget.",
+      "twist": "It's just a water bottle holding his old USB drive.",
+      "language": "hi",
+      "video_id": "20261216-065538-hi-cloud-storage-solution",
+      "created": "2026-12-16T08:43+05:30"
     }
   ],
   "backlog": [
@@ -1348,23 +1357,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "CEO calls a plastic bottle a cloud storage server",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "I just deployed a scalable edge‑computing solution on a budget.",
-      "setup": "He points to a clear PET bottle with a USB stick inside, describes latency benefits.",
-      "twist": "It's just a water bottle holding his old USB drive.",
-      "visual_gag": "A water bottle on a desk with a USB stick dangling out, labeled 'Edge Server'.",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-15T15:44+05:30"
     },
     {
       "canonical_en": "CEO celebrates clearing a loan with a single coin",
