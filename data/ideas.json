@@ -1287,6 +1287,15 @@
       "language": "hi",
       "video_id": "20261216-065538-hi-cloud-storage-solution",
       "created": "2026-12-16T08:43+05:30"
+    },
+    {
+      "canonical_en": "CEO celebrates clearing a loan with a single coin",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Just hit a major milestone—debt free after strategic cash optimization.",
+      "twist": "He gives the landlord a single rupee as the final payment.",
+      "language": "hi",
+      "video_id": "20261216-084528-hi-debt-restructuring",
+      "created": "2026-12-16T11:28+05:30"
     }
   ],
   "backlog": [
@@ -1357,23 +1366,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "CEO celebrates clearing a loan with a single coin",
-      "category": "salary day and monthly loan instalments",
-      "hook": "Just hit a major milestone—debt free after strategic cash optimization.",
-      "setup": "He holds up a tiny coin, declares the loan cleared, gestures like a CFO.",
-      "twist": "He gives the landlord a single rupee as the final payment.",
-      "visual_gag": "CEO handing a single rupee coin to a bewildered landlord holding a stack of bills.",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-15T15:44+05:30"
     },
     {
       "canonical_en": "CEO builds a standing desk from a cardboard box",

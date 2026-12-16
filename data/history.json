@@ -4516,6 +4516,32 @@
       "tag": "vid-20261216-065538-hi-cloud-storage-solution",
       "status": "queued",
       "created": "2026-12-16T08:43+05:30"
+    },
+    {
+      "id": "20261216-084528-hi-debt-restructuring",
+      "title": "Debt Free CEO Flex 🪙",
+      "topic": "Debt Restructuring",
+      "canonical_en": "CEO celebrates clearing a loan with a single coin",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki mere startup ko kabhi neend nahi aati",
+      "duration": 31.55,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261216-084528-hi-debt-restructuring",
+      "status": "queued",
+      "created": "2026-12-16T11:28+05:30"
     }
   ],
   "missed_slots": [
