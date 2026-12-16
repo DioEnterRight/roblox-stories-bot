@@ -1296,6 +1296,15 @@
       "language": "hi",
       "video_id": "20261216-084528-hi-debt-restructuring",
       "created": "2026-12-16T11:28+05:30"
+    },
+    {
+      "canonical_en": "CEO builds a standing desk from a cardboard box",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "We've adopted a modular workspace to boost agile sprint velocity.",
+      "twist": "The 'desk' collapses under his laptop, revealing just a cardboard box.",
+      "language": "hi",
+      "video_id": "20261216-115901-hi-innovation-jugaad",
+      "created": "2026-12-16T15:41+05:30"
     }
   ],
   "backlog": [
@@ -1366,23 +1375,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "CEO builds a standing desk from a cardboard box",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "We've adopted a modular workspace to boost agile sprint velocity.",
-      "setup": "He assembles a makeshift desk from a large box, adjusts height, talks about ergonomics.",
-      "twist": "The 'desk' collapses under his laptop, revealing just a cardboard box.",
-      "visual_gag": "CEO standing on a wobbly cardboard box with laptop perched precariously.",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-15T15:44+05:30"
     },
     {
       "canonical_en": "CEO patches cracked laptop screen with tape as a UI upgrade",

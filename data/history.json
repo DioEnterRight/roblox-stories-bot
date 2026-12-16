@@ -4547,6 +4547,33 @@
       "tag": "vid-20261216-084528-hi-debt-restructuring",
       "status": "queued",
       "created": "2026-12-16T11:28+05:30"
+    },
+    {
+      "id": "20261216-115901-hi-innovation-jugaad",
+      "title": "Cardboard Desk Hustle 🚀",
+      "topic": "Innovation Jugaad",
+      "canonical_en": "CEO builds a standing desk from a cardboard box",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "humne agile sprint velocity badhane ke liye modular workspace apnaya hai",
+      "duration": 30.21,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261216-115901-hi-innovation-jugaad",
+      "status": "queued",
+      "created": "2026-12-16T15:41+05:30"
     }
   ],
   "missed_slots": [
