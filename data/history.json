@@ -4609,8 +4609,13 @@
       "critic_score": 5.0,
       "studio_score": 6.0,
       "tag": "vid-20261216-154406-hi-creative-laptop-repair-as-in",
-      "status": "queued",
-      "created": "2026-12-16T18:07+05:30"
+      "status": "published",
+      "created": "2026-12-16T18:07+05:30",
+      "slot": "2026-12-16 22:30",
+      "ig_media_id": "18380430346211075",
+      "ig_link": "https://www.instagram.com/reel/DhBF3ASiLj7/",
+      "ig_state": "posted",
+      "published_at": "2026-12-16T22:31+05:30"
     },
     {
       "id": "20261216-180856-en-office-lease-negotiation",
