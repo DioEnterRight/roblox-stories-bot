@@ -4611,6 +4611,33 @@
       "tag": "vid-20261216-154406-hi-creative-laptop-repair-as-in",
       "status": "queued",
       "created": "2026-12-16T18:07+05:30"
+    },
+    {
+      "id": "20261216-180856-en-office-lease-negotiation",
+      "title": "How I Cut Office Rent by 30% 🏢",
+      "topic": "Office Lease Negotiation",
+      "canonical_en": "He renegotiates the lease by moving his desk to a neighbor’s couch.",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "We just secured a thirty percent reduction in our operating lease.",
+      "duration": 26.82,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261216-180856-en-office-lease-negotiation",
+      "status": "queued",
+      "created": "2026-12-16T20:46+05:30"
     }
   ],
   "missed_slots": [

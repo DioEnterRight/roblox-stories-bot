@@ -1314,6 +1314,15 @@
       "language": "hi",
       "video_id": "20261216-154406-hi-creative-laptop-repair-as-in",
       "created": "2026-12-16T18:07+05:30"
+    },
+    {
+      "canonical_en": "He renegotiates the lease by moving his desk to a neighbor’s couch.",
+      "category": "rent and the landlord",
+      "hook": "We just secured a 30% reduction in our operating lease.",
+      "twist": "the reduction is because he stopped paying rent and now works from the neighbor’s couch",
+      "language": "en",
+      "video_id": "20261216-180856-en-office-lease-negotiation",
+      "created": "2026-12-16T20:46+05:30"
     }
   ],
   "backlog": [
@@ -1384,23 +1393,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He renegotiates the lease by moving his desk to a neighbor’s couch.",
-      "category": "rent and the landlord",
-      "hook": "We just secured a 30% reduction in our operating lease.",
-      "setup": "claims to cut rent costs",
-      "twist": "the reduction is because he stopped paying rent and now works from the neighbor’s couch",
-      "visual_gag": "CEO sitting on a couch with laptop, landlord peeking through window holding an eviction notice",
-      "scores": {
-        "funny": 8,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-16T06:53+05:30"
     },
     {
       "canonical_en": "His 'time‑blocking' hack blocks out all his work time for naps.",
