@@ -1355,7 +1355,8 @@
       "ig_media_id": "17962614843292546",
       "ig_link": "https://www.instagram.com/reel/Dgf-GEoOQmX/",
       "ig_state": "posted",
-      "published_at": "2026-12-04T01:49+05:30"
+      "published_at": "2026-12-04T01:49+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261203-184528-hi-the-founder-cancels-his-own",
@@ -4923,8 +4924,13 @@
       "critic_score": 4.0,
       "studio_score": 3.5,
       "tag": "vid-20261217-195929-en-product-launch",
-      "status": "queued",
-      "created": "2026-12-17T22:36+05:30"
+      "status": "published",
+      "created": "2026-12-17T22:36+05:30",
+      "slot": "2026-12-18 04:30",
+      "ig_media_id": "17955031947346225",
+      "ig_link": "https://www.instagram.com/reel/DhEUDwVNkCw/",
+      "ig_state": "posted",
+      "published_at": "2026-12-18T04:33+05:30"
     },
     {
       "id": "20261217-223936-en-startup-pivot",
