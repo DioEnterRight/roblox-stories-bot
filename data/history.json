@@ -4831,6 +4831,32 @@
       "tag": "vid-20261217-104649-hi-jobless-ceo-cooking-noodles",
       "status": "queued",
       "created": "2026-12-17T12:36+05:30"
+    },
+    {
+      "id": "20261217-145927-hi-liquidity-and-savings",
+      "title": "CEO's Emergency Liquidity Pool 💰",
+      "topic": "liquidity and savings",
+      "canonical_en": "the CEO calls his piggy bank savings a 'cold-storage emergency liquidity pool'",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "smart founders hamesha emergency liquidity ka ek diversified pool maintain karte hain.",
+      "duration": 35.05,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261217-145927-hi-liquidity-and-savings",
+      "status": "queued",
+      "created": "2026-12-17T17:23+05:30"
     }
   ],
   "missed_slots": [

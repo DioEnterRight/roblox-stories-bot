@@ -1377,6 +1377,15 @@
       "language": "hi",
       "video_id": "20261217-104649-hi-jobless-ceo-cooking-noodles",
       "created": "2026-12-17T12:36+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls his piggy bank savings a 'cold-storage emergency liquidity pool'",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Smart founders always keep a diversified pool of emergency liquidity.",
+      "twist": "he is smashing a clay piggy bank with a hammer to find enough change for a samosa",
+      "language": "hi",
+      "video_id": "20261217-145927-hi-liquidity-and-savings",
+      "created": "2026-12-17T17:23+05:30"
     }
   ],
   "backlog": [
@@ -1566,6 +1575,91 @@
       },
       "language": "en",
       "added": "2026-12-17T03:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he failed a local government exam on purpose to avoid the 'golden handcuffs' of job security",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I don't let standardized tests define the ceiling of my potential.",
+      "setup": "claims he strategically underperformed to maintain his entrepreneurial agility",
+      "twist": "his mark sheet shows he got 4 out of 100 in a Basic Clerk entry exam",
+      "visual_gag": "a close-up of a red-inked 'FAILED' stamp on a very simple math exam paper",
+      "scores": {
+        "funny": 9,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "hi",
+      "added": "2026-12-17T17:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls being kicked out of the building WhatsApp group a strategic exit from a legacy network",
+      "category": "the housing society WhatsApp group",
+      "hook": "Sometimes you have to exit a legacy network to protect your peace.",
+      "setup": "claims he is streamlining his high-level communications and offloading noise",
+      "twist": "he was removed from the society group for sending too many motivational quote stickers",
+      "visual_gag": "a phone screen showing 'Secretary Uncle removed you' after a flood of 'Good Morning' sun icons",
+      "scores": {
+        "funny": 9,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-17T17:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a 50% discount coupon for a luxury item he can't afford a high-yield investment credit",
+      "category": "phone payments and cashback offers",
+      "hook": "Our digital ecosystem just unlocked a high-value acquisition credit.",
+      "setup": "claims he is being rewarded with exclusive luxury procurement rights by a global partner",
+      "twist": "he won a 10% discount coupon for a 5-lakh rupee watch on a payment app",
+      "visual_gag": "the phone screen showing a 'Scratch Card' for a discount on a brand he clearly can't afford",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-17T17:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO uses a rubber band to fix his charger and calls it custom elastic hardware optimization",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "We don't buy solutions; we engineer them in-house.",
+      "setup": "claims he is deploying a proprietary elastic tension system to maintain connectivity",
+      "twist": "he has tied a thick rubber band around his phone and a broken charging cable to keep it charging",
+      "visual_gag": "a messy web of rubber bands holding a frayed wire at a very specific angle against a phone",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-17T17:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls drying his clothes in the sun 'harnessing solar energy for infrastructure maintenance'",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Our headquarters operates on 100% renewable thermal energy.",
+      "setup": "claims he is utilizing a zero-emission drying cycle for corporate assets",
+      "twist": "he is hanging his only suit jacket on a wire with a wooden clip in the balcony",
+      "visual_gag": "the box-headed CEO carefully clipping a single tie to a thin nylon rope between two chairs",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 9,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-17T17:23+05:30"
     }
   ]
 }
