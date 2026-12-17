@@ -4768,6 +4768,33 @@
       "tag": "vid-20261217-050405-hi-hiding-bank-balance-from-rel",
       "status": "queued",
       "created": "2026-12-17T07:52+05:30"
+    },
+    {
+      "id": "20261217-075408-hi-whatsapp-brag",
+      "title": "Sharma ji ke beta se aage, bedroom CEO 🚀",
+      "topic": "WhatsApp brag",
+      "canonical_en": "He boasts he outgrows Sharma ji’s son’s follower count but stays in his bedroom",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "meri growth curve sharma ji ke bete ki follower count ko bhi peeche chhod deti hai",
+      "duration": 31.34,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261217-075408-hi-whatsapp-brag",
+      "status": "queued",
+      "created": "2026-12-17T10:44+05:30"
     }
   ],
   "missed_slots": [

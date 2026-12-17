@@ -1359,6 +1359,15 @@
       "language": "hi",
       "video_id": "20261217-050405-hi-hiding-bank-balance-from-rel",
       "created": "2026-12-17T07:52+05:30"
+    },
+    {
+      "canonical_en": "He boasts he outgrows Sharma ji’s son’s follower count but stays in his bedroom",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "My growth curve eclipses Sharma ji’s son’s follower count.",
+      "twist": "He’s still in school, I’m still in my bedroom.",
+      "language": "hi",
+      "video_id": "20261217-075408-hi-whatsapp-brag",
+      "created": "2026-12-17T10:44+05:30"
     }
   ],
   "backlog": [
@@ -1548,23 +1557,6 @@
       },
       "language": "en",
       "added": "2026-12-17T03:37+05:30"
-    },
-    {
-      "canonical_en": "He boasts he outgrows Sharma ji’s son’s follower count but stays in his bedroom",
-      "category": "being compared with Sharma ji's son on the family WhatsApp group",
-      "hook": "My growth curve eclipses Sharma ji’s son’s follower count.",
-      "setup": "I brag about outpacing his social metrics.",
-      "twist": "He’s still in school, I’m still in my bedroom.",
-      "visual_gag": "WhatsApp chat showing Sharma’s son’s school photo next to CEO’s empty desk.",
-      "scores": {
-        "funny": 5,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 6,
-        "twist": 5
-      },
-      "language": "hi",
-      "added": "2026-12-17T07:52+05:30"
     }
   ]
 }
