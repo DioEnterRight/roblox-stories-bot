@@ -4957,6 +4957,32 @@
       "tag": "vid-20261217-223936-en-startup-pivot",
       "status": "queued",
       "created": "2026-12-18T01:08+05:30"
+    },
+    {
+      "id": "20261218-024325-en-ai-startup-trend",
+      "title": "AI That Prints Paper From Code 📄",
+      "topic": "AI startup trend",
+      "canonical_en": "the CEO claims his AI produces physical assets from scratch but he is cutting letters out of a magazine",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "Our AI doesn't just generate pixels; it generates physical reality.",
+      "duration": 33.69,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261218-024325-en-ai-startup-trend",
+      "status": "queued",
+      "created": "2026-12-18T05:07+05:30"
     }
   ],
   "missed_slots": [

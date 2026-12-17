@@ -1413,6 +1413,15 @@
       "language": "en",
       "video_id": "20261217-223936-en-startup-pivot",
       "created": "2026-12-18T01:08+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims his AI produces physical assets from scratch but he is cutting letters out of a magazine",
+      "category": "the AI startup trend",
+      "hook": "Our AI doesn't just generate pixels; it generates physical reality.",
+      "twist": "He is using safety scissors to cut a letter 'B' out of a colorful grocery flyer.",
+      "language": "en",
+      "video_id": "20261218-024325-en-ai-startup-trend",
+      "created": "2026-12-18T05:07+05:30"
     }
   ],
   "backlog": [
@@ -1483,23 +1492,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims his AI produces physical assets from scratch but he is cutting letters out of a magazine",
-      "category": "the AI startup trend",
-      "hook": "Our AI doesn't just generate pixels; it generates physical reality.",
-      "setup": "We’ve moved past digital-only LLMs. Our proprietary engine creates high-impact, tangible messaging assets that are impossible for the competition to ignore.",
-      "twist": "He is using safety scissors to cut a letter 'B' out of a colorful grocery flyer.",
-      "visual_gag": "A table covered in tiny paper scraps and a glue stick, with a half-finished 'Hire Me' note.",
-      "scores": {
-        "funny": 8,
-        "relatable": 6,
-        "originality": 9,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO calls drinking leftover cereal milk a proprietary high-performance nutrition stack",
