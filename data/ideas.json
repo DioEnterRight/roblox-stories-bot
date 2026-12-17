@@ -1395,6 +1395,15 @@
       "language": "en",
       "video_id": "20261217-172548-en-team-hiring",
       "created": "2026-12-17T19:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he uses physical encryption for his hardware but he just wrapped his phone in tinfoil to hide from calls",
+      "category": "product launch",
+      "hook": "Cybersecurity isn't a software problem; it’s a physical reality.",
+      "twist": "He reveals his smartphone completely wrapped in kitchen aluminum foil.",
+      "language": "en",
+      "video_id": "20261217-195929-en-product-launch",
+      "created": "2026-12-17T22:36+05:30"
     }
   ],
   "backlog": [
@@ -1465,23 +1474,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims he uses physical encryption for his hardware but he just wrapped his phone in tinfoil to hide from calls",
-      "category": "product launch",
-      "hook": "Cybersecurity isn't a software problem; it’s a physical reality.",
-      "setup": "I’ve implemented a zero-trust, analog encryption layer for all executive communications. No hacker in the world can penetrate this proprietary shield.",
-      "twist": "He reveals his smartphone completely wrapped in kitchen aluminum foil.",
-      "visual_gag": "A lumpy, shiny tinfoil brick sitting on a fancy mahogany desk.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 9,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO calls a 180-degree strategic pivot just turning his chair to face the corner of the room",

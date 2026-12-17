@@ -4893,6 +4893,32 @@
       "tag": "vid-20261217-172548-en-team-hiring",
       "status": "queued",
       "created": "2026-12-17T19:23+05:30"
+    },
+    {
+      "id": "20261217-195929-en-product-launch",
+      "title": "Physical Encryption? The Tinfoil CEO 🛡️",
+      "topic": "product launch",
+      "canonical_en": "the CEO claims he uses physical encryption for his hardware but he just wrapped his phone in tinfoil to hide from calls",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "Cybersecurity isn't a software problem; it's a physical reality.",
+      "duration": 28.2,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 3.5,
+      "tag": "vid-20261217-195929-en-product-launch",
+      "status": "queued",
+      "created": "2026-12-17T22:36+05:30"
     }
   ],
   "missed_slots": [
