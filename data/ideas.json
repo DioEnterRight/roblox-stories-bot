@@ -1386,6 +1386,15 @@
       "language": "hi",
       "video_id": "20261217-145927-hi-liquidity-and-savings",
       "created": "2026-12-17T17:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims his team has zero churn but he has just taped googly eyes onto his laundry basket",
+      "category": "team and hiring",
+      "hook": "Our retention rate is 100% because I only hire for absolute loyalty.",
+      "twist": "He pats a plastic laundry basket that has two giant googly eyes taped to the front.",
+      "language": "en",
+      "video_id": "20261217-172548-en-team-hiring",
+      "created": "2026-12-17T19:23+05:30"
     }
   ],
   "backlog": [
@@ -1456,23 +1465,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims his team has zero churn but he has just taped googly eyes onto his laundry basket",
-      "category": "team and hiring",
-      "hook": "Our retention rate is 100% because I only hire for absolute loyalty.",
-      "setup": "I don't look for resumes. I look for consistency. My head of logistics has been by my side for months and hasn't complained about the workload once.",
-      "twist": "He pats a plastic laundry basket that has two giant googly eyes taped to the front.",
-      "visual_gag": "The laundry basket is overflowing with dirty socks and has a name tag that says 'CHIEF OPERATING OFFICER'.",
-      "scores": {
-        "funny": 9,
-        "relatable": 6,
-        "originality": 8,
-        "visual": 9,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO claims he uses physical encryption for his hardware but he just wrapped his phone in tinfoil to hide from calls",

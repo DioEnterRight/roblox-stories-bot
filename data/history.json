@@ -4857,6 +4857,32 @@
       "tag": "vid-20261217-145927-hi-liquidity-and-savings",
       "status": "queued",
       "created": "2026-12-17T17:23+05:30"
+    },
+    {
+      "id": "20261217-172548-en-team-hiring",
+      "title": "Loyalty Retention: The COO is a Basket 🧺",
+      "topic": "team hiring",
+      "canonical_en": "the CEO claims his team has zero churn but he has just taped googly eyes onto his laundry basket",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "Our retention rate is 100% because I only hire for absolute loyalty.",
+      "duration": 29.8,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261217-172548-en-team-hiring",
+      "status": "queued",
+      "created": "2026-12-17T19:23+05:30"
     }
   ],
   "missed_slots": [
