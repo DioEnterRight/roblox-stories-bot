@@ -4795,6 +4795,32 @@
       "tag": "vid-20261217-075408-hi-whatsapp-brag",
       "status": "queued",
       "created": "2026-12-17T10:44+05:30"
+    },
+    {
+      "id": "20261217-104649-hi-jobless-ceo-cooking-noodles",
+      "title": "मेरा एआई क्या करता है?",
+      "topic": "jobless CEO cooking noodles",
+      "canonical_en": "Mummy asks what he does; CEO replies with buzzwords while cooking instant noodles.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "main tech ecosystem mein disruptive verticals ko scale kar raha hoon.",
+      "duration": 24.38,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261217-104649-hi-jobless-ceo-cooking-noodles",
+      "status": "queued",
+      "created": "2026-12-17T12:36+05:30"
     }
   ],
   "missed_slots": [
