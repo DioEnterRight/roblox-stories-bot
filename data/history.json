@@ -4736,6 +4736,33 @@
       "tag": "vid-20261217-015938-en-funding",
       "status": "queued",
       "created": "2026-12-17T03:37+05:30"
+    },
+    {
+      "id": "20261217-050405-hi-hiding-bank-balance-from-rel",
+      "title": "Family vs Startup Reality 💸",
+      "topic": "Hiding bank balance from relatives",
+      "canonical_en": "Relatives think he earns lakhs but his bank shows zero",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "Aaj saat figures ki deal close ki hai poori family dekh rahi hai",
+      "duration": 32.62,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261217-050405-hi-hiding-bank-balance-from-rel",
+      "status": "queued",
+      "created": "2026-12-17T07:52+05:30"
     }
   ],
   "missed_slots": [
