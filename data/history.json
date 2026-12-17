@@ -4798,8 +4798,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261217-075408-hi-whatsapp-brag",
-      "status": "queued",
-      "created": "2026-12-17T10:44+05:30"
+      "status": "published",
+      "created": "2026-12-17T10:44+05:30",
+      "slot": "2026-12-17 16:30",
+      "ig_media_id": "17948239368094102",
+      "ig_link": "https://www.instagram.com/reel/DhDBbw_MVs7/",
+      "ig_state": "posted",
+      "published_at": "2026-12-17T16:31+05:30"
     },
     {
       "id": "20261217-104649-hi-jobless-ceo-cooking-noodles",
