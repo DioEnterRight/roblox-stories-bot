@@ -1386,7 +1386,8 @@
       "ig_media_id": "18043111370889620",
       "ig_link": "https://www.instagram.com/reel/DgfpqFdBty_/",
       "ig_state": "posted",
-      "published_at": "2026-12-03T22:50+05:30"
+      "published_at": "2026-12-03T22:50+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261203-210717-en-startup-buzzwords",
@@ -4891,8 +4892,13 @@
       "critic_score": 7.0,
       "studio_score": 4.0,
       "tag": "vid-20261217-172548-en-team-hiring",
-      "status": "queued",
-      "created": "2026-12-17T19:23+05:30"
+      "status": "published",
+      "created": "2026-12-17T19:23+05:30",
+      "slot": "2026-12-18 01:30",
+      "ig_media_id": "18353526421255962",
+      "ig_link": "https://www.instagram.com/reel/DhD_T-hxD6b/",
+      "ig_state": "posted",
+      "published_at": "2026-12-18T01:32+05:30"
     },
     {
       "id": "20261217-195929-en-product-launch",
