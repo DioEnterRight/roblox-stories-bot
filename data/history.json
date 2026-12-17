@@ -4860,8 +4860,13 @@
       "critic_score": 6.0,
       "studio_score": 4.5,
       "tag": "vid-20261217-145927-hi-liquidity-and-savings",
-      "status": "queued",
-      "created": "2026-12-17T17:23+05:30"
+      "status": "published",
+      "created": "2026-12-17T17:23+05:30",
+      "slot": "2026-12-17 22:30",
+      "ig_media_id": "17932128006443411",
+      "ig_link": "https://www.instagram.com/reel/DhDqzONJ78N/",
+      "ig_state": "posted",
+      "published_at": "2026-12-17T22:33+05:30"
     },
     {
       "id": "20261217-172548-en-team-hiring",
