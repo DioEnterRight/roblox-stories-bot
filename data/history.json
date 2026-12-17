@@ -4829,8 +4829,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261217-104649-hi-jobless-ceo-cooking-noodles",
-      "status": "queued",
-      "created": "2026-12-17T12:36+05:30"
+      "status": "published",
+      "created": "2026-12-17T12:36+05:30",
+      "slot": "2026-12-17 19:30",
+      "ig_media_id": "18432578632158631",
+      "ig_link": "https://www.instagram.com/reel/DhDXdkgp6pc/",
+      "ig_state": "posted",
+      "published_at": "2026-12-17T19:44+05:30"
     },
     {
       "id": "20261217-145927-hi-liquidity-and-savings",
