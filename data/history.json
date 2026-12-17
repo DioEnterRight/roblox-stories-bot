@@ -4919,6 +4919,32 @@
       "tag": "vid-20261217-195929-en-product-launch",
       "status": "queued",
       "created": "2026-12-17T22:36+05:30"
+    },
+    {
+      "id": "20261217-223936-en-startup-pivot",
+      "title": "Executing a 180-degree strategic pivot 🔄",
+      "topic": "Startup Pivot",
+      "canonical_en": "the CEO calls a 180-degree strategic pivot just turning his chair to face the corner of the room",
+      "language": "en",
+      "format": "ceo",
+      "category": "startup buzzwords",
+      "hook_line": "A great leader always knows when the roadmap leads to a dead end.",
+      "duration": 29.12,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#5CE1FF",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261217-223936-en-startup-pivot",
+      "status": "queued",
+      "created": "2026-12-18T01:08+05:30"
     }
   ],
   "missed_slots": [

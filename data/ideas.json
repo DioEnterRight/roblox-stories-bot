@@ -1404,6 +1404,15 @@
       "language": "en",
       "video_id": "20261217-195929-en-product-launch",
       "created": "2026-12-17T22:36+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a 180-degree strategic pivot just turning his chair to face the corner of the room",
+      "category": "startup buzzwords",
+      "hook": "A great leader knows when the current roadmap leads to a dead end.",
+      "twist": "He aggressively swivels his office chair so he is facing the literal corner of the room.",
+      "language": "en",
+      "video_id": "20261217-223936-en-startup-pivot",
+      "created": "2026-12-18T01:08+05:30"
     }
   ],
   "backlog": [
@@ -1474,23 +1483,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a 180-degree strategic pivot just turning his chair to face the corner of the room",
-      "category": "startup buzzwords",
-      "hook": "A great leader knows when the current roadmap leads to a dead end.",
-      "setup": "We’ve analyzed the KPIs and realized the old direction was stagnant. Today, we executed a full 180-degree strategic pivot to change our perspective on the market.",
-      "twist": "He aggressively swivels his office chair so he is facing the literal corner of the room.",
-      "visual_gag": "He sits deadpan, staring two inches away from a dusty corner with a spiderweb.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO claims his AI produces physical assets from scratch but he is cutting letters out of a magazine",
