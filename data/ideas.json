@@ -1458,6 +1458,15 @@
       "language": "hi",
       "video_id": "20261218-135851-hi-custom-hardware-optimization",
       "created": "2026-12-18T17:43+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls drinking leftover cereal milk a proprietary high-performance nutrition stack",
+      "category": "morning routine",
+      "hook": "Empires aren't built on coffee; they're built on optimized cellular fuel.",
+      "twist": "He picks up a soggy bowl of colorful cereal and drinks the pink leftover milk.",
+      "language": "en",
+      "video_id": "20261218-175851-en-morning-routine-efficiency",
+      "created": "2026-12-18T21:38+05:30"
     }
   ],
   "backlog": [
@@ -1528,23 +1537,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls drinking leftover cereal milk a proprietary high-performance nutrition stack",
-      "category": "morning routine",
-      "hook": "Empires aren't built on coffee; they're built on optimized cellular fuel.",
-      "setup": "I’ve spent months perfecting my morning stack for maximum cognitive endurance. Most founders waste time on solid food. I prefer a pre-liquefied glucose-heavy matrix.",
-      "twist": "He picks up a soggy bowl of colorful cereal and drinks the pink leftover milk.",
-      "visual_gag": "A close-up of a bowl with three floating cereal loops and greyish-pink milk.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO calls his grocery store line 'high-velocity networking' in a high-traffic commerce hub",

@@ -5122,6 +5122,32 @@
       "tag": "vid-20261218-135851-hi-custom-hardware-optimization",
       "status": "queued",
       "created": "2026-12-18T17:43+05:30"
+    },
+    {
+      "id": "20261218-175851-en-morning-routine-efficiency",
+      "title": "My Secret Nutrition Stack 🥣",
+      "topic": "Morning routine efficiency",
+      "canonical_en": "the CEO calls drinking leftover cereal milk a proprietary high-performance nutrition stack",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "Empires aren't built on coffee; they're built on optimized cellular fuel.",
+      "duration": 30.78,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261218-175851-en-morning-routine-efficiency",
+      "status": "queued",
+      "created": "2026-12-18T21:38+05:30"
     }
   ],
   "missed_slots": [
