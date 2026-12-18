@@ -1431,6 +1431,15 @@
       "language": "hi",
       "video_id": "20261218-051323-hi-strategic-failure",
       "created": "2026-12-18T07:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls being kicked out of the building WhatsApp group a strategic exit from a legacy network",
+      "category": "the housing society WhatsApp group",
+      "hook": "Sometimes you have to exit a legacy network to protect your peace.",
+      "twist": "he was removed from the society group for sending too many motivational quote stickers",
+      "language": "hi",
+      "video_id": "20261218-085902-hi-the-jobless-ceo",
+      "created": "2026-12-18T11:16+05:30"
     }
   ],
   "backlog": [
@@ -1552,23 +1561,6 @@
       },
       "language": "en",
       "added": "2026-12-17T03:37+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls being kicked out of the building WhatsApp group a strategic exit from a legacy network",
-      "category": "the housing society WhatsApp group",
-      "hook": "Sometimes you have to exit a legacy network to protect your peace.",
-      "setup": "claims he is streamlining his high-level communications and offloading noise",
-      "twist": "he was removed from the society group for sending too many motivational quote stickers",
-      "visual_gag": "a phone screen showing 'Secretary Uncle removed you' after a flood of 'Good Morning' sun icons",
-      "scores": {
-        "funny": 9,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-17T17:23+05:30"
     },
     {
       "canonical_en": "the CEO calls a 50% discount coupon for a luxury item he can't afford a high-yield investment credit",

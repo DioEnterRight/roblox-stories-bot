@@ -5022,6 +5022,33 @@
       "tag": "vid-20261218-051323-hi-strategic-failure",
       "status": "queued",
       "created": "2026-12-18T07:23+05:30"
+    },
+    {
+      "id": "20261218-085902-hi-the-jobless-ceo",
+      "title": "Strategic Exit from Legacy Network 🚪",
+      "topic": "the jobless CEO",
+      "canonical_en": "the CEO calls being kicked out of the building WhatsApp group a strategic exit from a legacy network",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "kabhi-kabhi aapko legacy network se bahar nikalna padta hai, shanti ke liye.",
+      "duration": 35.28,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261218-085902-hi-the-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-18T11:16+05:30"
     }
   ],
   "missed_slots": [
