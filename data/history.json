@@ -1646,7 +1646,8 @@
       "ig_media_id": "18157642306531765",
       "ig_link": "https://www.instagram.com/reel/DgiMaOeK97o/",
       "ig_state": "posted",
-      "published_at": "2026-12-04T22:32+05:30"
+      "published_at": "2026-12-04T22:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261204-213127-en-hiring-process",
@@ -5120,8 +5121,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261218-135851-hi-custom-hardware-optimization",
-      "status": "queued",
-      "created": "2026-12-18T17:43+05:30"
+      "status": "published",
+      "created": "2026-12-18T17:43+05:30",
+      "slot": "2026-12-18 22:30",
+      "ig_media_id": "17983794858155311",
+      "ig_link": "https://www.instagram.com/reel/DhGPlAti3W_/",
+      "ig_state": "posted",
+      "published_at": "2026-12-18T22:33+05:30"
     },
     {
       "id": "20261218-175851-en-morning-routine-efficiency",
