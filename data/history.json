@@ -5049,6 +5049,33 @@
       "tag": "vid-20261218-085902-hi-the-jobless-ceo",
       "status": "queued",
       "created": "2026-12-18T11:16+05:30"
+    },
+    {
+      "id": "20261218-111850-hi-phone-payments",
+      "title": "CEO का 10% ऑफ कूपन डील 🤑",
+      "topic": "Phone Payments",
+      "canonical_en": "the CEO calls a 50% discount coupon for a luxury item he can't afford a high-yield investment credit",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "hamari Q3 ki projections ummeedo se behtar hain",
+      "duration": 28.05,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261218-111850-hi-phone-payments",
+      "status": "queued",
+      "created": "2026-12-18T13:16+05:30"
     }
   ],
   "missed_slots": [

@@ -1440,6 +1440,15 @@
       "language": "hi",
       "video_id": "20261218-085902-hi-the-jobless-ceo",
       "created": "2026-12-18T11:16+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a 50% discount coupon for a luxury item he can't afford a high-yield investment credit",
+      "category": "phone payments and cashback offers",
+      "hook": "Our digital ecosystem just unlocked a high-value acquisition credit.",
+      "twist": "he won a 10% discount coupon for a 5-lakh rupee watch on a payment app",
+      "language": "hi",
+      "video_id": "20261218-111850-hi-phone-payments",
+      "created": "2026-12-18T13:16+05:30"
     }
   ],
   "backlog": [
@@ -1561,23 +1570,6 @@
       },
       "language": "en",
       "added": "2026-12-17T03:37+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a 50% discount coupon for a luxury item he can't afford a high-yield investment credit",
-      "category": "phone payments and cashback offers",
-      "hook": "Our digital ecosystem just unlocked a high-value acquisition credit.",
-      "setup": "claims he is being rewarded with exclusive luxury procurement rights by a global partner",
-      "twist": "he won a 10% discount coupon for a 5-lakh rupee watch on a payment app",
-      "visual_gag": "the phone screen showing a 'Scratch Card' for a discount on a brand he clearly can't afford",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-17T17:23+05:30"
     },
     {
       "canonical_en": "the CEO uses a rubber band to fix his charger and calls it custom elastic hardware optimization",
