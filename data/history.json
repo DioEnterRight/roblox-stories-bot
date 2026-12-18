@@ -1517,7 +1517,8 @@
       "ig_media_id": "18222899392358163",
       "ig_link": "https://www.instagram.com/reel/DghQlEtKGTI/",
       "ig_state": "posted",
-      "published_at": "2026-12-04T13:49+05:30"
+      "published_at": "2026-12-04T13:49+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261204-081122-hi-the-jobless-ceo",
@@ -5053,8 +5054,13 @@
       "critic_score": 7.0,
       "studio_score": 7.0,
       "tag": "vid-20261218-085902-hi-the-jobless-ceo",
-      "status": "queued",
-      "created": "2026-12-18T11:16+05:30"
+      "status": "published",
+      "created": "2026-12-18T11:16+05:30",
+      "slot": "2026-12-18 16:30",
+      "ig_media_id": "18022943531968301",
+      "ig_link": "https://www.instagram.com/reel/DhFmY4YhXga/",
+      "ig_state": "posted",
+      "published_at": "2026-12-18T16:33+05:30"
     },
     {
       "id": "20261218-111850-hi-phone-payments",
