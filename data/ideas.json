@@ -1467,6 +1467,15 @@
       "language": "en",
       "video_id": "20261218-175851-en-morning-routine-efficiency",
       "created": "2026-12-18T21:38+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls his grocery store line 'high-velocity networking' in a high-traffic commerce hub",
+      "category": "networking events",
+      "hook": "I don't go to networking events. I go where the real liquidity flows.",
+      "twist": "He is standing in the 'Express Lane: 10 Items or Less' line holding a single onion.",
+      "language": "en",
+      "video_id": "20261218-214024-en-networking-events",
+      "created": "2026-12-18T23:44+05:30"
     }
   ],
   "backlog": [
@@ -1537,23 +1546,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls his grocery store line 'high-velocity networking' in a high-traffic commerce hub",
-      "category": "networking events",
-      "hook": "I don't go to networking events. I go where the real liquidity flows.",
-      "setup": "If you want to understand market demand, you need to be in the trenches of the high-velocity commerce hubs. The data here is raw, unfiltered, and immediate.",
-      "twist": "He is standing in the 'Express Lane: 10 Items or Less' line holding a single onion.",
-      "visual_gag": "He is wearing a suit while an annoyed clerk scans a single, loose onion.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO claims he has optimized his burn rate to zero but he is working by the light of a birthday candle",

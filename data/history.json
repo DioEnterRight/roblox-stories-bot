@@ -5154,6 +5154,32 @@
       "tag": "vid-20261218-175851-en-morning-routine-efficiency",
       "status": "queued",
       "created": "2026-12-18T21:38+05:30"
+    },
+    {
+      "id": "20261218-214024-en-networking-events",
+      "title": "High‑Velocity Networking in the Express Lane 🚀",
+      "topic": "networking events",
+      "canonical_en": "the CEO calls his grocery store line 'high-velocity networking' in a high-traffic commerce hub",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "I don't go to networking events. I go where the real liquidity flows.",
+      "duration": 30.68,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261218-214024-en-networking-events",
+      "status": "queued",
+      "created": "2026-12-18T23:44+05:30"
     }
   ],
   "missed_slots": [
