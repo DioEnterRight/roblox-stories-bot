@@ -1449,6 +1449,15 @@
       "language": "hi",
       "video_id": "20261218-111850-hi-phone-payments",
       "created": "2026-12-18T13:16+05:30"
+    },
+    {
+      "canonical_en": "the CEO uses a rubber band to fix his charger and calls it custom elastic hardware optimization",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "We don't buy solutions; we engineer them in-house.",
+      "twist": "he has tied a thick rubber band around his phone and a broken charging cable to keep it charging",
+      "language": "hi",
+      "video_id": "20261218-135851-hi-custom-hardware-optimization",
+      "created": "2026-12-18T17:43+05:30"
     }
   ],
   "backlog": [
@@ -1570,23 +1579,6 @@
       },
       "language": "en",
       "added": "2026-12-17T03:37+05:30"
-    },
-    {
-      "canonical_en": "the CEO uses a rubber band to fix his charger and calls it custom elastic hardware optimization",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "We don't buy solutions; we engineer them in-house.",
-      "setup": "claims he is deploying a proprietary elastic tension system to maintain connectivity",
-      "twist": "he has tied a thick rubber band around his phone and a broken charging cable to keep it charging",
-      "visual_gag": "a messy web of rubber bands holding a frayed wire at a very specific angle against a phone",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-17T17:23+05:30"
     },
     {
       "canonical_en": "the CEO calls drying his clothes in the sun 'harnessing solar energy for infrastructure maintenance'",

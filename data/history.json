@@ -5088,6 +5088,33 @@
       "tag": "vid-20261218-111850-hi-phone-payments",
       "status": "queued",
       "created": "2026-12-18T13:16+05:30"
+    },
+    {
+      "id": "20261218-135851-hi-custom-hardware-optimization",
+      "title": "Hardware Engineering at 2 AM 🔋",
+      "topic": "custom hardware optimization",
+      "canonical_en": "the CEO uses a rubber band to fix his charger and calls it custom elastic hardware optimization",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "hum solutions khareedte nahi, hum unhe in-house engineer karte hain",
+      "duration": 33.0,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261218-135851-hi-custom-hardware-optimization",
+      "status": "queued",
+      "created": "2026-12-18T17:43+05:30"
     }
   ],
   "missed_slots": [
