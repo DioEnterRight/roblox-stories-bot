@@ -5217,6 +5217,33 @@
       "tag": "vid-20261218-234620-en-quarterly-results",
       "status": "queued",
       "created": "2026-12-19T01:45+05:30"
+    },
+    {
+      "id": "20261219-014738-en-family-revenue-talk",
+      "title": "Scaling to Six Figures with One Apple 🍎",
+      "topic": "family revenue talk",
+      "canonical_en": "He “scales” a kitchen scale with an apple to show six‑figure revenue",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "When Mom asks about my revenue, I tell her I'm scaling to six figures.",
+      "duration": 34.28,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261219-014738-en-family-revenue-talk",
+      "status": "queued",
+      "created": "2026-12-19T04:56+05:30"
     }
   ],
   "missed_slots": [

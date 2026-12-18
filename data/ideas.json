@@ -1485,6 +1485,15 @@
       "language": "en",
       "video_id": "20261218-234620-en-quarterly-results",
       "created": "2026-12-19T01:45+05:30"
+    },
+    {
+      "canonical_en": "He “scales” a kitchen scale with an apple to show six‑figure revenue",
+      "category": "family asking about the job",
+      "hook": "When Mom asks about my revenue, I tell her I'm scaling to six figures.",
+      "twist": "He’s literally scaling a kitchen scale with a single apple on it",
+      "language": "en",
+      "video_id": "20261219-014738-en-family-revenue-talk",
+      "created": "2026-12-19T04:56+05:30"
     }
   ],
   "backlog": [
@@ -1572,6 +1581,91 @@
       },
       "language": "hi",
       "added": "2026-12-17T17:23+05:30"
+    },
+    {
+      "canonical_en": "He reduced rent by moving his desk onto the landlord’s couch",
+      "category": "rent and the landlord",
+      "hook": "Negotiated a 30% rent reduction by leveraging our strategic location.",
+      "setup": "Claims a big rent cut due to location advantage",
+      "twist": "He simply moved his desk onto the landlord’s couch",
+      "visual_gag": "CEO sitting at a laptop on a living‑room couch with a “Rent Reduced” sign taped nearby",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "He “closed” a seed round with a billboard exec who’s actually a soda ad",
+      "category": "investors and funding",
+      "hook": "Closed a seed round with a Fortune‑500 exec who saw the pitch on a billboard.",
+      "setup": "Closed seed round via billboard exposure",
+      "twist": "The “exec” is just a soda billboard with his face on it",
+      "visual_gag": "Billboard showing CEO’s photo next to a soda logo, CEO pointing proudly",
+      "scores": {
+        "funny": 8,
+        "relatable": 5,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "Payroll bonus is a single packet of instant noodles",
+      "category": "salary and payday",
+      "hook": "Payroll processed today—everyone got their performance bonus.",
+      "setup": "Announces performance bonuses for all employees",
+      "twist": "The bonus is a single packet of instant noodles",
+      "visual_gag": "Envelope opened to reveal a noodle pack with a gold‑foil “Bonus” label",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "His HQ is three stacked cardboard boxes he calls prime downtown real estate",
+      "category": "the office",
+      "hook": "Our HQ spans three floors of prime downtown real estate.",
+      "setup": "Three‑floor downtown headquarters",
+      "twist": "Three stacked cardboard boxes in his bedroom serve as the “floors”",
+      "visual_gag": "Three cardboard boxes labeled “Floor 1”, “Floor 2”, “Floor 3” with a tiny desk on top",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "His 10k followers are stick‑figure drawings on his wall",
+      "category": "social media flexing",
+      "hook": "Just hit 10k followers on my professional network, thanks to my viral thought‑leadership.",
+      "setup": "Announces 10k professional followers",
+      "twist": "Followers are 10,000 tiny stick‑figure drawings pinned to his wall",
+      "visual_gag": "Wall covered in stick‑figure icons with a big “10k” banner",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-19T04:56+05:30"
     }
   ]
 }
