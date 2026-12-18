@@ -4983,6 +4983,33 @@
       "tag": "vid-20261218-024325-en-ai-startup-trend",
       "status": "queued",
       "created": "2026-12-18T05:07+05:30"
+    },
+    {
+      "id": "20261218-051323-hi-strategic-failure",
+      "title": "CEO की फ़ेल्ड एग्जाम 🤯",
+      "topic": "Strategic Failure",
+      "canonical_en": "the CEO claims he failed a local government exam on purpose to avoid the 'golden handcuffs' of job security",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "main har subah 5 baje uthta hoon kyunki mere empire ko coffee ki zaroorat nahi",
+      "duration": 31.57,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261218-051323-hi-strategic-failure",
+      "status": "queued",
+      "created": "2026-12-18T07:23+05:30"
     }
   ],
   "missed_slots": [

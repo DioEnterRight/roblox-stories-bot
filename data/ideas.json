@@ -1422,6 +1422,15 @@
       "language": "en",
       "video_id": "20261218-024325-en-ai-startup-trend",
       "created": "2026-12-18T05:07+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he failed a local government exam on purpose to avoid the 'golden handcuffs' of job security",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I don't let standardized tests define the ceiling of my potential.",
+      "twist": "his mark sheet shows he got 4 out of 100 in a Basic Clerk entry exam",
+      "language": "hi",
+      "video_id": "20261218-051323-hi-strategic-failure",
+      "created": "2026-12-18T07:23+05:30"
     }
   ],
   "backlog": [
@@ -1543,23 +1552,6 @@
       },
       "language": "en",
       "added": "2026-12-17T03:37+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims he failed a local government exam on purpose to avoid the 'golden handcuffs' of job security",
-      "category": "relatives asking why he never cleared the competitive exam",
-      "hook": "I don't let standardized tests define the ceiling of my potential.",
-      "setup": "claims he strategically underperformed to maintain his entrepreneurial agility",
-      "twist": "his mark sheet shows he got 4 out of 100 in a Basic Clerk entry exam",
-      "visual_gag": "a close-up of a red-inked 'FAILED' stamp on a very simple math exam paper",
-      "scores": {
-        "funny": 9,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "hi",
-      "added": "2026-12-17T17:23+05:30"
     },
     {
       "canonical_en": "the CEO calls being kicked out of the building WhatsApp group a strategic exit from a legacy network",
