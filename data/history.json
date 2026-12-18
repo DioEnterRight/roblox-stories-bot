@@ -1678,7 +1678,8 @@
       "ig_media_id": "18142366837634490",
       "ig_link": "https://www.instagram.com/reel/Dgi1pusBsuw/",
       "ig_state": "posted",
-      "published_at": "2026-12-05T04:32+05:30"
+      "published_at": "2026-12-05T04:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261204-233912-en-networking-breakfast",
@@ -5182,8 +5183,13 @@
       "critic_score": 5.0,
       "studio_score": 7.0,
       "tag": "vid-20261218-214024-en-networking-events",
-      "status": "queued",
-      "created": "2026-12-18T23:44+05:30"
+      "status": "published",
+      "created": "2026-12-18T23:44+05:30",
+      "slot": "2026-12-19 04:30",
+      "ig_media_id": "18032176589867973",
+      "ig_link": "https://www.instagram.com/reel/DhG6I3ZtKnd/",
+      "ig_state": "posted",
+      "published_at": "2026-12-19T04:44+05:30"
     },
     {
       "id": "20261218-234620-en-quarterly-results",
