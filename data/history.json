@@ -5184,6 +5184,33 @@
       "tag": "vid-20261218-214024-en-networking-events",
       "status": "queued",
       "created": "2026-12-18T23:44+05:30"
+    },
+    {
+      "id": "20261218-234620-en-quarterly-results",
+      "title": "Zero Cost Utility Hack 🕯️",
+      "topic": "quarterly results",
+      "canonical_en": "the CEO claims he has optimized his burn rate to zero but he is working by the light of a birthday candle",
+      "language": "en",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "I start my day at four a.m. because the market never sleeps.",
+      "duration": 28.74,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#5CE1FF",
+        "locations": [
+          "cafe",
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261218-234620-en-quarterly-results",
+      "status": "queued",
+      "created": "2026-12-19T01:45+05:30"
     }
   ],
   "missed_slots": [

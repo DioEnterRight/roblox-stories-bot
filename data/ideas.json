@@ -1476,6 +1476,15 @@
       "language": "en",
       "video_id": "20261218-214024-en-networking-events",
       "created": "2026-12-18T23:44+05:30"
+    },
+    {
+      "canonical_en": "the CEO claims he has optimized his burn rate to zero but he is working by the light of a birthday candle",
+      "category": "quarterly results",
+      "hook": "Proficiency is what you do with capital. Mastery is what you do without it.",
+      "twist": "He is typing on a laptop that isn't plugged in, illuminated only by a single flickering birthday candle.",
+      "language": "en",
+      "video_id": "20261218-234620-en-quarterly-results",
+      "created": "2026-12-19T01:45+05:30"
     }
   ],
   "backlog": [
@@ -1546,23 +1555,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO claims he has optimized his burn rate to zero but he is working by the light of a birthday candle",
-      "category": "quarterly results",
-      "hook": "Proficiency is what you do with capital. Mastery is what you do without it.",
-      "setup": "This quarter, I’ve achieved the impossible: a zero-cost utility footprint. By eliminating reliance on legacy power grids, I’ve freed up 100% of my overhead.",
-      "twist": "He is typing on a laptop that isn't plugged in, illuminated only by a single flickering birthday candle.",
-      "visual_gag": "The room is pitch black except for the CEO’s box-head glowing in the tiny flame of a 'Number 5' candle.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 9,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-17T03:37+05:30"
     },
     {
       "canonical_en": "the CEO calls drying his clothes in the sun 'harnessing solar energy for infrastructure maintenance'",
