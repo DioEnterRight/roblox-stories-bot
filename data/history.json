@@ -1903,7 +1903,8 @@
       "ig_media_id": "18319589689304995",
       "ig_link": "https://www.instagram.com/reel/DglHO2FBCC6/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T01:44+05:30"
+      "published_at": "2026-12-06T01:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261205-195934-en-digital-detox",
@@ -1934,7 +1935,8 @@
       "ig_media_id": "18657598639043298",
       "ig_link": "https://www.instagram.com/reel/DglaTclBg6n/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T04:31+05:30"
+      "published_at": "2026-12-06T04:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261205-225853-en-productivity-hacks",
@@ -5441,8 +5443,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261219-193906-en-billboard-seed-round",
-      "status": "queued",
-      "created": "2026-12-19T21:28+05:30"
+      "status": "published",
+      "created": "2026-12-19T21:28+05:30",
+      "slot": "2026-12-20 04:30",
+      "ig_media_id": "18206928874391544",
+      "ig_link": "https://www.instagram.com/reel/DhJdje2BZVX/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T04:32+05:30"
     },
     {
       "id": "20261219-225854-en-payroll-bonus",
