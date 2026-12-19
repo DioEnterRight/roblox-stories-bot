@@ -1557,6 +1557,15 @@
       "language": "en",
       "video_id": "20261219-225854-en-payroll-bonus",
       "created": "2026-12-20T00:42+05:30"
+    },
+    {
+      "canonical_en": "His HQ is three stacked cardboard boxes he calls prime downtown real estate",
+      "category": "the office",
+      "hook": "Our HQ spans three floors of prime downtown real estate.",
+      "twist": "Three stacked cardboard boxes in his bedroom serve as the “floors”",
+      "language": "en",
+      "video_id": "20261220-015926-en-the-office",
+      "created": "2026-12-20T04:19+05:30"
     }
   ],
   "backlog": [
@@ -1627,23 +1636,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "His HQ is three stacked cardboard boxes he calls prime downtown real estate",
-      "category": "the office",
-      "hook": "Our HQ spans three floors of prime downtown real estate.",
-      "setup": "Three‑floor downtown headquarters",
-      "twist": "Three stacked cardboard boxes in his bedroom serve as the “floors”",
-      "visual_gag": "Three cardboard boxes labeled “Floor 1”, “Floor 2”, “Floor 3” with a tiny desk on top",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-19T04:56+05:30"
     },
     {
       "canonical_en": "His 10k followers are stick‑figure drawings on his wall",

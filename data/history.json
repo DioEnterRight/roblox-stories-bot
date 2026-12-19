@@ -5469,6 +5469,32 @@
       "tag": "vid-20261219-225854-en-payroll-bonus",
       "status": "queued",
       "created": "2026-12-20T00:42+05:30"
+    },
+    {
+      "id": "20261220-015926-en-the-office",
+      "title": "My 3-Story HQ Is Just Cardboard Boxes 🏢",
+      "topic": "the office",
+      "canonical_en": "His HQ is three stacked cardboard boxes he calls prime downtown real estate",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "Our HQ dominates three prime downtown floors, the skyline at my doorstep.",
+      "duration": 35.43,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261220-015926-en-the-office",
+      "status": "queued",
+      "created": "2026-12-20T04:19+05:30"
     }
   ],
   "missed_slots": [
