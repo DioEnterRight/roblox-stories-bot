@@ -5406,6 +5406,32 @@
       "tag": "vid-20261219-170722-en-rent-negotiation",
       "status": "queued",
       "created": "2026-12-19T19:28+05:30"
+    },
+    {
+      "id": "20261219-193906-en-billboard-seed-round",
+      "title": "Closing a seed round with a billboard executive 🥤",
+      "topic": "Billboard seed round",
+      "canonical_en": "He “closed” a seed round with a billboard exec who’s actually a soda ad",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I just closed a massive seed round with a Fortune Five-Hundred executive.",
+      "duration": 29.67,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261219-193906-en-billboard-seed-round",
+      "status": "queued",
+      "created": "2026-12-19T21:28+05:30"
     }
   ],
   "missed_slots": [

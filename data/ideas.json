@@ -1539,6 +1539,15 @@
       "language": "en",
       "video_id": "20261219-170722-en-rent-negotiation",
       "created": "2026-12-19T19:28+05:30"
+    },
+    {
+      "canonical_en": "He “closed” a seed round with a billboard exec who’s actually a soda ad",
+      "category": "investors and funding",
+      "hook": "Closed a seed round with a Fortune‑500 exec who saw the pitch on a billboard.",
+      "twist": "The “exec” is just a soda billboard with his face on it",
+      "language": "en",
+      "video_id": "20261219-193906-en-billboard-seed-round",
+      "created": "2026-12-19T21:28+05:30"
     }
   ],
   "backlog": [
@@ -1609,23 +1618,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He “closed” a seed round with a billboard exec who’s actually a soda ad",
-      "category": "investors and funding",
-      "hook": "Closed a seed round with a Fortune‑500 exec who saw the pitch on a billboard.",
-      "setup": "Closed seed round via billboard exposure",
-      "twist": "The “exec” is just a soda billboard with his face on it",
-      "visual_gag": "Billboard showing CEO’s photo next to a soda logo, CEO pointing proudly",
-      "scores": {
-        "funny": 8,
-        "relatable": 5,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-19T04:56+05:30"
     },
     {
       "canonical_en": "Payroll bonus is a single packet of instant noodles",
