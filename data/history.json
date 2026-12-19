@@ -5348,6 +5348,32 @@
       "tag": "vid-20261219-105935-hi-family-calls",
       "status": "queued",
       "created": "2026-12-19T13:55+05:30"
+    },
+    {
+      "id": "20261219-135720-hi-auto-negotiation",
+      "title": "Auto Ride = Convertible Note 🚗",
+      "topic": "Auto negotiation",
+      "canonical_en": "He negotiates a fare like a venture term sheet.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "chalo is ride ko convertible note ke roop mein structure karte hain, 10% discount ke saath.",
+      "duration": 34.77,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261219-135720-hi-auto-negotiation",
+      "status": "queued",
+      "created": "2026-12-19T17:05+05:30"
     }
   ],
   "missed_slots": [

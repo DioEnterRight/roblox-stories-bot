@@ -1521,6 +1521,15 @@
       "language": "hi",
       "video_id": "20261219-105935-hi-family-calls",
       "created": "2026-12-19T13:55+05:30"
+    },
+    {
+      "canonical_en": "He negotiates a fare like a venture term sheet.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "Let's structure this ride as a convertible note with a 10% discount.",
+      "twist": "The driver just shrugs and says \"Ek rupiya aur?\" while the CEO nods like a board.",
+      "language": "hi",
+      "video_id": "20261219-135720-hi-auto-negotiation",
+      "created": "2026-12-19T17:05+05:30"
     }
   ],
   "backlog": [
@@ -1676,23 +1685,6 @@
       },
       "language": "en",
       "added": "2026-12-19T04:56+05:30"
-    },
-    {
-      "canonical_en": "He negotiates a fare like a venture term sheet.",
-      "category": "bargaining with an auto driver on the street",
-      "hook": "Let's structure this ride as a convertible note with a 10% discount.",
-      "setup": "We can align on mileage KPIs and a performance bonus at the destination.",
-      "twist": "The driver just shrugs and says \"Ek rupiya aur?\" while the CEO nods like a board.",
-      "visual_gag": "Auto driver holding a sign \"Rs 10\"; CEO holding a mock term sheet.",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-19T10:17+05:30"
     }
   ]
 }
