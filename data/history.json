@@ -1839,7 +1839,8 @@
       "ig_media_id": "17977157865177854",
       "ig_link": "https://www.instagram.com/reel/Dgkd9KJqL_g/",
       "ig_state": "posted",
-      "published_at": "2026-12-05T19:44+05:30"
+      "published_at": "2026-12-05T19:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261205-135832-hi-housing-society-whatsapp-gro",
@@ -5346,8 +5347,13 @@
       "critic_score": 6.0,
       "studio_score": 7.0,
       "tag": "vid-20261219-105935-hi-family-calls",
-      "status": "queued",
-      "created": "2026-12-19T13:55+05:30"
+      "status": "published",
+      "created": "2026-12-19T13:55+05:30",
+      "slot": "2026-12-19 19:30",
+      "ig_media_id": "17984891727140053",
+      "ig_link": "https://www.instagram.com/reel/DhIhJ8XirHU/",
+      "ig_state": "posted",
+      "published_at": "2026-12-19T19:44+05:30"
     },
     {
       "id": "20261219-135720-hi-auto-negotiation",
