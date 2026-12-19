@@ -5374,6 +5374,32 @@
       "tag": "vid-20261219-135720-hi-auto-negotiation",
       "status": "queued",
       "created": "2026-12-19T17:05+05:30"
+    },
+    {
+      "id": "20261219-170722-en-rent-negotiation",
+      "title": "How to lower your rent 📉",
+      "topic": "rent negotiation",
+      "canonical_en": "He reduced rent by moving his desk onto the landlord’s couch",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "I closed a fifty thousand dollar rent deal before my coffee even cooled.",
+      "duration": 31.15,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261219-170722-en-rent-negotiation",
+      "status": "queued",
+      "created": "2026-12-19T19:28+05:30"
     }
   ],
   "missed_slots": [

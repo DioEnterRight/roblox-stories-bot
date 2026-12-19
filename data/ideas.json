@@ -1530,6 +1530,15 @@
       "language": "hi",
       "video_id": "20261219-135720-hi-auto-negotiation",
       "created": "2026-12-19T17:05+05:30"
+    },
+    {
+      "canonical_en": "He reduced rent by moving his desk onto the landlord’s couch",
+      "category": "rent and the landlord",
+      "hook": "Negotiated a 30% rent reduction by leveraging our strategic location.",
+      "twist": "He simply moved his desk onto the landlord’s couch",
+      "language": "en",
+      "video_id": "20261219-170722-en-rent-negotiation",
+      "created": "2026-12-19T19:28+05:30"
     }
   ],
   "backlog": [
@@ -1600,23 +1609,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "He reduced rent by moving his desk onto the landlord’s couch",
-      "category": "rent and the landlord",
-      "hook": "Negotiated a 30% rent reduction by leveraging our strategic location.",
-      "setup": "Claims a big rent cut due to location advantage",
-      "twist": "He simply moved his desk onto the landlord’s couch",
-      "visual_gag": "CEO sitting at a laptop on a living‑room couch with a “Rent Reduced” sign taped nearby",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-19T04:56+05:30"
     },
     {
       "canonical_en": "He “closed” a seed round with a billboard exec who’s actually a soda ad",
