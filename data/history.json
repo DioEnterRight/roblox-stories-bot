@@ -5410,8 +5410,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261219-170722-en-rent-negotiation",
-      "status": "queued",
-      "created": "2026-12-19T19:28+05:30"
+      "status": "published",
+      "created": "2026-12-19T19:28+05:30",
+      "slot": "2026-12-20 01:30",
+      "ig_media_id": "18505595740107763",
+      "ig_link": "https://www.instagram.com/reel/DhJI5piMX27/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T01:32+05:30"
     },
     {
       "id": "20261219-193906-en-billboard-seed-round",
