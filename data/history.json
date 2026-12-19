@@ -5315,6 +5315,33 @@
       "tag": "vid-20261219-075013-hi-practicing-a-pitch-to-a-pill",
       "status": "queued",
       "created": "2026-12-19T10:17+05:30"
+    },
+    {
+      "id": "20261219-105935-hi-family-calls",
+      "title": "Mom ki Call, CEO ka Scale 😂",
+      "topic": "family calls",
+      "canonical_en": "He answers family calls with buzzwords while his bank shows zero.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "hello main apna personal brand global heights tak scale kar raha hoon",
+      "duration": 31.08,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261219-105935-hi-family-calls",
+      "status": "queued",
+      "created": "2026-12-19T13:55+05:30"
     }
   ],
   "missed_slots": [

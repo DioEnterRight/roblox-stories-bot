@@ -1512,6 +1512,15 @@
       "language": "hi",
       "video_id": "20261219-075013-hi-practicing-a-pitch-to-a-pill",
       "created": "2026-12-19T10:17+05:30"
+    },
+    {
+      "canonical_en": "He answers family calls with buzzwords while his bank shows zero.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "Hello, I'm scaling my personal brand to global heights.",
+      "twist": "All he's scaling is the volume of his mom's complaints.",
+      "language": "hi",
+      "video_id": "20261219-105935-hi-family-calls",
+      "created": "2026-12-19T13:55+05:30"
     }
   ],
   "backlog": [
@@ -1667,23 +1676,6 @@
       },
       "language": "en",
       "added": "2026-12-19T04:56+05:30"
-    },
-    {
-      "canonical_en": "He answers family calls with buzzwords while his bank shows zero.",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "Hello, I'm scaling my personal brand to global heights.",
-      "setup": "I closed a silent round of funding and my revenue curve is exponential.",
-      "twist": "All he's scaling is the volume of his mom's complaints.",
-      "visual_gag": "Phone screen shows mom's text \"Job kahan hai?\" while he holds a toy microphone.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-19T10:17+05:30"
     },
     {
       "canonical_en": "He negotiates a fare like a venture term sheet.",
