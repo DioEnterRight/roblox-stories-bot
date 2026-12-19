@@ -1494,6 +1494,15 @@
       "language": "en",
       "video_id": "20261219-014738-en-family-revenue-talk",
       "created": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls drying his clothes in the sun 'harnessing solar energy for infrastructure maintenance'",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Our headquarters operates on 100% renewable thermal energy.",
+      "twist": "he is hanging his only suit jacket on a wire with a wooden clip in the balcony",
+      "language": "hi",
+      "video_id": "20261219-050214-hi-renewable-innovation",
+      "created": "2026-12-19T07:47+05:30"
     }
   ],
   "backlog": [
@@ -1564,23 +1573,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls drying his clothes in the sun 'harnessing solar energy for infrastructure maintenance'",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "Our headquarters operates on 100% renewable thermal energy.",
-      "setup": "claims he is utilizing a zero-emission drying cycle for corporate assets",
-      "twist": "he is hanging his only suit jacket on a wire with a wooden clip in the balcony",
-      "visual_gag": "the box-headed CEO carefully clipping a single tie to a thin nylon rope between two chairs",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 9,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-17T17:23+05:30"
     },
     {
       "canonical_en": "He reduced rent by moving his desk onto the landlord’s couch",

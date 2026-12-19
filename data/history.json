@@ -5250,6 +5250,33 @@
       "tag": "vid-20261219-014738-en-family-revenue-talk",
       "status": "queued",
       "created": "2026-12-19T04:56+05:30"
+    },
+    {
+      "id": "20261219-050214-hi-renewable-innovation",
+      "title": "Solar Power CEO: Tie Drying Innovation 🌞",
+      "topic": "Renewable Innovation",
+      "canonical_en": "the CEO calls drying his clothes in the sun 'harnessing solar energy for infrastructure maintenance'",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "main subah 5 baje uthta hun kyuki meri tie ko solar charging chahiye.",
+      "duration": 29.03,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261219-050214-hi-renewable-innovation",
+      "status": "queued",
+      "created": "2026-12-19T07:47+05:30"
     }
   ],
   "missed_slots": [
