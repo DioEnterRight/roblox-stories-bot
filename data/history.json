@@ -5277,6 +5277,32 @@
       "tag": "vid-20261219-050214-hi-renewable-innovation",
       "status": "queued",
       "created": "2026-12-19T07:47+05:30"
+    },
+    {
+      "id": "20261219-075013-hi-practicing-a-pitch-to-a-pill",
+      "title": "मेरा नेक्स्ट बिग प्रोडक्ट! 🚀",
+      "topic": "Practicing a pitch to a pillow",
+      "canonical_en": "He rehearses a Shark Tank pitch to his pillow.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "ek aisa platform sochiye jo har frustrated worker ki har aah ko monetize kare.",
+      "duration": 29.31,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261219-075013-hi-practicing-a-pitch-to-a-pill",
+      "status": "queued",
+      "created": "2026-12-19T10:17+05:30"
     }
   ],
   "missed_slots": [

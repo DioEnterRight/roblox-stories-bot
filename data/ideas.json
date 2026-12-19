@@ -1503,6 +1503,15 @@
       "language": "hi",
       "video_id": "20261219-050214-hi-renewable-innovation",
       "created": "2026-12-19T07:47+05:30"
+    },
+    {
+      "canonical_en": "He rehearses a Shark Tank pitch to his pillow.",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Imagine a platform that monetizes every sigh of a frustrated worker.",
+      "twist": "His only audience is a pillow with a stitched \"Investor\" logo.",
+      "language": "hi",
+      "video_id": "20261219-075013-hi-practicing-a-pitch-to-a-pill",
+      "created": "2026-12-19T10:17+05:30"
     }
   ],
   "backlog": [
@@ -1658,6 +1667,40 @@
       },
       "language": "en",
       "added": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "He answers family calls with buzzwords while his bank shows zero.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "Hello, I'm scaling my personal brand to global heights.",
+      "setup": "I closed a silent round of funding and my revenue curve is exponential.",
+      "twist": "All he's scaling is the volume of his mom's complaints.",
+      "visual_gag": "Phone screen shows mom's text \"Job kahan hai?\" while he holds a toy microphone.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 6,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-19T10:17+05:30"
+    },
+    {
+      "canonical_en": "He negotiates a fare like a venture term sheet.",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "Let's structure this ride as a convertible note with a 10% discount.",
+      "setup": "We can align on mileage KPIs and a performance bonus at the destination.",
+      "twist": "The driver just shrugs and says \"Ek rupiya aur?\" while the CEO nods like a board.",
+      "visual_gag": "Auto driver holding a sign \"Rs 10\"; CEO holding a mock term sheet.",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-19T10:17+05:30"
     }
   ]
 }
