@@ -1710,7 +1710,8 @@
       "ig_media_id": "17996205330083754",
       "ig_link": "https://www.instagram.com/reel/DgjKG3ex1j4/",
       "ig_state": "posted",
-      "published_at": "2026-12-05T07:31+05:30"
+      "published_at": "2026-12-05T07:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261205-013902-en-real-estate-negotiation",
@@ -5215,8 +5216,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261218-234620-en-quarterly-results",
-      "status": "queued",
-      "created": "2026-12-19T01:45+05:30"
+      "status": "published",
+      "created": "2026-12-19T01:45+05:30",
+      "slot": "2026-12-19 07:30",
+      "ig_media_id": "18011472251790955",
+      "ig_link": "https://www.instagram.com/reel/DhHOvUDBJKI/",
+      "ig_state": "posted",
+      "published_at": "2026-12-19T07:44+05:30"
     },
     {
       "id": "20261219-014738-en-family-revenue-talk",
