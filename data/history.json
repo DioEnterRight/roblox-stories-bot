@@ -1775,7 +1775,8 @@
       "ig_media_id": "18343329526260751",
       "ig_link": "https://www.instagram.com/reel/DgjzS-ZIPOg/",
       "ig_state": "posted",
-      "published_at": "2026-12-05T13:31+05:30"
+      "published_at": "2026-12-05T13:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261205-075906-hi-procurement-negotiation",
@@ -5281,8 +5282,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261219-050214-hi-renewable-innovation",
-      "status": "queued",
-      "created": "2026-12-19T07:47+05:30"
+      "status": "published",
+      "created": "2026-12-19T07:47+05:30",
+      "slot": "2026-12-19 13:30",
+      "ig_media_id": "18136335764486595",
+      "ig_link": "https://www.instagram.com/reel/DhH2bssxUY0/",
+      "ig_state": "posted",
+      "published_at": "2026-12-19T13:31+05:30"
     },
     {
       "id": "20261219-075013-hi-practicing-a-pitch-to-a-pill",
