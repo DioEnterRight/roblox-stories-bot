@@ -5438,6 +5438,32 @@
       "tag": "vid-20261219-193906-en-billboard-seed-round",
       "status": "queued",
       "created": "2026-12-19T21:28+05:30"
+    },
+    {
+      "id": "20261219-225854-en-payroll-bonus",
+      "title": "Approved $10k Bonuses 🍜",
+      "topic": "Payroll Bonus",
+      "canonical_en": "Payroll bonus is a single packet of instant noodles",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I just approved a tenthousand dollar bonus for every employee in under a minute.",
+      "duration": 29.12,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "funk",
+        "accent": "#FF9D2E",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261219-225854-en-payroll-bonus",
+      "status": "queued",
+      "created": "2026-12-20T00:42+05:30"
     }
   ],
   "missed_slots": [

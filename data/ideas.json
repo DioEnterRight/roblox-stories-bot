@@ -1548,6 +1548,15 @@
       "language": "en",
       "video_id": "20261219-193906-en-billboard-seed-round",
       "created": "2026-12-19T21:28+05:30"
+    },
+    {
+      "canonical_en": "Payroll bonus is a single packet of instant noodles",
+      "category": "salary and payday",
+      "hook": "Payroll processed today—everyone got their performance bonus.",
+      "twist": "The bonus is a single packet of instant noodles",
+      "language": "en",
+      "video_id": "20261219-225854-en-payroll-bonus",
+      "created": "2026-12-20T00:42+05:30"
     }
   ],
   "backlog": [
@@ -1618,23 +1627,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "Payroll bonus is a single packet of instant noodles",
-      "category": "salary and payday",
-      "hook": "Payroll processed today—everyone got their performance bonus.",
-      "setup": "Announces performance bonuses for all employees",
-      "twist": "The bonus is a single packet of instant noodles",
-      "visual_gag": "Envelope opened to reveal a noodle pack with a gold‑foil “Bonus” label",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-19T04:56+05:30"
     },
     {
       "canonical_en": "His HQ is three stacked cardboard boxes he calls prime downtown real estate",
