@@ -1629,6 +1629,15 @@
       "language": "en",
       "video_id": "20261220-225839-en-server-cooling",
       "created": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls flipping a coin his proprietary predictive market AI",
+      "category": "the AI startup trend",
+      "hook": "Our AI doesn't just analyze the future; it determines it.",
+      "twist": "He flips a rusty coin to decide if he should buy a loaf of bread or a pack of gum.",
+      "language": "en",
+      "video_id": "20261221-020033-en-ai-startup-hype",
+      "created": "2026-12-21T03:54+05:30"
     }
   ],
   "backlog": [
@@ -1767,23 +1776,6 @@
       },
       "language": "hi",
       "added": "2026-12-20T13:19+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls flipping a coin his proprietary predictive market AI",
-      "category": "the AI startup trend",
-      "hook": "Our AI doesn't just analyze the future; it determines it.",
-      "setup": "claims his neural network uses a binary-outcome engine to mitigate risk",
-      "twist": "He flips a rusty coin to decide if he should buy a loaf of bread or a pack of gum.",
-      "visual_gag": "A hand-drawn chart on a pizza box labeled 'Neural Logic' with an arrow pointing to a coin.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-21T01:58+05:30"
     },
     {
       "canonical_en": "the CEO calls eating free supermarket samples a high-net-worth networking mixer",

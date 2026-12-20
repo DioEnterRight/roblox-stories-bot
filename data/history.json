@@ -5730,6 +5730,33 @@
       "tag": "vid-20261220-225839-en-server-cooling",
       "status": "queued",
       "created": "2026-12-21T01:58+05:30"
+    },
+    {
+      "id": "20261221-020033-en-ai-startup-hype",
+      "title": "Coin‑Flipping AI: My Predictive Market Secret 🤖",
+      "topic": "AI startup hype",
+      "canonical_en": "the CEO calls flipping a coin his proprietary predictive market AI",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "Our AI doesn't just analyze the future; it determines it.",
+      "duration": 26.41,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261221-020033-en-ai-startup-hype",
+      "status": "queued",
+      "created": "2026-12-21T03:54+05:30"
     }
   ],
   "missed_slots": [
