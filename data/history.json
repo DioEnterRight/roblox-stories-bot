@@ -5703,6 +5703,33 @@
       "tag": "vid-20261220-202711-en-morning-routine",
       "status": "queued",
       "created": "2026-12-20T21:57+05:30"
+    },
+    {
+      "id": "20261220-225839-en-server-cooling",
+      "title": "My secret for 100% cooling efficiency ❄️",
+      "topic": "server cooling",
+      "canonical_en": "the CEO calls putting his laptop in the fridge a data center cooling optimization",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "Legacy firms waste millions on server maintenance; I prefer lean infrastructure.",
+      "duration": 35.43,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261220-225839-en-server-cooling",
+      "status": "queued",
+      "created": "2026-12-21T01:58+05:30"
     }
   ],
   "missed_slots": [

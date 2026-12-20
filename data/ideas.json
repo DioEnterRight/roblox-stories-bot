@@ -1620,6 +1620,15 @@
       "language": "en",
       "video_id": "20261220-202711-en-morning-routine",
       "created": "2026-12-20T21:57+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls putting his laptop in the fridge a data center cooling optimization",
+      "category": "the office",
+      "hook": "Legacy firms waste millions on server maintenance; I prefer lean infrastructure.",
+      "twist": "He is clearing a space between a carton of milk and a half-eaten onion to store his laptop.",
+      "language": "en",
+      "video_id": "20261220-225839-en-server-cooling",
+      "created": "2026-12-21T01:58+05:30"
     }
   ],
   "backlog": [
@@ -1758,6 +1767,108 @@
       },
       "language": "hi",
       "added": "2026-12-20T13:19+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls flipping a coin his proprietary predictive market AI",
+      "category": "the AI startup trend",
+      "hook": "Our AI doesn't just analyze the future; it determines it.",
+      "setup": "claims his neural network uses a binary-outcome engine to mitigate risk",
+      "twist": "He flips a rusty coin to decide if he should buy a loaf of bread or a pack of gum.",
+      "visual_gag": "A hand-drawn chart on a pizza box labeled 'Neural Logic' with an arrow pointing to a coin.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls eating free supermarket samples a high-net-worth networking mixer",
+      "category": "networking events",
+      "hook": "I only network with individuals who bring immediate value to the table.",
+      "setup": "claims he is at an exclusive invite-only mixer for industry heavyweights",
+      "twist": "He is standing at a supermarket free-sample kiosk eating a cube of cheese on a toothpick.",
+      "visual_gag": "A close-up of his box-head nodding seriously at a grocery store employee in a hairnet.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a public bus his high-traffic mobile coworking space",
+      "category": "the office",
+      "hook": "Static offices are for the uninspired; my headquarters is constantly in motion.",
+      "setup": "claims he is working from a high-velocity urban tech hub with built-in logistics",
+      "twist": "He is sitting on a crowded public bus, using a stranger's shoulder as a mousepad.",
+      "visual_gag": "The CEO trying to type on a laptop while the bus driver shouts 'move to the back'.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a park bench 'hot desking in a green-certified eco-campus'",
+      "category": "the office",
+      "hook": "Most CEOs pay for air conditioning; I prefer a carbon-neutral climate strategy.",
+      "setup": "claims his team has moved to a sustainable, open-air campus to boost mental clarity",
+      "twist": "He is being chased off a park bench by a gardener with a leaf blower.",
+      "visual_gag": "The CEO holding his tie down in the wind while trying to catch flying papers.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a stray cat his new Chief Security Officer with territorial expertise",
+      "category": "team and hiring",
+      "hook": "I don't hire resumes, I hire instincts.",
+      "setup": "claims he just onboarded a specialist in perimeter defense and threat detection",
+      "twist": "He is trying to shake hands with a stray cat sitting on his porch.",
+      "visual_gag": "The cat hissing at him while he holds a tiny cardboard 'CSO' badge up to it.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls his mom's 'clean your room' text a push notification from the landlord",
+      "category": "rent and the landlord",
+      "hook": "Communication with the facility owner must be handled with extreme diplomacy.",
+      "setup": "claims he is reviewing a formal compliance notice regarding his primary operations hub",
+      "twist": "It is a WhatsApp message from 'Mummy' saying 'Pick up your dirty socks or no dinner'.",
+      "visual_gag": "A high-tech looking 'Analysis' screen that is actually just a zoomed-in blurry photo of a laundry pile.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 6,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-21T01:58+05:30"
     }
   ]
 }
