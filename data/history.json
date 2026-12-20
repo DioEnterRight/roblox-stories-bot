@@ -2064,7 +2064,8 @@
       "ig_media_id": "18133976830694333",
       "ig_link": "https://www.instagram.com/reel/DgmuG1VhmG9/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T16:44+05:30"
+      "published_at": "2026-12-06T16:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261206-110438-hi-festive-shopping-and-bonus",
@@ -2095,7 +2096,8 @@
       "ig_media_id": "17957242596316492",
       "ig_link": "https://www.instagram.com/reel/DgnBYKohVa3/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T19:32+05:30"
+      "published_at": "2026-12-06T19:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261206-135838-hi-negotiating-rent-with-landlo",
@@ -5603,8 +5605,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261220-105855-hi-salary-day",
-      "status": "queued",
-      "created": "2026-12-20T13:19+05:30"
+      "status": "published",
+      "created": "2026-12-20T13:19+05:30",
+      "slot": "2026-12-20 19:30",
+      "ig_media_id": "18223627543348781",
+      "ig_link": "https://www.instagram.com/reel/DhLEfmBJGgE/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T19:32+05:30"
     },
     {
       "id": "20261220-135856-hi-water-cooling-ceo",
