@@ -5535,6 +5535,33 @@
       "tag": "vid-20261220-050255-hi-jobless-ceo",
       "status": "queued",
       "created": "2026-12-20T08:06+05:30"
+    },
+    {
+      "id": "20261220-080811-hi-market-dashboard-cricket-twi",
+      "title": "CEO ka Cricket Dashboard 📈",
+      "topic": "market dashboard cricket twist",
+      "canonical_en": "His real‑time market dashboard is actually a cricket score app.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook_line": "main paanch baje uthta hoon kyunki market ki dhadkan mere finger mein hai",
+      "duration": 31.91,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.5,
+      "tag": "vid-20261220-080811-hi-market-dashboard-cricket-twi",
+      "status": "queued",
+      "created": "2026-12-20T10:07+05:30"
     }
   ],
   "missed_slots": [

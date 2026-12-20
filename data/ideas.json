@@ -1575,6 +1575,15 @@
       "language": "hi",
       "video_id": "20261220-050255-hi-jobless-ceo",
       "created": "2026-12-20T08:06+05:30"
+    },
+    {
+      "canonical_en": "His real‑time market dashboard is actually a cricket score app.",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook": "I keep my finger on the market pulse, literally.",
+      "twist": "The dashboard is a cricket live‑score app.",
+      "language": "hi",
+      "video_id": "20261220-080811-hi-market-dashboard-cricket-twi",
+      "created": "2026-12-20T10:07+05:30"
     }
   ],
   "backlog": [
@@ -1662,23 +1671,6 @@
       },
       "language": "en",
       "added": "2026-12-19T04:56+05:30"
-    },
-    {
-      "canonical_en": "His real‑time market dashboard is actually a cricket score app.",
-      "category": "checking the cricket score on his phone during office hours",
-      "hook": "I keep my finger on the market pulse, literally.",
-      "setup": "He describes real‑time analytics dashboards driving decisions.",
-      "twist": "The dashboard is a cricket live‑score app.",
-      "visual_gag": "Laptop screen split: left a spreadsheet, right a live cricket scoreboard with \"Current Run Rate\".",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-20T08:06+05:30"
     }
   ]
 }
