@@ -1593,6 +1593,15 @@
       "language": "hi",
       "video_id": "20261220-105855-hi-salary-day",
       "created": "2026-12-20T13:19+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls filling water bottles for his mom 'managing liquid cooling infrastructure'.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "As a founder, I don’t outsource the most critical parts of my hardware maintenance.",
+      "twist": "He is filling ten plastic water bottles from the kitchen filter while his mom yells in the background.",
+      "language": "hi",
+      "video_id": "20261220-135856-hi-water-cooling-ceo",
+      "created": "2026-12-20T17:12+05:30"
     }
   ],
   "backlog": [
@@ -1680,23 +1689,6 @@
       },
       "language": "en",
       "added": "2026-12-19T04:56+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls filling water bottles for his mom 'managing liquid cooling infrastructure'.",
-      "category": "mummy calling to ask what he actually does",
-      "hook": "As a founder, I don’t outsource the most critical parts of my hardware maintenance.",
-      "setup": "He claims he is personally overseeing the replenishment of primary liquid cooling reservoirs for the HQ.",
-      "twist": "He is filling ten plastic water bottles from the kitchen filter while his mom yells in the background.",
-      "visual_gag": "A row of mismatched plastic bottles being filled at a slow-running tap.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-20T13:19+05:30"
     },
     {
       "canonical_en": "The CEO calls eating free samples at the supermarket 'collecting micro-dividends'.",

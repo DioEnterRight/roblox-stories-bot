@@ -5605,6 +5605,33 @@
       "tag": "vid-20261220-105855-hi-salary-day",
       "status": "queued",
       "created": "2026-12-20T13:19+05:30"
+    },
+    {
+      "id": "20261220-135856-hi-water-cooling-ceo",
+      "title": "Liquid CEO ka Water Bottles Ka Game 💧",
+      "topic": "Water Cooling CEO",
+      "canonical_en": "The CEO calls filling water bottles for his mom 'managing liquid cooling infrastructure'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "jab main CEO ban gaya, maine hardware ko khud manage kiya.",
+      "duration": 34.28,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261220-135856-hi-water-cooling-ceo",
+      "status": "queued",
+      "created": "2026-12-20T17:12+05:30"
     }
   ],
   "missed_slots": [
