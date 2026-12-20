@@ -14,15 +14,15 @@
     }
   },
   "2026-12": {
-    "calls": 1144,
-    "prompt_tokens": 2451902,
-    "completion_tokens": 1365743,
+    "calls": 1154,
+    "prompt_tokens": 2474082,
+    "completion_tokens": 1381578,
     "by_model": {
-      "groq/openai/gpt-oss-120b": 294,
-      "ovh/Meta-Llama-3_3-70B-Instruct": 24,
-      "ovh/gpt-oss-120b": 43,
-      "google/gemini-2.5-flash-lite": 228,
-      "google/gemini-3-flash-preview": 331,
+      "groq/openai/gpt-oss-120b": 297,
+      "ovh/Meta-Llama-3_3-70B-Instruct": 25,
+      "ovh/gpt-oss-120b": 44,
+      "google/gemini-2.5-flash-lite": 232,
+      "google/gemini-3-flash-preview": 332,
       "google/gemini-3.6-flash": 1,
       "google/gemini-3.1-flash-lite": 1,
       "ovh/Qwen3.6-27B": 1,

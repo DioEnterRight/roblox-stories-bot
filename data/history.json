@@ -5508,6 +5508,33 @@
       "tag": "vid-20261220-015926-en-the-office",
       "status": "queued",
       "created": "2026-12-20T04:19+05:30"
+    },
+    {
+      "id": "20261220-050255-hi-jobless-ceo",
+      "title": "UPSC se EdTech Pivot 😂",
+      "topic": "jobless CEO",
+      "canonical_en": "He claims an edtech pivot after intentionally failing the UPSC.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "maine UPSC chhodkar edtech mein kranti lane ki sochi",
+      "duration": 29.42,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "apartment",
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261220-050255-hi-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-20T08:06+05:30"
     }
   ],
   "missed_slots": [
