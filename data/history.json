@@ -5572,8 +5572,13 @@
       "critic_score": 7.0,
       "studio_score": 6.5,
       "tag": "vid-20261220-080811-hi-market-dashboard-cricket-twi",
-      "status": "queued",
-      "created": "2026-12-20T10:07+05:30"
+      "status": "published",
+      "created": "2026-12-20T10:07+05:30",
+      "slot": "2026-12-20 16:30",
+      "ig_media_id": "17925046767242364",
+      "ig_link": "https://www.instagram.com/reel/DhKv2DgMdai/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T16:31+05:30"
     },
     {
       "id": "20261220-105855-hi-salary-day",
