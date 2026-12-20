@@ -2000,7 +2000,8 @@
       "ig_media_id": "18405711787205670",
       "ig_link": "https://www.instagram.com/reel/DgmDkNExRb_/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T10:32+05:30"
+      "published_at": "2026-12-06T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261206-050045-hi-phone-payments-and-cashback",
@@ -2031,7 +2032,8 @@
       "ig_media_id": "18002789496045068",
       "ig_link": "https://www.instagram.com/reel/DgmYHj4zyBi/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T13:31+05:30"
+      "published_at": "2026-12-06T13:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261206-075525-hi-tech-innovation-parody",
@@ -5538,8 +5540,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20261220-050255-hi-jobless-ceo",
-      "status": "queued",
-      "created": "2026-12-20T08:06+05:30"
+      "status": "published",
+      "created": "2026-12-20T08:06+05:30",
+      "slot": "2026-12-20 13:30",
+      "ig_media_id": "18124963313471296",
+      "ig_link": "https://www.instagram.com/reel/DhKcpxoTWX-/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T13:44+05:30"
     },
     {
       "id": "20261220-080811-hi-market-dashboard-cricket-twi",
