@@ -5506,8 +5506,13 @@
       "critic_score": 8.0,
       "studio_score": 7.0,
       "tag": "vid-20261220-015926-en-the-office",
-      "status": "queued",
-      "created": "2026-12-20T04:19+05:30"
+      "status": "published",
+      "created": "2026-12-20T04:19+05:30",
+      "slot": "2026-12-20 10:30",
+      "ig_media_id": "18153843394571656",
+      "ig_link": "https://www.instagram.com/reel/DhKGopMK7_u/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T10:31+05:30"
     },
     {
       "id": "20261220-050255-hi-jobless-ceo",
