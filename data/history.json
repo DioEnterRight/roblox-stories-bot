@@ -5567,6 +5567,32 @@
       "tag": "vid-20261220-080811-hi-market-dashboard-cricket-twi",
       "status": "queued",
       "created": "2026-12-20T10:07+05:30"
+    },
+    {
+      "id": "20261220-105855-hi-salary-day",
+      "title": "Unlocking Dormant Capital Like a Pro 💰",
+      "topic": "salary day",
+      "canonical_en": "The CEO calls finding loose change in a kitchen jar 'unlocking dormant capital'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "main paanch baje uthta hoon kyunki entrepreneurhip kabhi soti nahi",
+      "duration": 34.47,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261220-105855-hi-salary-day",
+      "status": "queued",
+      "created": "2026-12-20T13:19+05:30"
     }
   ],
   "missed_slots": [

@@ -1584,6 +1584,15 @@
       "language": "hi",
       "video_id": "20261220-080811-hi-market-dashboard-cricket-twi",
       "created": "2026-12-20T10:07+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls finding loose change in a kitchen jar 'unlocking dormant capital'.",
+      "category": "salary day and monthly loan instalments",
+      "hook": "On payout days, I perform a thorough audit to unlock dormant capital hidden within our physical infrastructure.",
+      "twist": "He is using a spoon to fish for 2-rupee coins at the bottom of an old pickle jar.",
+      "language": "hi",
+      "video_id": "20261220-105855-hi-salary-day",
+      "created": "2026-12-20T13:19+05:30"
     }
   ],
   "backlog": [
@@ -1671,6 +1680,91 @@
       },
       "language": "en",
       "added": "2026-12-19T04:56+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls filling water bottles for his mom 'managing liquid cooling infrastructure'.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "As a founder, I don’t outsource the most critical parts of my hardware maintenance.",
+      "setup": "He claims he is personally overseeing the replenishment of primary liquid cooling reservoirs for the HQ.",
+      "twist": "He is filling ten plastic water bottles from the kitchen filter while his mom yells in the background.",
+      "visual_gag": "A row of mismatched plastic bottles being filled at a slow-running tap.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-20T13:19+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls eating free samples at the supermarket 'collecting micro-dividends'.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "I don't wait for the fiscal year to end to collect my dividends; I take them in real-time.",
+      "setup": "He claims he is performing a multi-channel taste-test audit of emerging FMCG consumer goods.",
+      "twist": "He is looping around a supermarket sample counter three times to get free cubes of cheese.",
+      "visual_gag": "The CEO’s hand reaching for a toothpick with a tiny piece of food while a security guard watches.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-20T13:19+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls sharing one tea at a stall 'a high-level cross-functional sync'.",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook": "We don’t believe in bloated corporate overhead; we keep our sync-ups lean and high-caffeine.",
+      "setup": "He claims he is hosting a high-level strategic summit with his Chief Operating Officer at an open-air facility.",
+      "twist": "He and his equally jobless friend are sharing one 'cutting' chai and using the shop's free Wi-Fi.",
+      "visual_gag": "Two guys in ties sitting on a rickety wooden bench, staring at one tiny glass of tea.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-20T13:19+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his building's garbage fight a 'strategic waste-management conflict'.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Leadership is about navigating complex geopolitical friction within your primary operational zone.",
+      "setup": "He claims he is mediating a dispute over environmental waste-management protocols with local stakeholders.",
+      "twist": "He is typing a long, angry message in the 'Gokul Dham Society' group because someone left trash near his door.",
+      "visual_gag": "A blurry phone screen showing 50 unread messages in a society WhatsApp group.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-20T13:19+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls stalking his successful cousin on LinkedIn 'headhunting top-tier talent'.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My network is my net worth, which is why I personally vet every high-potential asset in my circle.",
+      "setup": "He claims he is headhunting a Senior VP from a multinational conglomerate for a secret upcoming project.",
+      "twist": "He is staring at his cousin Rahul’s LinkedIn profile, wondering if he can ask him for a 500-rupee loan.",
+      "visual_gag": "The CEO's face reflected in a laptop screen showing a very professional-looking 'Rahul Sharma' profile.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 6,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-20T13:19+05:30"
     }
   ]
 }
