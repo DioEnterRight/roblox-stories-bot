@@ -5639,6 +5639,32 @@
       "tag": "vid-20261220-135856-hi-water-cooling-ceo",
       "status": "queued",
       "created": "2026-12-20T17:12+05:30"
+    },
+    {
+      "id": "20261220-171440-en-social-media-audience",
+      "title": "How I Built a 10K Audience 📈",
+      "topic": "Social Media Audience",
+      "canonical_en": "His 10k followers are stick‑figure drawings on his wall",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "I just reached ten thousand followers on my professional network.",
+      "duration": 29.12,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261220-171440-en-social-media-audience",
+      "status": "queued",
+      "created": "2026-12-20T20:24+05:30"
     }
   ],
   "missed_slots": [
