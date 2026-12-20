@@ -5665,6 +5665,32 @@
       "tag": "vid-20261220-171440-en-social-media-audience",
       "status": "queued",
       "created": "2026-12-20T20:24+05:30"
+    },
+    {
+      "id": "20261220-202711-en-morning-routine",
+      "title": "Subzero CEO Mindset ❄️",
+      "topic": "Morning routine",
+      "canonical_en": "The CEO calls washing his face with cold water because the geyser is broken a high-intensity cryo-recovery session.",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I start my day in a subzero chamber so the competition feels the chill.",
+      "duration": 22.91,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261220-202711-en-morning-routine",
+      "status": "queued",
+      "created": "2026-12-20T21:57+05:30"
     }
   ],
   "missed_slots": [
