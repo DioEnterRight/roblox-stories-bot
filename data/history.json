@@ -2128,7 +2128,8 @@
       "ig_media_id": "18219945679359777",
       "ig_link": "https://www.instagram.com/reel/DgnV8jcRZ_i/",
       "ig_state": "posted",
-      "published_at": "2026-12-06T22:32+05:30"
+      "published_at": "2026-12-06T22:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261206-165946-en-morning-routine",
@@ -5637,8 +5638,13 @@
       "critic_score": 7.0,
       "studio_score": 4.5,
       "tag": "vid-20261220-135856-hi-water-cooling-ceo",
-      "status": "queued",
-      "created": "2026-12-20T17:12+05:30"
+      "status": "published",
+      "created": "2026-12-20T17:12+05:30",
+      "slot": "2026-12-20 22:30",
+      "ig_media_id": "18024014663966725",
+      "ig_link": "https://www.instagram.com/reel/DhLZEtVA-fo/",
+      "ig_state": "posted",
+      "published_at": "2026-12-20T22:32+05:30"
     },
     {
       "id": "20261220-171440-en-social-media-audience",
