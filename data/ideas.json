@@ -1674,6 +1674,15 @@
       "language": "hi",
       "video_id": "20261221-135848-hi-headhunting-cousin",
       "created": "2026-12-21T17:00+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a public bus his high-traffic mobile coworking space",
+      "category": "the office",
+      "hook": "Static offices are for the uninspired; my headquarters is constantly in motion.",
+      "twist": "He is sitting on a crowded public bus, using a stranger's shoulder as a mousepad.",
+      "language": "en",
+      "video_id": "20261221-170226-en-the-mobile-office",
+      "created": "2026-12-21T20:14+05:30"
     }
   ],
   "backlog": [
@@ -1757,23 +1766,6 @@
         "relatable": 9,
         "originality": 8,
         "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a public bus his high-traffic mobile coworking space",
-      "category": "the office",
-      "hook": "Static offices are for the uninspired; my headquarters is constantly in motion.",
-      "setup": "claims he is working from a high-velocity urban tech hub with built-in logistics",
-      "twist": "He is sitting on a crowded public bus, using a stranger's shoulder as a mousepad.",
-      "visual_gag": "The CEO trying to type on a laptop while the bus driver shouts 'move to the back'.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
         "twist": 8
       },
       "language": "en",
