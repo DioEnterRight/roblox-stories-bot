@@ -2257,7 +2257,8 @@
       "ig_media_id": "18093741716268201",
       "ig_link": "https://www.instagram.com/reel/DgooWwBhkUD/",
       "ig_state": "posted",
-      "published_at": "2026-12-07T10:32+05:30"
+      "published_at": "2026-12-07T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261207-050136-hi-answering-family-calls-like",
@@ -5767,8 +5768,13 @@
       "critic_score": 4.0,
       "studio_score": 5.4,
       "tag": "vid-20261221-020033-en-ai-startup-hype",
-      "status": "queued",
-      "created": "2026-12-21T03:54+05:30"
+      "status": "published",
+      "created": "2026-12-21T03:54+05:30",
+      "slot": "2026-12-21 10:30",
+      "ig_media_id": "18422865322084502",
+      "ig_link": "https://www.instagram.com/reel/DhMrlEZq0vg/",
+      "ig_state": "posted",
+      "published_at": "2026-12-21T10:32+05:30"
     },
     {
       "id": "20261221-050632-hi-free-sample-hustle",
