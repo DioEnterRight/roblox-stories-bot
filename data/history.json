@@ -2321,7 +2321,8 @@
       "ig_media_id": "17972671614209561",
       "ig_link": "https://www.instagram.com/reel/DgpRjo0q_le/",
       "ig_state": "posted",
-      "published_at": "2026-12-07T16:32+05:30"
+      "published_at": "2026-12-07T16:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261207-104857-hi-the-ceo-s-morning-commute",
@@ -5832,8 +5833,13 @@
       "critic_score": 6.0,
       "studio_score": 4.7,
       "tag": "vid-20261221-075345-hi-cutting-chai-board-meeting",
-      "status": "queued",
-      "created": "2026-12-21T09:41+05:30"
+      "status": "published",
+      "created": "2026-12-21T09:41+05:30",
+      "slot": "2026-12-21 16:30",
+      "ig_media_id": "18405305521163633",
+      "ig_link": "https://www.instagram.com/reel/DhNUt1dt3TM/",
+      "ig_state": "posted",
+      "published_at": "2026-12-21T16:32+05:30"
     },
     {
       "id": "20261221-105847-hi-the-housing-society-whatsapp",
