@@ -5988,6 +5988,32 @@
       "tag": "vid-20261221-230323-en-the-new-cso",
       "status": "queued",
       "created": "2026-12-22T01:38+05:30"
+    },
+    {
+      "id": "20261222-014012-en-rent-and-the-landlord",
+      "title": "High-Stakes Property Negotiation 📱",
+      "topic": "rent and the landlord",
+      "canonical_en": "the CEO calls his mom's 'clean your room' text a push notification from the landlord",
+      "language": "en",
+      "format": "ceo",
+      "category": "rent and the landlord",
+      "hook_line": "I negotiate with property owners at five a.m. so the office never sleeps.",
+      "duration": 33.15,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261222-014012-en-rent-and-the-landlord",
+      "status": "queued",
+      "created": "2026-12-22T03:52+05:30"
     }
   ],
   "missed_slots": [
