@@ -1665,6 +1665,15 @@
       "language": "hi",
       "video_id": "20261221-105847-hi-the-housing-society-whatsapp",
       "created": "2026-12-21T13:28+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls stalking his successful cousin on LinkedIn 'headhunting top-tier talent'.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My network is my net worth, which is why I personally vet every high-potential asset in my circle.",
+      "twist": "He is staring at his cousin Rahul’s LinkedIn profile, wondering if he can ask him for a 500-rupee loan.",
+      "language": "hi",
+      "video_id": "20261221-135848-hi-headhunting-cousin",
+      "created": "2026-12-21T17:00+05:30"
     }
   ],
   "backlog": [
@@ -1735,23 +1744,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls stalking his successful cousin on LinkedIn 'headhunting top-tier talent'.",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "My network is my net worth, which is why I personally vet every high-potential asset in my circle.",
-      "setup": "He claims he is headhunting a Senior VP from a multinational conglomerate for a secret upcoming project.",
-      "twist": "He is staring at his cousin Rahul’s LinkedIn profile, wondering if he can ask him for a 500-rupee loan.",
-      "visual_gag": "The CEO's face reflected in a laptop screen showing a very professional-looking 'Rahul Sharma' profile.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 6,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-20T13:19+05:30"
     },
     {
       "canonical_en": "the CEO calls eating free supermarket samples a high-net-worth networking mixer",

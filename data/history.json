@@ -5866,6 +5866,32 @@
       "tag": "vid-20261221-105847-hi-the-housing-society-whatsapp",
       "status": "queued",
       "created": "2026-12-21T13:28+05:30"
+    },
+    {
+      "id": "20261221-135848-hi-headhunting-cousin",
+      "title": "Headhunting Top Talent on LinkedIn 💼",
+      "topic": "Headhunting Cousin",
+      "canonical_en": "The CEO calls stalking his successful cousin on LinkedIn 'headhunting top-tier talent'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "mera network hi meri net worth hai, isliye main khud talent headhunt karta hoon.",
+      "duration": 31.62,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261221-135848-hi-headhunting-cousin",
+      "status": "queued",
+      "created": "2026-12-21T17:00+05:30"
     }
   ],
   "missed_slots": [
