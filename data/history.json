@@ -2386,7 +2386,8 @@
       "ig_media_id": "17891466747689317",
       "ig_link": "https://www.instagram.com/reel/Dgp6xtfyNK1/",
       "ig_state": "posted",
-      "published_at": "2026-12-07T22:32+05:30"
+      "published_at": "2026-12-07T22:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261207-165922-en-automated-workforce",
@@ -5896,8 +5897,13 @@
       "critic_score": 4.0,
       "studio_score": 5.0,
       "tag": "vid-20261221-135848-hi-headhunting-cousin",
-      "status": "queued",
-      "created": "2026-12-21T17:00+05:30"
+      "status": "published",
+      "created": "2026-12-21T17:00+05:30",
+      "slot": "2026-12-21 22:30",
+      "ig_media_id": "18119495111028489",
+      "ig_link": "https://www.instagram.com/reel/DhN98pfonXw/",
+      "ig_state": "posted",
+      "published_at": "2026-12-21T22:32+05:30"
     },
     {
       "id": "20261221-170226-en-the-mobile-office",
