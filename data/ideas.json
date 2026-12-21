@@ -1656,6 +1656,15 @@
       "language": "hi",
       "video_id": "20261221-075345-hi-cutting-chai-board-meeting",
       "created": "2026-12-21T09:41+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his building's garbage fight a 'strategic waste-management conflict'.",
+      "category": "the housing society WhatsApp group",
+      "hook": "Leadership is about navigating complex geopolitical friction within your primary operational zone.",
+      "twist": "He is typing a long, angry message in the 'Gokul Dham Society' group because someone left trash near his door.",
+      "language": "hi",
+      "video_id": "20261221-105847-hi-the-housing-society-whatsapp",
+      "created": "2026-12-21T13:28+05:30"
     }
   ],
   "backlog": [
@@ -1726,23 +1735,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls his building's garbage fight a 'strategic waste-management conflict'.",
-      "category": "the housing society WhatsApp group",
-      "hook": "Leadership is about navigating complex geopolitical friction within your primary operational zone.",
-      "setup": "He claims he is mediating a dispute over environmental waste-management protocols with local stakeholders.",
-      "twist": "He is typing a long, angry message in the 'Gokul Dham Society' group because someone left trash near his door.",
-      "visual_gag": "A blurry phone screen showing 50 unread messages in a society WhatsApp group.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-20T13:19+05:30"
     },
     {
       "canonical_en": "The CEO calls stalking his successful cousin on LinkedIn 'headhunting top-tier talent'.",

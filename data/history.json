@@ -5828,6 +5828,32 @@
       "tag": "vid-20261221-075345-hi-cutting-chai-board-meeting",
       "status": "queued",
       "created": "2026-12-21T09:41+05:30"
+    },
+    {
+      "id": "20261221-105847-hi-the-housing-society-whatsapp",
+      "title": "Strategic Waste Management Conflict 😂",
+      "topic": "the housing society WhatsApp group",
+      "canonical_en": "The CEO calls his building's garbage fight a 'strategic waste-management conflict'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "leadership ka matlab hai apne operational zone mein friction navigate karna",
+      "duration": 35.52,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261221-105847-hi-the-housing-society-whatsapp",
+      "status": "queued",
+      "created": "2026-12-21T13:28+05:30"
     }
   ],
   "missed_slots": [
