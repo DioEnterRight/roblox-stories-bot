@@ -2225,7 +2225,8 @@
       "ig_media_id": "17918847036473399",
       "ig_link": "https://www.instagram.com/reel/DgoTronOsE_/",
       "ig_state": "posted",
-      "published_at": "2026-12-07T07:31+05:30"
+      "published_at": "2026-12-07T07:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261207-015902-en-vip-networking",
@@ -5734,8 +5735,13 @@
       "critic_score": 7.0,
       "studio_score": 4.0,
       "tag": "vid-20261220-225839-en-server-cooling",
-      "status": "queued",
-      "created": "2026-12-21T01:58+05:30"
+      "status": "published",
+      "created": "2026-12-21T01:58+05:30",
+      "slot": "2026-12-21 07:30",
+      "ig_media_id": "17919044601590382",
+      "ig_link": "https://www.instagram.com/reel/DhMW7rig6jd/",
+      "ig_state": "posted",
+      "published_at": "2026-12-21T07:32+05:30"
     },
     {
       "id": "20261221-020033-en-ai-startup-hype",
