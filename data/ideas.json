@@ -1683,6 +1683,15 @@
       "language": "en",
       "video_id": "20261221-170226-en-the-mobile-office",
       "created": "2026-12-21T20:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a park bench 'hot desking in a green-certified eco-campus'",
+      "category": "the office",
+      "hook": "Most CEOs pay for air conditioning; I prefer a carbon-neutral climate strategy.",
+      "twist": "He is being chased off a park bench by a gardener with a leaf blower.",
+      "language": "en",
+      "video_id": "20261221-201550-en-the-green-office",
+      "created": "2026-12-21T23:01+05:30"
     }
   ],
   "backlog": [
@@ -1766,23 +1775,6 @@
         "relatable": 9,
         "originality": 8,
         "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a park bench 'hot desking in a green-certified eco-campus'",
-      "category": "the office",
-      "hook": "Most CEOs pay for air conditioning; I prefer a carbon-neutral climate strategy.",
-      "setup": "claims his team has moved to a sustainable, open-air campus to boost mental clarity",
-      "twist": "He is being chased off a park bench by a gardener with a leaf blower.",
-      "visual_gag": "The CEO holding his tie down in the wind while trying to catch flying papers.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 9,
         "twist": 8
       },
       "language": "en",
