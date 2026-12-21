@@ -5769,6 +5769,32 @@
       "tag": "vid-20261221-020033-en-ai-startup-hype",
       "status": "queued",
       "created": "2026-12-21T03:54+05:30"
+    },
+    {
+      "id": "20261221-050632-hi-free-sample-hustle",
+      "title": "Free Cheese = Micro‑Dividends 😂",
+      "topic": "Free Sample Hustle",
+      "canonical_en": "The CEO calls eating free samples at the supermarket 'collecting micro-dividends'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "main paanch baje uthta hoon kyunki dividends raat mein nahi aate",
+      "duration": 32.15,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 4.3,
+      "tag": "vid-20261221-050632-hi-free-sample-hustle",
+      "status": "queued",
+      "created": "2026-12-21T07:52+05:30"
     }
   ],
   "missed_slots": [
