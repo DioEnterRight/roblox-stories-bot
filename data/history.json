@@ -2353,7 +2353,8 @@
       "ig_media_id": "18198613414395588",
       "ig_link": "https://www.instagram.com/reel/DgpmFAjOtiD/",
       "ig_state": "posted",
-      "published_at": "2026-12-07T19:31+05:30"
+      "published_at": "2026-12-07T19:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261207-133503-hi-the-only-investor-is-his-mom",
@@ -5864,8 +5865,13 @@
       "critic_score": 5.0,
       "studio_score": 5.9,
       "tag": "vid-20261221-105847-hi-the-housing-society-whatsapp",
-      "status": "queued",
-      "created": "2026-12-21T13:28+05:30"
+      "status": "published",
+      "created": "2026-12-21T13:28+05:30",
+      "slot": "2026-12-21 19:30",
+      "ig_media_id": "17922303165512642",
+      "ig_link": "https://www.instagram.com/reel/DhNpOqOBe8C/",
+      "ig_state": "posted",
+      "published_at": "2026-12-21T19:31+05:30"
     },
     {
       "id": "20261221-135848-hi-headhunting-cousin",
