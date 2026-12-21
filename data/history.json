@@ -5795,6 +5795,33 @@
       "tag": "vid-20261221-050632-hi-free-sample-hustle",
       "status": "queued",
       "created": "2026-12-21T07:52+05:30"
+    },
+    {
+      "id": "20261221-075345-hi-cutting-chai-board-meeting",
+      "title": "CEO Level Chai Break ☕️",
+      "topic": "cutting chai board meeting",
+      "canonical_en": "The CEO calls sharing one tea at a stall 'a high-level cross-functional sync'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook_line": "main subah paanch baje uthta hoon kyonki empire khud nahi bante.",
+      "duration": 27.78,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.7,
+      "tag": "vid-20261221-075345-hi-cutting-chai-board-meeting",
+      "status": "queued",
+      "created": "2026-12-21T09:41+05:30"
     }
   ],
   "missed_slots": [

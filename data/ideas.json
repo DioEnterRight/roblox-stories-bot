@@ -1647,6 +1647,15 @@
       "language": "hi",
       "video_id": "20261221-050632-hi-free-sample-hustle",
       "created": "2026-12-21T07:52+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls sharing one tea at a stall 'a high-level cross-functional sync'.",
+      "category": "cutting chai breaks he calls board meetings",
+      "hook": "We don’t believe in bloated corporate overhead; we keep our sync-ups lean and high-caffeine.",
+      "twist": "He and his equally jobless friend are sharing one 'cutting' chai and using the shop's free Wi-Fi.",
+      "language": "hi",
+      "video_id": "20261221-075345-hi-cutting-chai-board-meeting",
+      "created": "2026-12-21T09:41+05:30"
     }
   ],
   "backlog": [
@@ -1717,23 +1726,6 @@
       },
       "language": null,
       "added": "2026-11-26T21:14+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls sharing one tea at a stall 'a high-level cross-functional sync'.",
-      "category": "cutting chai breaks he calls board meetings",
-      "hook": "We don’t believe in bloated corporate overhead; we keep our sync-ups lean and high-caffeine.",
-      "setup": "He claims he is hosting a high-level strategic summit with his Chief Operating Officer at an open-air facility.",
-      "twist": "He and his equally jobless friend are sharing one 'cutting' chai and using the shop's free Wi-Fi.",
-      "visual_gag": "Two guys in ties sitting on a rickety wooden bench, staring at one tiny glass of tea.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-20T13:19+05:30"
     },
     {
       "canonical_en": "The CEO calls his building's garbage fight a 'strategic waste-management conflict'.",
