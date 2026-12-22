@@ -6220,6 +6220,33 @@
       "tag": "vid-20261222-211623-en-physical-commodities",
       "status": "queued",
       "created": "2026-12-22T23:25+05:30"
+    },
+    {
+      "id": "20261222-232717-en-office",
+      "title": "Zero‑Latency R&D in a Coat Closet 🚪",
+      "topic": "Office",
+      "canonical_en": "the CEO calls working in a coat closet a zero-latency high-density R&D facility for deep focus",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "Our new R&D facility is a zerolatency, highdensity environment optimized for deepfocus sprints.",
+      "duration": 35.6,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261222-232717-en-office",
+      "status": "queued",
+      "created": "2026-12-23T01:41+05:30"
     }
   ],
   "missed_slots": [

@@ -1764,6 +1764,15 @@
       "language": "en",
       "video_id": "20261222-211623-en-physical-commodities",
       "created": "2026-12-22T23:25+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls working in a coat closet a zero-latency high-density R&D facility for deep focus",
+      "category": "the office",
+      "hook": "Our new R&D facility is a zero-latency, high-density environment optimized for deep-focus sprints.",
+      "twist": "he is sitting in a tiny coat closet because his roommate is using the living room",
+      "language": "en",
+      "video_id": "20261222-232717-en-office",
+      "created": "2026-12-23T01:41+05:30"
     }
   ],
   "backlog": [
@@ -1885,23 +1894,6 @@
       },
       "language": "hi",
       "added": "2026-12-22T18:40+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls working in a coat closet a zero-latency high-density R&D facility for deep focus",
-      "category": "the office",
-      "hook": "Our new R&D facility is a zero-latency, high-density environment optimized for deep-focus sprints.",
-      "setup": "claims he has opened a new, highly optimized lab for specialized research",
-      "twist": "he is sitting in a tiny coat closet because his roommate is using the living room",
-      "visual_gag": "he is squeezed between a vacuum cleaner and several heavy winter coats",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-22T21:14+05:30"
     },
     {
       "canonical_en": "the CEO calls using a VPN to watch region-locked shows establishing an EMEA presence for global market share",
