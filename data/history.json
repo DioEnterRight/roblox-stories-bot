@@ -2646,7 +2646,8 @@
       "slot": "2026-12-08 22:30",
       "ig_media_id": "18397020616227225",
       "ig_state": "posted",
-      "published_at": "2026-12-08T23:01+05:30"
+      "published_at": "2026-12-08T23:01+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261208-172859-en-social-media-flexing",
@@ -6186,8 +6187,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261222-184435-en-ai-reward-scouting",
-      "status": "queued",
-      "created": "2026-12-22T21:14+05:30"
+      "status": "published",
+      "created": "2026-12-22T21:14+05:30",
+      "slot": "2026-12-23 01:30",
+      "ig_media_id": "18140328227502216",
+      "ig_link": "https://www.instagram.com/reel/DhQ3OV9ugKi/",
+      "ig_state": "posted",
+      "published_at": "2026-12-23T01:32+05:30"
     },
     {
       "id": "20261222-211623-en-physical-commodities",
