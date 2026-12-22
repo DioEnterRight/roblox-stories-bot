@@ -1755,6 +1755,15 @@
       "language": "en",
       "video_id": "20261222-184435-en-ai-reward-scouting",
       "created": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls collecting soda cans for recycling diversifying into high-liquidity physical commodities",
+      "category": "investors and funding",
+      "hook": "I've successfully diversified our portfolio into high-liquidity, physical commodities to hedge against inflation.",
+      "twist": "he is collecting empty aluminum cans from the trash to sell at the recycling center",
+      "language": "en",
+      "video_id": "20261222-211623-en-physical-commodities",
+      "created": "2026-12-22T23:25+05:30"
     }
   ],
   "backlog": [
@@ -1876,23 +1885,6 @@
       },
       "language": "hi",
       "added": "2026-12-22T18:40+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls collecting soda cans for recycling diversifying into high-liquidity physical commodities",
-      "category": "investors and funding",
-      "hook": "I've successfully diversified our portfolio into high-liquidity, physical commodities to hedge against inflation.",
-      "setup": "claims he is protecting the company's value by investing in tangible goods",
-      "twist": "he is collecting empty aluminum cans from the trash to sell at the recycling center",
-      "visual_gag": "a massive, leaking garbage bag full of crushed soda cans leaning against his desk",
-      "scores": {
-        "funny": 9,
-        "relatable": 7,
-        "originality": 9,
-        "visual": 8,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-22T21:14+05:30"
     },
     {
       "canonical_en": "the CEO calls working in a coat closet a zero-latency high-density R&D facility for deep focus",

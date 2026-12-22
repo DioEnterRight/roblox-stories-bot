@@ -6188,6 +6188,32 @@
       "tag": "vid-20261222-184435-en-ai-reward-scouting",
       "status": "queued",
       "created": "2026-12-22T21:14+05:30"
+    },
+    {
+      "id": "20261222-211623-en-physical-commodities",
+      "title": "Diversifying into liquid assets 🥫",
+      "topic": "physical commodities",
+      "canonical_en": "the CEO calls collecting soda cans for recycling diversifying into high-liquidity physical commodities",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I wake up at five a.m. to turn liquid assets into pure capital.",
+      "duration": 31.68,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FF9D2E",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261222-211623-en-physical-commodities",
+      "status": "queued",
+      "created": "2026-12-22T23:25+05:30"
     }
   ],
   "missed_slots": [
