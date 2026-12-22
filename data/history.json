@@ -2485,7 +2485,8 @@
       "ig_media_id": "18135217921864856",
       "ig_link": "https://www.instagram.com/reel/Dgq4qGTB9zk/",
       "ig_state": "posted",
-      "published_at": "2026-12-08T07:33+05:30"
+      "published_at": "2026-12-08T07:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261208-015005-en-vacation-and-leave",
@@ -2516,7 +2517,8 @@
       "ig_media_id": "18668676100063258",
       "ig_link": "https://www.instagram.com/reel/DgrNQq7M5dM/",
       "ig_state": "posted",
-      "published_at": "2026-12-08T10:33+05:30"
+      "published_at": "2026-12-08T10:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261208-044231-hi-chai-board-meeting",
@@ -6024,8 +6026,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261222-014012-en-rent-and-the-landlord",
-      "status": "queued",
-      "created": "2026-12-22T03:52+05:30"
+      "status": "published",
+      "created": "2026-12-22T03:52+05:30",
+      "slot": "2026-12-22 10:30",
+      "ig_media_id": "18003761030882362",
+      "ig_link": "https://www.instagram.com/reel/DhPQY0LhdfY/",
+      "ig_state": "posted",
+      "published_at": "2026-12-22T10:33+05:30"
     },
     {
       "id": "20261222-050251-hi-diwali-bonus-hypergrowth",
