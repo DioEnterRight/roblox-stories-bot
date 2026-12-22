@@ -6157,6 +6157,32 @@
       "tag": "vid-20261222-151033-hi-mom-calls-about-job",
       "status": "queued",
       "created": "2026-12-22T18:40+05:30"
+    },
+    {
+      "id": "20261222-184435-en-ai-reward-scouting",
+      "title": "Mapping the profit pipeline 💸",
+      "topic": "AI reward scouting",
+      "canonical_en": "the CEO calls scanning lost dog reward posters proprietary vision-AI identifying high-margin physical rewards",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "I wake up at five a.m. to close deals that do not exist yet.",
+      "duration": 28.78,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#7CFF6B",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261222-184435-en-ai-reward-scouting",
+      "status": "queued",
+      "created": "2026-12-22T21:14+05:30"
     }
   ],
   "missed_slots": [

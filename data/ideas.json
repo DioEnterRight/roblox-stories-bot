@@ -1746,6 +1746,15 @@
       "language": "hi",
       "video_id": "20261222-151033-hi-mom-calls-about-job",
       "created": "2026-12-22T18:40+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls scanning lost dog reward posters proprietary vision-AI identifying high-margin physical rewards",
+      "category": "the AI startup trend",
+      "hook": "Our proprietary vision-AI identifies high-margin physical rewards in the local ecosystem.",
+      "twist": "he is scanning 'Lost Dog' and 'Missing Cat' flyers for the reward money",
+      "language": "en",
+      "video_id": "20261222-184435-en-ai-reward-scouting",
+      "created": "2026-12-22T21:14+05:30"
     }
   ],
   "backlog": [
@@ -1867,6 +1876,108 @@
       },
       "language": "hi",
       "added": "2026-12-22T18:40+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls collecting soda cans for recycling diversifying into high-liquidity physical commodities",
+      "category": "investors and funding",
+      "hook": "I've successfully diversified our portfolio into high-liquidity, physical commodities to hedge against inflation.",
+      "setup": "claims he is protecting the company's value by investing in tangible goods",
+      "twist": "he is collecting empty aluminum cans from the trash to sell at the recycling center",
+      "visual_gag": "a massive, leaking garbage bag full of crushed soda cans leaning against his desk",
+      "scores": {
+        "funny": 9,
+        "relatable": 7,
+        "originality": 9,
+        "visual": 8,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls working in a coat closet a zero-latency high-density R&D facility for deep focus",
+      "category": "the office",
+      "hook": "Our new R&D facility is a zero-latency, high-density environment optimized for deep-focus sprints.",
+      "setup": "claims he has opened a new, highly optimized lab for specialized research",
+      "twist": "he is sitting in a tiny coat closet because his roommate is using the living room",
+      "visual_gag": "he is squeezed between a vacuum cleaner and several heavy winter coats",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls using a VPN to watch region-locked shows establishing an EMEA presence for global market share",
+      "category": "startup buzzwords",
+      "hook": "We’ve officially established a presence in the EMEA region to capture global market share.",
+      "setup": "claims the company has expanded its operations into the European market",
+      "twist": "he is just using a VPN to watch a show not available in his country",
+      "visual_gag": "the laptop screen showing a 'You are now in: Germany' notification while he eats cereal in his bedroom",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls living in a backyard tent a biodegradable low-impact infrastructure pivot",
+      "category": "quarterly results",
+      "hook": "We’ve transitioned to a 100% biodegradable, low-impact infrastructure to minimize our urban footprint.",
+      "setup": "claims the company has moved to a cutting-edge, eco-friendly physical headquarters",
+      "twist": "he is living in a camping tent in the backyard because he can't afford rent",
+      "visual_gag": "an orange camping tent with an extension cord running through a flap into the kitchen window",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls paying his little brother in candy to do chores leveraging a junior-level local workforce",
+      "category": "productivity hacks",
+      "hook": "I’ve scaled our back-end operations by leveraging a junior-level, local workforce for high-volume tasks.",
+      "setup": "claims he has outsourced administrative work to a local team to increase efficiency",
+      "twist": "he is paying his 8-year-old brother in gummy bears to organize his laundry",
+      "visual_gag": "a small child looking confused while trying to sort a mountain of mismatched socks",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls being in a public library an invite-only summit for founders who value zero-noise environments",
+      "category": "networking events",
+      "hook": "I’m currently at an invite-only summit for founders who value deep work and zero-noise environments.",
+      "setup": "claims he is attending an exclusive, high-level networking event",
+      "twist": "he is at the local public library because his internet was cut off",
+      "visual_gag": "a librarian in the background staring intensely at his box-head while pointing at a 'Quiet Zone' sign",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-22T21:14+05:30"
     }
   ]
 }
