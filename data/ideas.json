@@ -1773,6 +1773,15 @@
       "language": "en",
       "video_id": "20261222-232717-en-office",
       "created": "2026-12-23T01:41+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls using a VPN to watch region-locked shows establishing an EMEA presence for global market share",
+      "category": "startup buzzwords",
+      "hook": "We’ve officially established a presence in the EMEA region to capture global market share.",
+      "twist": "he is just using a VPN to watch a show not available in his country",
+      "language": "en",
+      "video_id": "20261223-014425-en-vpn-expansion",
+      "created": "2026-12-23T03:52+05:30"
     }
   ],
   "backlog": [
@@ -1894,23 +1903,6 @@
       },
       "language": "hi",
       "added": "2026-12-22T18:40+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls using a VPN to watch region-locked shows establishing an EMEA presence for global market share",
-      "category": "startup buzzwords",
-      "hook": "We’ve officially established a presence in the EMEA region to capture global market share.",
-      "setup": "claims the company has expanded its operations into the European market",
-      "twist": "he is just using a VPN to watch a show not available in his country",
-      "visual_gag": "the laptop screen showing a 'You are now in: Germany' notification while he eats cereal in his bedroom",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-22T21:14+05:30"
     },
     {
       "canonical_en": "the CEO calls living in a backyard tent a biodegradable low-impact infrastructure pivot",

@@ -6247,6 +6247,32 @@
       "tag": "vid-20261222-232717-en-office",
       "status": "queued",
       "created": "2026-12-23T01:41+05:30"
+    },
+    {
+      "id": "20261223-014425-en-vpn-expansion",
+      "title": "Expanding the empire to Germany 🇩🇪",
+      "topic": "VPN expansion",
+      "canonical_en": "the CEO calls using a VPN to watch region-locked shows establishing an EMEA presence for global market share",
+      "language": "en",
+      "format": "ceo",
+      "category": "startup buzzwords",
+      "hook_line": "We have officially established a presence in the EMEA region to capture global market share.",
+      "duration": 32.28,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261223-014425-en-vpn-expansion",
+      "status": "queued",
+      "created": "2026-12-23T03:52+05:30"
     }
   ],
   "missed_slots": [
