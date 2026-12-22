@@ -6060,6 +6060,32 @@
       "tag": "vid-20261222-050251-hi-diwali-bonus-hypergrowth",
       "status": "queued",
       "created": "2026-12-22T07:01+05:30"
+    },
+    {
+      "id": "20261222-075844-hi-morning-metro-hustle",
+      "title": "Metro CEO Scale Up 🚇",
+      "topic": "Morning Metro Hustle",
+      "canonical_en": "Labels his crowded metro ride as a cross‑border market expansion trip.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the morning commute he calls a business trip",
+      "hook_line": "log ise public transport kehte hain, main ise apna mobile headquarters kehta hoon",
+      "duration": 32.34,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#7CFF6B",
+        "locations": [
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261222-075844-hi-morning-metro-hustle",
+      "status": "queued",
+      "created": "2026-12-22T10:55+05:30"
     }
   ],
   "missed_slots": [
