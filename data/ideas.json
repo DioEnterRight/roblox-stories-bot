@@ -1737,6 +1737,15 @@
       "language": "hi",
       "video_id": "20261222-115919-hi-festive-funding",
       "created": "2026-12-22T15:08+05:30"
+    },
+    {
+      "canonical_en": "CEO tells mom he closed a multi‑crore deal, but it’s a pizza order",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "I just closed a multi‑crore revenue stream, mom.",
+      "twist": "The client is his own mom ordering pizza",
+      "language": "hi",
+      "video_id": "20261222-151033-hi-mom-calls-about-job",
+      "created": "2026-12-22T18:40+05:30"
     }
   ],
   "backlog": [
@@ -1824,6 +1833,40 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "CEO reads cricket score as KPI dashboard during work hours",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook": "Our KPI dashboard just hit a six, momentum is unstoppable.",
+      "setup": "Live cricket score reflects market momentum",
+      "twist": "The KPI is the cricket match and his boss is watching over his shoulder",
+      "visual_gag": "Phone screen with cricket score while a boss silhouette looms nearby",
+      "scores": {
+        "funny": 6,
+        "relatable": 8,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-22T18:40+05:30"
+    },
+    {
+      "canonical_en": "CEO claims to disrupt gig economy while delivering groceries on a bike",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "While Sharma ji's son is scaling a fintech, I'm disrupting the gig economy.",
+      "setup": "Launching a gig‑platform for on‑demand deliveries",
+      "twist": "His platform is just him delivering groceries on a bike",
+      "visual_gag": "Photo of him on a bike with a basket of groceries and a hand‑drawn logo",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 6,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-22T18:40+05:30"
     }
   ]
 }

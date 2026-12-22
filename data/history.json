@@ -6124,6 +6124,33 @@
       "tag": "vid-20261222-115919-hi-festive-funding",
       "status": "queued",
       "created": "2026-12-22T15:08+05:30"
+    },
+    {
+      "id": "20261222-151033-hi-mom-calls-about-job",
+      "title": "Multi-crore deal ya pizza order? 🍕",
+      "topic": "mom calls about job",
+      "canonical_en": "CEO tells mom he closed a multi‑crore deal, but it’s a pizza order",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "maine multi-crore revenue stream close kiya mommy",
+      "duration": 27.88,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "cafe",
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261222-151033-hi-mom-calls-about-job",
+      "status": "queued",
+      "created": "2026-12-22T18:40+05:30"
     }
   ],
   "missed_slots": [
