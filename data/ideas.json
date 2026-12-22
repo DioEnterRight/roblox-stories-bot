@@ -1710,6 +1710,15 @@
       "language": "en",
       "video_id": "20261222-014012-en-rent-and-the-landlord",
       "created": "2026-12-22T03:52+05:30"
+    },
+    {
+      "canonical_en": "Calls a single discount coupon his Diwali bonus that funds a hypergrowth sprint.",
+      "category": "festive season bonus and big online sale shopping",
+      "hook": "This Diwali, my bonus fuels a hypergrowth sales sprint.",
+      "twist": "The \"bonus\" is a single 50%‑off coupon for a pair of socks.",
+      "language": "hi",
+      "video_id": "20261222-050251-hi-diwali-bonus-hypergrowth",
+      "created": "2026-12-22T07:01+05:30"
     }
   ],
   "backlog": [
@@ -1797,6 +1806,23 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
+    },
+    {
+      "canonical_en": "Labels his crowded metro ride as a cross‑border market expansion trip.",
+      "category": "the morning commute he calls a business trip",
+      "hook": "I turn my 8 am metro ride into a cross‑border market expansion.",
+      "setup": "Says he’s meeting investors on the train.",
+      "twist": "He’s just listening to a podcast while squeezed in a packed carriage.",
+      "visual_gag": "He sits on a cramped metro seat, laptop sticker reads \"Investor Meeting\", earbuds in.",
+      "scores": {
+        "funny": 6,
+        "relatable": 8,
+        "originality": 5,
+        "visual": 7,
+        "twist": 5
+      },
+      "language": "hi",
+      "added": "2026-12-22T07:01+05:30"
     }
   ]
 }

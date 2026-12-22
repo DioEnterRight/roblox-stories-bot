@@ -6021,6 +6021,33 @@
       "tag": "vid-20261222-014012-en-rent-and-the-landlord",
       "status": "queued",
       "created": "2026-12-22T03:52+05:30"
+    },
+    {
+      "id": "20261222-050251-hi-diwali-bonus-hypergrowth",
+      "title": "Diwali Bonus Hypergrowth CEO 🚀",
+      "topic": "Diwali Bonus Hypergrowth",
+      "canonical_en": "Calls a single discount coupon his Diwali bonus that funds a hypergrowth sprint.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "festive season bonus and big online sale shopping",
+      "hook_line": "main paanch baje uthta hoon, kyunki is diwali mera bonus mere startup ko hypergrowth dega",
+      "duration": 28.48,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.6,
+      "tag": "vid-20261222-050251-hi-diwali-bonus-hypergrowth",
+      "status": "queued",
+      "created": "2026-12-22T07:01+05:30"
     }
   ],
   "missed_slots": [
