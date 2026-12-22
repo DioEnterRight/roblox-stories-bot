@@ -2549,7 +2549,8 @@
       "ig_media_id": "18424343752085512",
       "ig_link": "https://www.instagram.com/reel/DgrjL7ivyps/",
       "ig_state": "posted",
-      "published_at": "2026-12-08T13:44+05:30"
+      "published_at": "2026-12-08T13:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261208-085849-hi-supply-chain-audit",
@@ -2581,7 +2582,8 @@
       "ig_media_id": "18137243977702824",
       "ig_link": "https://www.instagram.com/reel/Dgr2XQYylxV/",
       "ig_state": "posted",
-      "published_at": "2026-12-08T16:32+05:30"
+      "published_at": "2026-12-08T16:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261208-122522-hi-his-premium-office-is-a-cafe",
@@ -6089,8 +6091,13 @@
       "critic_score": 8.0,
       "studio_score": 5.9,
       "tag": "vid-20261222-075844-hi-morning-metro-hustle",
-      "status": "queued",
-      "created": "2026-12-22T10:55+05:30"
+      "status": "published",
+      "created": "2026-12-22T10:55+05:30",
+      "slot": "2026-12-22 16:30",
+      "ig_media_id": "18156449644478807",
+      "ig_link": "https://www.instagram.com/reel/DhP5hrYCYX_/",
+      "ig_state": "posted",
+      "published_at": "2026-12-22T16:32+05:30"
     },
     {
       "id": "20261222-115919-hi-festive-funding",
