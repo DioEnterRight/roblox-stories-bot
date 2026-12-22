@@ -2615,7 +2615,8 @@
       "ig_media_id": "18085502630711686",
       "ig_link": "https://www.instagram.com/reel/DgsK_DduH8l/",
       "ig_state": "posted",
-      "published_at": "2026-12-08T19:32+05:30"
+      "published_at": "2026-12-08T19:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261208-151255-hi-strategic-festive-shopping",
@@ -6122,8 +6123,13 @@
       "critic_score": 7.0,
       "studio_score": 5.7,
       "tag": "vid-20261222-115919-hi-festive-funding",
-      "status": "queued",
-      "created": "2026-12-22T15:08+05:30"
+      "status": "published",
+      "created": "2026-12-22T15:08+05:30",
+      "slot": "2026-12-22 19:30",
+      "ig_media_id": "18007415771806880",
+      "ig_link": "https://www.instagram.com/reel/DhQOF78tUNs/",
+      "ig_state": "posted",
+      "published_at": "2026-12-22T19:32+05:30"
     },
     {
       "id": "20261222-151033-hi-mom-calls-about-job",
