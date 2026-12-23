@@ -2809,7 +2809,8 @@
       "ig_media_id": "18480623602137639",
       "ig_link": "https://www.instagram.com/reel/DguGjQRBcuP/",
       "ig_state": "posted",
-      "published_at": "2026-12-09T13:32+05:30"
+      "published_at": "2026-12-09T13:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261209-075928-hi-sharma-ji-s-son-comparison",
@@ -2840,7 +2841,8 @@
       "ig_media_id": "18122311013148768",
       "ig_link": "https://www.instagram.com/reel/DgubNWhOtkl/",
       "ig_state": "posted",
-      "published_at": "2026-12-09T16:32+05:30"
+      "published_at": "2026-12-09T16:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261209-115144-hi-seed-round-chai-debunked",
@@ -6347,8 +6349,13 @@
       "critic_score": 6.0,
       "studio_score": 5.8,
       "tag": "vid-20261223-085906-hi-startup-satire",
-      "status": "queued",
-      "created": "2026-12-23T11:18+05:30"
+      "status": "published",
+      "created": "2026-12-23T11:18+05:30",
+      "slot": "2026-12-23 16:30",
+      "ig_media_id": "17906267403680851",
+      "ig_link": "https://www.instagram.com/reel/DhSfoaAuSpL/",
+      "ig_state": "posted",
+      "published_at": "2026-12-23T16:44+05:30"
     },
     {
       "id": "20261223-112007-hi-game-incentive",
