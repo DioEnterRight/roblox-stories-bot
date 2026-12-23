@@ -6383,6 +6383,32 @@
       "tag": "vid-20261223-112007-hi-game-incentive",
       "status": "queued",
       "created": "2026-12-23T14:58+05:30"
+    },
+    {
+      "id": "20261223-150019-hi-startup-pitch",
+      "title": "Mirror Pitch CEO 😂",
+      "topic": "Startup Pitch",
+      "canonical_en": "The CEO calls practicing a pitch to a mirror 'addressing a high-level committee of stakeholders'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki entrepreneurship khud nahi chalti",
+      "duration": 30.87,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261223-150019-hi-startup-pitch",
+      "status": "queued",
+      "created": "2026-12-23T17:44+05:30"
     }
   ],
   "missed_slots": [
