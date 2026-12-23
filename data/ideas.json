@@ -1827,6 +1827,15 @@
       "language": "en",
       "video_id": "20261223-174646-en-sustainable-infrastructure",
       "created": "2026-12-23T20:39+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls paying his little brother in candy to do chores leveraging a junior-level local workforce",
+      "category": "productivity hacks",
+      "hook": "I’ve scaled our back-end operations by leveraging a junior-level, local workforce for high-volume tasks.",
+      "twist": "he is paying his 8-year-old brother in gummy bears to organize his laundry",
+      "language": "en",
+      "video_id": "20261223-204125-en-productivity-hacks",
+      "created": "2026-12-23T23:29+05:30"
     }
   ],
   "backlog": [
@@ -1914,23 +1923,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls paying his little brother in candy to do chores leveraging a junior-level local workforce",
-      "category": "productivity hacks",
-      "hook": "I’ve scaled our back-end operations by leveraging a junior-level, local workforce for high-volume tasks.",
-      "setup": "claims he has outsourced administrative work to a local team to increase efficiency",
-      "twist": "he is paying his 8-year-old brother in gummy bears to organize his laundry",
-      "visual_gag": "a small child looking confused while trying to sort a mountain of mismatched socks",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-22T21:14+05:30"
     },
     {
       "canonical_en": "the CEO calls being in a public library an invite-only summit for founders who value zero-noise environments",

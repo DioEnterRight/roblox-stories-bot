@@ -6447,6 +6447,33 @@
       "tag": "vid-20261223-174646-en-sustainable-infrastructure",
       "status": "queued",
       "created": "2026-12-23T20:39+05:30"
+    },
+    {
+      "id": "20261223-204125-en-productivity-hacks",
+      "title": "Scaling Operations With Sugar 🍬",
+      "topic": "productivity hacks",
+      "canonical_en": "the CEO calls paying his little brother in candy to do chores leveraging a junior-level local workforce",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "I built a twenty-four seven backend crew from my neighborhood and never missed a request.",
+      "duration": 31.91,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.9,
+      "tag": "vid-20261223-204125-en-productivity-hacks",
+      "status": "queued",
+      "created": "2026-12-23T23:29+05:30"
     }
   ],
   "missed_slots": [
