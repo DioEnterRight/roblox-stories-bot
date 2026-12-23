@@ -1782,6 +1782,15 @@
       "language": "en",
       "video_id": "20261223-014425-en-vpn-expansion",
       "created": "2026-12-23T03:52+05:30"
+    },
+    {
+      "canonical_en": "CEO reads cricket score as KPI dashboard during work hours",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook": "Our KPI dashboard just hit a six, momentum is unstoppable.",
+      "twist": "The KPI is the cricket match and his boss is watching over his shoulder",
+      "language": "hi",
+      "video_id": "20261223-050303-hi-cricket-kpi",
+      "created": "2026-12-23T08:43+05:30"
     }
   ],
   "backlog": [
@@ -1869,23 +1878,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "CEO reads cricket score as KPI dashboard during work hours",
-      "category": "checking the cricket score on his phone during office hours",
-      "hook": "Our KPI dashboard just hit a six, momentum is unstoppable.",
-      "setup": "Live cricket score reflects market momentum",
-      "twist": "The KPI is the cricket match and his boss is watching over his shoulder",
-      "visual_gag": "Phone screen with cricket score while a boss silhouette looms nearby",
-      "scores": {
-        "funny": 6,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-22T18:40+05:30"
     },
     {
       "canonical_en": "CEO claims to disrupt gig economy while delivering groceries on a bike",

@@ -6286,6 +6286,32 @@
       "tag": "vid-20261223-014425-en-vpn-expansion",
       "status": "queued",
       "created": "2026-12-23T03:52+05:30"
+    },
+    {
+      "id": "20261223-050303-hi-cricket-kpi",
+      "title": "CEO ka Cricket KPI 🎯",
+      "topic": "Cricket KPI",
+      "canonical_en": "CEO reads cricket score as KPI dashboard during work hours",
+      "language": "hi",
+      "format": "ceo",
+      "category": "checking the cricket score on his phone during office hours",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki mere empire ko mere bina nahi chalna",
+      "duration": 32.15,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261223-050303-hi-cricket-kpi",
+      "status": "queued",
+      "created": "2026-12-23T08:43+05:30"
     }
   ],
   "missed_slots": [
