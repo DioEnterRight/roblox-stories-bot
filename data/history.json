@@ -6478,8 +6478,13 @@
       "critic_score": 7.0,
       "studio_score": 4.9,
       "tag": "vid-20261223-204125-en-productivity-hacks",
-      "status": "queued",
-      "created": "2026-12-23T23:29+05:30"
+      "status": "published",
+      "created": "2026-12-23T23:29+05:30",
+      "slot": "2026-12-24 04:30",
+      "ig_media_id": "18125726759095660",
+      "ig_link": "https://www.instagram.com/reel/DhTwnZ1hOGo/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T04:31+05:30"
     },
     {
       "id": "20261223-233140-en-networking-summits",
