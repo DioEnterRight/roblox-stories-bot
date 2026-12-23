@@ -6317,6 +6317,32 @@
       "tag": "vid-20261223-050303-hi-cricket-kpi",
       "status": "queued",
       "created": "2026-12-23T08:43+05:30"
+    },
+    {
+      "id": "20261223-085906-hi-startup-satire",
+      "title": "Disrupting Gig Economy on a Bike 🚲",
+      "topic": "startup satire",
+      "canonical_en": "CEO claims to disrupt gig economy while delivering groceries on a bike",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "jab sharma ji ka beta fintech hai, main gig badal raha hoon",
+      "duration": 35.48,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.8,
+      "tag": "vid-20261223-085906-hi-startup-satire",
+      "status": "queued",
+      "created": "2026-12-23T11:18+05:30"
     }
   ],
   "missed_slots": [

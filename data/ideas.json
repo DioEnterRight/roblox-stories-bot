@@ -1791,6 +1791,15 @@
       "language": "hi",
       "video_id": "20261223-050303-hi-cricket-kpi",
       "created": "2026-12-23T08:43+05:30"
+    },
+    {
+      "canonical_en": "CEO claims to disrupt gig economy while delivering groceries on a bike",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "While Sharma ji's son is scaling a fintech, I'm disrupting the gig economy.",
+      "twist": "His platform is just him delivering groceries on a bike",
+      "language": "hi",
+      "video_id": "20261223-085906-hi-startup-satire",
+      "created": "2026-12-23T11:18+05:30"
     }
   ],
   "backlog": [
@@ -1878,23 +1887,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "CEO claims to disrupt gig economy while delivering groceries on a bike",
-      "category": "being compared with Sharma ji's son on the family WhatsApp group",
-      "hook": "While Sharma ji's son is scaling a fintech, I'm disrupting the gig economy.",
-      "setup": "Launching a gig‑platform for on‑demand deliveries",
-      "twist": "His platform is just him delivering groceries on a bike",
-      "visual_gag": "Photo of him on a bike with a basket of groceries and a hand‑drawn logo",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-22T18:40+05:30"
     },
     {
       "canonical_en": "the CEO calls living in a backyard tent a biodegradable low-impact infrastructure pivot",
