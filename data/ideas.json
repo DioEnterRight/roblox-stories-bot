@@ -1845,6 +1845,15 @@
       "language": "en",
       "video_id": "20261223-233140-en-networking-summits",
       "created": "2026-12-24T01:55+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls letting a hamster walk on a keyboard a proprietary AI decision-making engine",
+      "category": "the AI startup trend",
+      "hook": "Our proprietary AI doesn't just predict the future; it removes the bias of human emotion.",
+      "twist": "He is watching a pet hamster crawl across his laptop keyboard and taking notes on the random letters it types.",
+      "language": "en",
+      "video_id": "20261224-015734-en-ai-startup-trend",
+      "created": "2026-12-24T04:15+05:30"
     }
   ],
   "backlog": [
@@ -2022,6 +2031,108 @@
       },
       "language": "hi",
       "added": "2026-12-23T14:58+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls hiding under the bed from the landlord a strategic stealth-mode operation",
+      "category": "rent and the landlord",
+      "hook": "Sometimes the best way to win is to go completely dark and enter stealth-mode.",
+      "setup": "He explains that by reducing his physical footprint to zero, he can avoid predatory interest from legacy stakeholders.",
+      "twist": "He is currently lying flat under his bed because his landlord is knocking on the front door asking for the rent.",
+      "visual_gag": "A low-angle shot from under the bed showing the CEO's tie tucked into his shirt so it doesn't touch the dust.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a bathroom door handle breaking a zero-distraction sensory deprivation lockdown",
+      "category": "the office",
+      "hook": "I’ve moved all my board meetings to a zero-distraction sensory deprivation zone.",
+      "setup": "He claims he's eliminated all digital noise to ensure 100% strategic alignment with the company's core vision.",
+      "twist": "He is actually stuck in the bathroom because the door handle fell off and he has no phone.",
+      "visual_gag": "The CEO sitting on a closed toilet seat in a suit, talking to a tiled wall while holding a broken door handle.",
+      "scores": {
+        "funny": 8,
+        "relatable": 6,
+        "originality": 8,
+        "visual": 9,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a handwritten IOU note a long-term equity-based compensation model",
+      "category": "salary and payday",
+      "hook": "I’ve transitioned my entire compensation package to a long-term equity-only model.",
+      "setup": "He explains that liquid cash is a 'distraction' and that real founders focus on building generational wealth through ownership.",
+      "twist": "He is trying to pay for a single samosa at a street stall with a scrap of paper that says 'IOU 15 Rupees'.",
+      "visual_gag": "A close-up of a greasy handwritten note being handed to a very confused street vendor.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls selling his old laptop on Craigslist a hardware-focused infrastructure pivot",
+      "category": "product launch",
+      "hook": "We’ve decided to sunset our legacy software to focus on a high-growth hardware play.",
+      "setup": "He talks about how 'liquidating digital assets' is the first step toward a physical-first dominance in the tech market.",
+      "twist": "He is taking blurry photos of his 2012 laptop to list it on a second-hand site so he can pay his phone bill.",
+      "visual_gag": "The CEO holding a 'For Sale' sign next to a laptop that is clearly missing the 'E' and 'R' keys.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls refresh-scrolling his own empty profile 'global thought leadership engagement'",
+      "category": "social media flexing",
+      "hook": "My personal brand is my most valuable asset, generating millions of impressions daily.",
+      "setup": "He explains that he doesn't post for 'likes,' but to establish a dominant presence in the digital ecosystem of high-growth founders.",
+      "twist": "He has been refresh-scrolling his own LinkedIn profile for four hours, which currently shows 0 views and 1 connection (his mom).",
+      "visual_gag": "The screen showing 'Views: 0' and the CEO aggressively clicking the refresh icon like it's a high-speed trade.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a pigeon his Head of Logistics for urban terrain navigation",
+      "category": "team and hiring",
+      "hook": "I only hire 'Force Multipliers' who can navigate complex urban terrains without a GPS.",
+      "setup": "He introduces his new Head of Logistics, praising his 24/7 availability and ability to find resources in any environment.",
+      "twist": "He is saluting a pigeon that landed on his window sill with a discarded piece of bread.",
+      "visual_gag": "The CEO pointing a laser pointer at a pigeon while the pigeon stares blankly back at him.",
+      "scores": {
+        "funny": 8,
+        "relatable": 5,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-24T04:15+05:30"
     }
   ]
 }

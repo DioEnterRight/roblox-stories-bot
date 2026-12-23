@@ -6506,6 +6506,33 @@
       "tag": "vid-20261223-233140-en-networking-summits",
       "status": "queued",
       "created": "2026-12-24T01:55+05:30"
+    },
+    {
+      "id": "20261224-015734-en-ai-startup-trend",
+      "title": "The future of AI is fuzzy 🐹",
+      "topic": "AI startup trend",
+      "canonical_en": "the CEO calls letting a hamster walk on a keyboard a proprietary AI decision-making engine",
+      "language": "en",
+      "format": "ceo",
+      "category": "the AI startup trend",
+      "hook_line": "I start my day at five a.m. because empires don't build themselves.",
+      "duration": 25.68,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261224-015734-en-ai-startup-trend",
+      "status": "queued",
+      "created": "2026-12-24T04:15+05:30"
     }
   ],
   "missed_slots": [
