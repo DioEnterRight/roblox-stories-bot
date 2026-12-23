@@ -6415,6 +6415,32 @@
       "tag": "vid-20261223-150019-hi-startup-pitch",
       "status": "queued",
       "created": "2026-12-23T17:44+05:30"
+    },
+    {
+      "id": "20261223-174646-en-sustainable-infrastructure",
+      "title": "Switching to a carbon-negative office ⛺",
+      "topic": "Sustainable Infrastructure",
+      "canonical_en": "the CEO calls living in a backyard tent a biodegradable low-impact infrastructure pivot",
+      "language": "en",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "I built a carbon-negative office before breakfast.",
+      "duration": 25.47,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 3.5,
+      "tag": "vid-20261223-174646-en-sustainable-infrastructure",
+      "status": "queued",
+      "created": "2026-12-23T20:39+05:30"
     }
   ],
   "missed_slots": [
