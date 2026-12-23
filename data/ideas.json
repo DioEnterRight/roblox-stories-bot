@@ -1800,6 +1800,15 @@
       "language": "hi",
       "video_id": "20261223-085906-hi-startup-satire",
       "created": "2026-12-23T11:18+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls game currency his 'performance-based quarterly incentive'.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "My compensation is tied directly to my on-field performance and tactical execution.",
+      "twist": "He is showing off the 'Daily Login Bonus' of 500 coins from a generic mobile game.",
+      "language": "hi",
+      "video_id": "20261223-112007-hi-game-incentive",
+      "created": "2026-12-23T14:58+05:30"
     }
   ],
   "backlog": [
@@ -1938,6 +1947,114 @@
       },
       "language": "en",
       "added": "2026-12-22T21:14+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls practicing a pitch to a mirror 'addressing a high-level committee of stakeholders'.",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Transparency is key when you’re reporting to a board of directors that knows everything about you.",
+      "setup": "He talks about 'defending the valuation' in front of a 'brutally honest' panel.",
+      "twist": "He is screaming 'I want 50 crores' at a cracked mirror in his bedroom.",
+      "punch_line": "The board has unanimously agreed that we need to ask our mother for twenty rupees.",
+      "visual_gag": "He is pointing aggressively at his own reflection while wearing a suit jacket and pajama bottoms.",
+      "scores": {
+        "funny": 9,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-23T14:58+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls adding things to an Amazon wishlist 'curating a future-ready infrastructure pipeline'.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "We are currently building a massive infrastructure pipeline to scale our operations next year.",
+      "setup": "He talks about 'securing high-end hardware' during a 'market-wide liquidation event'.",
+      "twist": "His Amazon cart has 54 items totaling 8 lakhs, but his 'Place Order' button is grayed out.",
+      "punch_line": "Our acquisition strategy is currently in the 'infinite contemplation' phase to avoid over-leveraging.",
+      "visual_gag": "A laptop screen showing a cart full of MacBooks and Rolexes with the 'Remove' button being clicked.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 9
+      },
+      "language": "hi",
+      "added": "2026-12-23T14:58+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls hiding from the landlord a 'low-visibility operational strategy' to manage debt.",
+      "category": "rent day and the landlord uncle",
+      "hook": "Successful founders know when to pivot to a stealth-mode operation to protect their assets.",
+      "setup": "He talks about 'de-prioritizing aggressive debt collection' while the doorbell rings repeatedly.",
+      "twist": "He is lying flat on the floor, perfectly still, while the landlord shouts through the door.",
+      "punch_line": "I have successfully implemented a zero-visibility protocol for the remainder of the fiscal month.",
+      "visual_gag": "A low-angle shot of him lying under a table in a suit as the shadow of a man passes the door.",
+      "scores": {
+        "funny": 9,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-23T14:58+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls peeling peas for his mom 'automated agricultural processing'.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "My team is currently disrupting the supply chain by optimizing raw material extraction.",
+      "setup": "He talks about 'spherical inventory management' and 'high-volume output' in the FMCG sector.",
+      "twist": "He is sitting on a stool in a tie, peeling a large pile of peas into a plastic bowl.",
+      "punch_line": "I’ve processed three kilograms of inventory to ensure domestic food security.",
+      "visual_gag": "He is wearing a tie and a headset while meticulously popping peas out of pods into a steel 'thali'.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 9,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-23T14:58+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his marriage biodata a corporate portfolio being shopped to strategic partners.",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook": "We are currently seeking a long-term merger with a compatible high-value entity.",
+      "setup": "He describes his marriage biodata as a 'confidential investment deck' sent to 'headhunters'.",
+      "twist": "The matchmaker aunty has blocked him because his 'expected valuation' is too high for a guy with no salary.",
+      "punch_line": "The market has responded with a definitive 'seen' receipt and a permanent communication block.",
+      "visual_gag": "A WhatsApp screen showing he is blocked by 'Rishta Shanti Aunty' after he sent a 12-page PDF bio.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-23T14:58+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a one-rupee phone cashback a 'high-yield liquid dividend' from a fintech partner.",
+      "category": "phone payments and cashback offers",
+      "hook": "We only partner with platforms that offer immediate, scalable returns on every transaction.",
+      "setup": "He mentions a 'strategic capital injection' that just hit his primary liquidity account.",
+      "twist": "His phone screen shows a Google Pay scratch card reward for exactly one rupee.",
+      "punch_line": "Our latest transaction has yielded a hundred percent increase from our previous zero-rupee balance.",
+      "visual_gag": "The phone screen showing a giant 'You Won ₹1' trophy animation in a very fancy font.",
+      "scores": {
+        "funny": 7,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-23T14:58+05:30"
     }
   ]
 }

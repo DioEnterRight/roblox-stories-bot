@@ -6349,6 +6349,33 @@
       "tag": "vid-20261223-085906-hi-startup-satire",
       "status": "queued",
       "created": "2026-12-23T11:18+05:30"
+    },
+    {
+      "id": "20261223-112007-hi-game-incentive",
+      "title": "Performance Bonus Level 4 🚀",
+      "topic": "Game Incentive",
+      "canonical_en": "The CEO calls game currency his 'performance-based quarterly incentive'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "meri salary seedhe mere on-field performance aur tactical execution se judi hai",
+      "duration": 30.8,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261223-112007-hi-game-incentive",
+      "status": "queued",
+      "created": "2026-12-23T14:58+05:30"
     }
   ],
   "missed_slots": [
