@@ -2939,7 +2939,8 @@
       "ig_media_id": "17915408496308989",
       "ig_link": "https://www.instagram.com/reel/DgvY-ATgeUh/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T01:32+05:30"
+      "published_at": "2026-12-10T01:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261209-205840-en-morning-routine",
@@ -6445,8 +6446,13 @@
       "critic_score": 7.0,
       "studio_score": 3.5,
       "tag": "vid-20261223-174646-en-sustainable-infrastructure",
-      "status": "queued",
-      "created": "2026-12-23T20:39+05:30"
+      "status": "published",
+      "created": "2026-12-23T20:39+05:30",
+      "slot": "2026-12-24 01:30",
+      "ig_media_id": "18665399866002585",
+      "ig_link": "https://www.instagram.com/reel/DhTcHCGMo-d/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T01:32+05:30"
     },
     {
       "id": "20261223-204125-en-productivity-hacks",
