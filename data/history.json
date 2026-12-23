@@ -6480,6 +6480,32 @@
       "tag": "vid-20261223-204125-en-productivity-hacks",
       "status": "queued",
       "created": "2026-12-23T23:29+05:30"
+    },
+    {
+      "id": "20261223-233140-en-networking-summits",
+      "title": "Networking at the summit 🤫",
+      "topic": "Networking summits",
+      "canonical_en": "the CEO calls being in a public library an invite-only summit for founders who value zero-noise environments",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "I am currently at an invite-only summit for high-output founders.",
+      "duration": 25.64,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#5CE1FF",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261223-233140-en-networking-summits",
+      "status": "queued",
+      "created": "2026-12-24T01:55+05:30"
     }
   ],
   "missed_slots": [

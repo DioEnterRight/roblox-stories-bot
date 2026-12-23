@@ -1836,6 +1836,15 @@
       "language": "en",
       "video_id": "20261223-204125-en-productivity-hacks",
       "created": "2026-12-23T23:29+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls being in a public library an invite-only summit for founders who value zero-noise environments",
+      "category": "networking events",
+      "hook": "I’m currently at an invite-only summit for founders who value deep work and zero-noise environments.",
+      "twist": "he is at the local public library because his internet was cut off",
+      "language": "en",
+      "video_id": "20261223-233140-en-networking-summits",
+      "created": "2026-12-24T01:55+05:30"
     }
   ],
   "backlog": [
@@ -1923,23 +1932,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls being in a public library an invite-only summit for founders who value zero-noise environments",
-      "category": "networking events",
-      "hook": "I’m currently at an invite-only summit for founders who value deep work and zero-noise environments.",
-      "setup": "claims he is attending an exclusive, high-level networking event",
-      "twist": "he is at the local public library because his internet was cut off",
-      "visual_gag": "a librarian in the background staring intensely at his box-head while pointing at a 'Quiet Zone' sign",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-22T21:14+05:30"
     },
     {
       "canonical_en": "The CEO calls adding things to an Amazon wishlist 'curating a future-ready infrastructure pipeline'.",
