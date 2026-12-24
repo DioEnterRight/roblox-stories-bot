@@ -3036,7 +3036,8 @@
       "ig_media_id": "17875963386645723",
       "ig_link": "https://www.instagram.com/reel/DgwWxyIhlTz/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T10:32+05:30"
+      "published_at": "2026-12-10T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-044823-hi-housing-society-power-strugg",
@@ -6543,8 +6544,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261224-015734-en-ai-startup-trend",
-      "status": "queued",
-      "created": "2026-12-24T04:15+05:30"
+      "status": "published",
+      "created": "2026-12-24T04:15+05:30",
+      "slot": "2026-12-24 10:30",
+      "ig_media_id": "18428147989156386",
+      "ig_link": "https://www.instagram.com/reel/DhUdYqtzjjL/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T11:02+05:30"
     },
     {
       "id": "20261224-050329-hi-online-shopping",
