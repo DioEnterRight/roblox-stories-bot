@@ -6764,6 +6764,33 @@
       "tag": "vid-20261224-225853-en-product-launch",
       "status": "queued",
       "created": "2026-12-25T01:31+05:30"
+    },
+    {
+      "id": "20261225-013307-en-social-media-engagement",
+      "title": "Personal brand strategy 📈",
+      "topic": "Social Media Engagement",
+      "canonical_en": "the CEO calls refresh-scrolling his own empty profile 'global thought leadership engagement'",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "Your personal brand is a high-yield asset that requires constant market oversight.",
+      "duration": 30.85,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261225-013307-en-social-media-engagement",
+      "status": "queued",
+      "created": "2026-12-25T04:12+05:30"
     }
   ],
   "missed_slots": [
