@@ -1872,6 +1872,15 @@
       "language": "hi",
       "video_id": "20261224-075918-hi-rent-negotiation",
       "created": "2026-12-24T10:35+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls peeling peas for his mom 'automated agricultural processing'.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "My team is currently disrupting the supply chain by optimizing raw material extraction.",
+      "twist": "He is sitting on a stool in a tie, peeling a large pile of peas into a plastic bowl.",
+      "language": "hi",
+      "video_id": "20261224-103725-hi-pea-processing-ceo",
+      "created": "2026-12-24T13:36+05:30"
     }
   ],
   "backlog": [
@@ -1959,24 +1968,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls peeling peas for his mom 'automated agricultural processing'.",
-      "category": "mummy calling to ask what he actually does",
-      "hook": "My team is currently disrupting the supply chain by optimizing raw material extraction.",
-      "setup": "He talks about 'spherical inventory management' and 'high-volume output' in the FMCG sector.",
-      "twist": "He is sitting on a stool in a tie, peeling a large pile of peas into a plastic bowl.",
-      "punch_line": "I’ve processed three kilograms of inventory to ensure domestic food security.",
-      "visual_gag": "He is wearing a tie and a headset while meticulously popping peas out of pods into a steel 'thali'.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 9,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-23T14:58+05:30"
     },
     {
       "canonical_en": "The CEO calls his marriage biodata a corporate portfolio being shopped to strategic partners.",

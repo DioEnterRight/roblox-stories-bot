@@ -6608,6 +6608,32 @@
       "tag": "vid-20261224-075918-hi-rent-negotiation",
       "status": "queued",
       "created": "2026-12-24T10:35+05:30"
+    },
+    {
+      "id": "20261224-103725-hi-pea-processing-ceo",
+      "title": "Matar Processing CEO 🟢",
+      "topic": "Pea Processing CEO",
+      "canonical_en": "The CEO calls peeling peas for his mom 'automated agricultural processing'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "meri team supply chain ko disrupt kar rahi hai raw material processing pe focus karke",
+      "duration": 32.87,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FF9D2E",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.6,
+      "tag": "vid-20261224-103725-hi-pea-processing-ceo",
+      "status": "queued",
+      "created": "2026-12-24T13:36+05:30"
     }
   ],
   "missed_slots": [
