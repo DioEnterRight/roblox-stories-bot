@@ -3164,7 +3164,8 @@
       "ig_media_id": "18104219768385344",
       "ig_link": "https://www.instagram.com/reel/DgxpYdphZj6/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T22:34+05:30"
+      "published_at": "2026-12-10T22:34+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-185903-en-remote-work-policy",
@@ -3196,7 +3197,8 @@
       "ig_media_id": "18409474777204255",
       "ig_link": "https://www.instagram.com/reel/Dgx9t9xzzGo/",
       "ig_state": "posted",
-      "published_at": "2026-12-11T01:32+05:30"
+      "published_at": "2026-12-11T01:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-211707-en-pigeon-networking",
@@ -6702,8 +6704,13 @@
       "critic_score": 5.0,
       "studio_score": 4.0,
       "tag": "vid-20261224-172237-en-office",
-      "status": "queued",
-      "created": "2026-12-24T19:26+05:30"
+      "status": "published",
+      "created": "2026-12-24T19:26+05:30",
+      "slot": "2026-12-25 01:30",
+      "ig_media_id": "18136667425744767",
+      "ig_link": "https://www.instagram.com/reel/DhWA3SbBw8b/",
+      "ig_state": "posted",
+      "published_at": "2026-12-25T01:32+05:30"
     },
     {
       "id": "20261224-195901-en-salary-and-payday",
