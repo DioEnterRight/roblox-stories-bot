@@ -6571,6 +6571,32 @@
       "tag": "vid-20261224-050329-hi-online-shopping",
       "status": "queued",
       "created": "2026-12-24T07:11+05:30"
+    },
+    {
+      "id": "20261224-075918-hi-rent-negotiation",
+      "title": "Stealth Rent Hack 😎",
+      "topic": "rent negotiation",
+      "canonical_en": "The CEO calls hiding from the landlord a 'low-visibility operational strategy' to manage debt.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "rent day and the landlord uncle",
+      "hook_line": "main panch baje uthta hoon, kyunki mere startup ki rent subah panch par deni padti hai",
+      "duration": 29.97,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.6,
+      "tag": "vid-20261224-075918-hi-rent-negotiation",
+      "status": "queued",
+      "created": "2026-12-24T10:35+05:30"
     }
   ],
   "missed_slots": [

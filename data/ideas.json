@@ -1863,6 +1863,15 @@
       "language": "hi",
       "video_id": "20261224-050329-hi-online-shopping",
       "created": "2026-12-24T07:11+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls hiding from the landlord a 'low-visibility operational strategy' to manage debt.",
+      "category": "rent day and the landlord uncle",
+      "hook": "Successful founders know when to pivot to a stealth-mode operation to protect their assets.",
+      "twist": "He is lying flat on the floor, perfectly still, while the landlord shouts through the door.",
+      "language": "hi",
+      "video_id": "20261224-075918-hi-rent-negotiation",
+      "created": "2026-12-24T10:35+05:30"
     }
   ],
   "backlog": [
@@ -1950,24 +1959,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls hiding from the landlord a 'low-visibility operational strategy' to manage debt.",
-      "category": "rent day and the landlord uncle",
-      "hook": "Successful founders know when to pivot to a stealth-mode operation to protect their assets.",
-      "setup": "He talks about 'de-prioritizing aggressive debt collection' while the doorbell rings repeatedly.",
-      "twist": "He is lying flat on the floor, perfectly still, while the landlord shouts through the door.",
-      "punch_line": "I have successfully implemented a zero-visibility protocol for the remainder of the fiscal month.",
-      "visual_gag": "A low-angle shot of him lying under a table in a suit as the shadow of a man passes the door.",
-      "scores": {
-        "funny": 9,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-23T14:58+05:30"
     },
     {
       "canonical_en": "The CEO calls peeling peas for his mom 'automated agricultural processing'.",
