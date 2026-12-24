@@ -6731,6 +6731,32 @@
       "tag": "vid-20261224-195901-en-salary-and-payday",
       "status": "queued",
       "created": "2026-12-24T21:37+05:30"
+    },
+    {
+      "id": "20261224-225853-en-product-launch",
+      "title": "Hardware Infrastructure Pivot 💻",
+      "topic": "product launch",
+      "canonical_en": "the CEO calls selling his old laptop on Craigslist a hardware-focused infrastructure pivot",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "I wake up at five a.m. to close deals before sunrise.",
+      "duration": 27.9,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261224-225853-en-product-launch",
+      "status": "queued",
+      "created": "2026-12-25T01:31+05:30"
     }
   ],
   "missed_slots": [

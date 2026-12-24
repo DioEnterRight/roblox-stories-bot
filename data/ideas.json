@@ -1908,6 +1908,15 @@
       "language": "en",
       "video_id": "20261224-195901-en-salary-and-payday",
       "created": "2026-12-24T21:37+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls selling his old laptop on Craigslist a hardware-focused infrastructure pivot",
+      "category": "product launch",
+      "hook": "We’ve decided to sunset our legacy software to focus on a high-growth hardware play.",
+      "twist": "He is taking blurry photos of his 2012 laptop to list it on a second-hand site so he can pay his phone bill.",
+      "language": "en",
+      "video_id": "20261224-225853-en-product-launch",
+      "created": "2026-12-25T01:31+05:30"
     }
   ],
   "backlog": [
@@ -2026,23 +2035,6 @@
         "relatable": 9,
         "originality": 7,
         "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls selling his old laptop on Craigslist a hardware-focused infrastructure pivot",
-      "category": "product launch",
-      "hook": "We’ve decided to sunset our legacy software to focus on a high-growth hardware play.",
-      "setup": "He talks about how 'liquidating digital assets' is the first step toward a physical-first dominance in the tech market.",
-      "twist": "He is taking blurry photos of his 2012 laptop to list it on a second-hand site so he can pay his phone bill.",
-      "visual_gag": "The CEO holding a 'For Sale' sign next to a laptop that is clearly missing the 'E' and 'R' keys.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 7,
         "twist": 8
       },
       "language": "en",
