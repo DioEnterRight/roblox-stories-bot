@@ -1890,6 +1890,15 @@
       "language": "hi",
       "video_id": "20261224-134213-hi-marriage-biodata-as-investme",
       "created": "2026-12-24T17:20+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a bathroom door handle breaking a zero-distraction sensory deprivation lockdown",
+      "category": "the office",
+      "hook": "I’ve moved all my board meetings to a zero-distraction sensory deprivation zone.",
+      "twist": "He is actually stuck in the bathroom because the door handle fell off and he has no phone.",
+      "language": "en",
+      "video_id": "20261224-172237-en-office",
+      "created": "2026-12-24T19:26+05:30"
     }
   ],
   "backlog": [
@@ -2009,23 +2018,6 @@
         "originality": 7,
         "visual": 9,
         "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a bathroom door handle breaking a zero-distraction sensory deprivation lockdown",
-      "category": "the office",
-      "hook": "I’ve moved all my board meetings to a zero-distraction sensory deprivation zone.",
-      "setup": "He claims he's eliminated all digital noise to ensure 100% strategic alignment with the company's core vision.",
-      "twist": "He is actually stuck in the bathroom because the door handle fell off and he has no phone.",
-      "visual_gag": "The CEO sitting on a closed toilet seat in a suit, talking to a tiled wall while holding a broken door handle.",
-      "scores": {
-        "funny": 8,
-        "relatable": 6,
-        "originality": 8,
-        "visual": 9,
-        "twist": 9
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"

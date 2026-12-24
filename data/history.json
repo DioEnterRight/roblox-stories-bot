@@ -6666,6 +6666,32 @@
       "tag": "vid-20261224-134213-hi-marriage-biodata-as-investme",
       "status": "queued",
       "created": "2026-12-24T17:20+05:30"
+    },
+    {
+      "id": "20261224-172237-en-office",
+      "title": "Zero‑Distraction Lockdown 🚽",
+      "topic": "office",
+      "canonical_en": "the CEO calls a bathroom door handle breaking a zero-distraction sensory deprivation lockdown",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "I’ve moved all my board meetings to a zerodistraction sensory deprivation zone.",
+      "duration": 27.37,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261224-172237-en-office",
+      "status": "queued",
+      "created": "2026-12-24T19:26+05:30"
     }
   ],
   "missed_slots": [
