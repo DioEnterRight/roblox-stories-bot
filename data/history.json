@@ -6538,6 +6538,32 @@
       "tag": "vid-20261224-015734-en-ai-startup-trend",
       "status": "queued",
       "created": "2026-12-24T04:15+05:30"
+    },
+    {
+      "id": "20261224-050329-hi-online-shopping",
+      "title": "Future-Ready Cart Hustle 🚀",
+      "topic": "Online Shopping",
+      "canonical_en": "The CEO calls adding things to an Amazon wishlist 'curating a future-ready infrastructure pipeline'.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "hum agle saal ke liye ek bada infrastructure pipeline bana rahe hain",
+      "duration": 30.04,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.6,
+      "tag": "vid-20261224-050329-hi-online-shopping",
+      "status": "queued",
+      "created": "2026-12-24T07:11+05:30"
     }
   ],
   "missed_slots": [

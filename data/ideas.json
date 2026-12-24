@@ -1854,6 +1854,15 @@
       "language": "en",
       "video_id": "20261224-015734-en-ai-startup-trend",
       "created": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls adding things to an Amazon wishlist 'curating a future-ready infrastructure pipeline'.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "We are currently building a massive infrastructure pipeline to scale our operations next year.",
+      "twist": "His Amazon cart has 54 items totaling 8 lakhs, but his 'Place Order' button is grayed out.",
+      "language": "hi",
+      "video_id": "20261224-050329-hi-online-shopping",
+      "created": "2026-12-24T07:11+05:30"
     }
   ],
   "backlog": [
@@ -1941,24 +1950,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls adding things to an Amazon wishlist 'curating a future-ready infrastructure pipeline'.",
-      "category": "the festive season bonus and big online sale shopping",
-      "hook": "We are currently building a massive infrastructure pipeline to scale our operations next year.",
-      "setup": "He talks about 'securing high-end hardware' during a 'market-wide liquidation event'.",
-      "twist": "His Amazon cart has 54 items totaling 8 lakhs, but his 'Place Order' button is grayed out.",
-      "punch_line": "Our acquisition strategy is currently in the 'infinite contemplation' phase to avoid over-leveraging.",
-      "visual_gag": "A laptop screen showing a cart full of MacBooks and Rolexes with the 'Remove' button being clicked.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 9
-      },
-      "language": "hi",
-      "added": "2026-12-23T14:58+05:30"
     },
     {
       "canonical_en": "The CEO calls hiding from the landlord a 'low-visibility operational strategy' to manage debt.",
