@@ -3068,7 +3068,8 @@
       "ig_media_id": "18148171924734183",
       "ig_link": "https://www.instagram.com/reel/DgwswE8BIlH/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T13:44+05:30"
+      "published_at": "2026-12-10T13:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-082252-hi-cash-flow-positivity",
@@ -6606,8 +6607,13 @@
       "critic_score": 5.0,
       "studio_score": 5.6,
       "tag": "vid-20261224-075918-hi-rent-negotiation",
-      "status": "queued",
-      "created": "2026-12-24T10:35+05:30"
+      "status": "published",
+      "created": "2026-12-24T10:35+05:30",
+      "slot": "2026-12-24 16:30",
+      "ig_media_id": "18108890192562796",
+      "ig_link": "https://www.instagram.com/reel/DhVC_wQidwA/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T16:31+05:30"
     },
     {
       "id": "20261224-103725-hi-pea-processing-ceo",
