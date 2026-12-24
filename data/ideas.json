@@ -1899,6 +1899,15 @@
       "language": "en",
       "video_id": "20261224-172237-en-office",
       "created": "2026-12-24T19:26+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a handwritten IOU note a long-term equity-based compensation model",
+      "category": "salary and payday",
+      "hook": "I’ve transitioned my entire compensation package to a long-term equity-only model.",
+      "twist": "He is trying to pay for a single samosa at a street stall with a scrap of paper that says 'IOU 15 Rupees'.",
+      "language": "en",
+      "video_id": "20261224-195901-en-salary-and-payday",
+      "created": "2026-12-24T21:37+05:30"
     }
   ],
   "backlog": [
@@ -2017,23 +2026,6 @@
         "relatable": 9,
         "originality": 7,
         "visual": 9,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a handwritten IOU note a long-term equity-based compensation model",
-      "category": "salary and payday",
-      "hook": "I’ve transitioned my entire compensation package to a long-term equity-only model.",
-      "setup": "He explains that liquid cash is a 'distraction' and that real founders focus on building generational wealth through ownership.",
-      "twist": "He is trying to pay for a single samosa at a street stall with a scrap of paper that says 'IOU 15 Rupees'.",
-      "visual_gag": "A close-up of a greasy handwritten note being handed to a very confused street vendor.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
         "twist": 8
       },
       "language": "en",

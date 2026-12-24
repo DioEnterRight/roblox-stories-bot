@@ -6699,6 +6699,33 @@
       "tag": "vid-20261224-172237-en-office",
       "status": "queued",
       "created": "2026-12-24T19:26+05:30"
+    },
+    {
+      "id": "20261224-195901-en-salary-and-payday",
+      "title": "Equity‑Only Samosa Deal 🍲",
+      "topic": "salary and payday",
+      "canonical_en": "the CEO calls a handwritten IOU note a long-term equity-based compensation model",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I’ve transitioned my entire compensation package to a longterm equityonly model.",
+      "duration": 24.47,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261224-195901-en-salary-and-payday",
+      "status": "queued",
+      "created": "2026-12-24T21:37+05:30"
     }
   ],
   "missed_slots": [
