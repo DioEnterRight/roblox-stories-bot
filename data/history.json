@@ -6575,8 +6575,13 @@
       "critic_score": 5.0,
       "studio_score": 5.6,
       "tag": "vid-20261224-050329-hi-online-shopping",
-      "status": "queued",
-      "created": "2026-12-24T07:11+05:30"
+      "status": "published",
+      "created": "2026-12-24T07:11+05:30",
+      "slot": "2026-12-24 13:30",
+      "ig_media_id": "18379736821246242",
+      "ig_link": "https://www.instagram.com/reel/DhUuhPYhjYc/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T13:32+05:30"
     },
     {
       "id": "20261224-075918-hi-rent-negotiation",
