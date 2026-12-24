@@ -3100,7 +3100,8 @@
       "ig_media_id": "18117393017071830",
       "ig_link": "https://www.instagram.com/reel/DgxAE1iPJRr/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T16:33+05:30"
+      "published_at": "2026-12-10T16:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-120608-hi-hostile-takeover-auto-ride",
@@ -3131,7 +3132,8 @@
       "ig_media_id": "18142727257726482",
       "ig_link": "https://www.instagram.com/reel/DgxUniCK8l0/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T19:32+05:30"
+      "published_at": "2026-12-10T19:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-155432-hi-boycotting-upsc-exam-for-ent",
@@ -6638,8 +6640,13 @@
       "critic_score": 8.0,
       "studio_score": 5.6,
       "tag": "vid-20261224-103725-hi-pea-processing-ceo",
-      "status": "queued",
-      "created": "2026-12-24T13:36+05:30"
+      "status": "published",
+      "created": "2026-12-24T13:36+05:30",
+      "slot": "2026-12-24 19:30",
+      "ig_media_id": "18132512341895786",
+      "ig_link": "https://www.instagram.com/reel/DhVZJ9muK3I/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T19:45+05:30"
     },
     {
       "id": "20261224-134213-hi-marriage-biodata-as-investme",
