@@ -6640,6 +6640,32 @@
       "tag": "vid-20261224-103725-hi-pea-processing-ceo",
       "status": "queued",
       "created": "2026-12-24T13:36+05:30"
+    },
+    {
+      "id": "20261224-134213-hi-marriage-biodata-as-investme",
+      "title": "The 50 Crore Marriage Merger 💍",
+      "topic": "Marriage Biodata as Investment Deck",
+      "canonical_en": "The CEO calls his marriage biodata a corporate portfolio being shopped to strategic partners.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook_line": "hum filhaal ek compatible high-value entity ke saath long-term merger ki talaash mein hain",
+      "duration": 35.48,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261224-134213-hi-marriage-biodata-as-investme",
+      "status": "queued",
+      "created": "2026-12-24T17:20+05:30"
     }
   ],
   "missed_slots": [
