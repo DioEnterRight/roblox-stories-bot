@@ -2972,7 +2972,8 @@
       "ig_media_id": "18123797075084620",
       "ig_link": "https://www.instagram.com/reel/Dgvtk2yAuvf/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T04:32+05:30"
+      "published_at": "2026-12-10T04:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261209-231756-en-quarterly-results",
@@ -3003,7 +3004,8 @@
       "ig_media_id": "18177765655457634",
       "ig_link": "https://www.instagram.com/reel/DgwCEu6TAxI/",
       "ig_state": "posted",
-      "published_at": "2026-12-10T07:31+05:30"
+      "published_at": "2026-12-10T07:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261210-015302-en-administrative-efficiency",
@@ -6509,8 +6511,13 @@
       "critic_score": 5.0,
       "studio_score": 5.0,
       "tag": "vid-20261223-233140-en-networking-summits",
-      "status": "queued",
-      "created": "2026-12-24T01:55+05:30"
+      "status": "published",
+      "created": "2026-12-24T01:55+05:30",
+      "slot": "2026-12-24 07:30",
+      "ig_media_id": "18145751197710949",
+      "ig_link": "https://www.instagram.com/reel/DhUFR5ZuURI/",
+      "ig_state": "posted",
+      "published_at": "2026-12-24T07:32+05:30"
     },
     {
       "id": "20261224-015734-en-ai-startup-trend",
