@@ -6997,8 +6997,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261225-195720-en-productivity-hacks",
-      "status": "queued",
-      "created": "2026-12-25T22:23+05:30"
+      "status": "published",
+      "created": "2026-12-25T22:23+05:30",
+      "slot": "2026-12-26 04:30",
+      "ig_media_id": "17965260513270967",
+      "ig_link": "https://www.instagram.com/reel/DhY6VGyu0uu/",
+      "ig_state": "posted",
+      "published_at": "2026-12-26T04:32+05:30"
     },
     {
       "id": "20261225-225825-en-family-hustle",
