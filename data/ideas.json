@@ -1935,6 +1935,15 @@
       "language": "hi",
       "video_id": "20261225-050517-hi-cashback",
       "created": "2026-12-25T07:20+05:30"
+    },
+    {
+      "canonical_en": "Grocery list masquerading as a KPI chart",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "When Sharma ji’s son launches a startup, I launch my mindset",
+      "twist": "The chart is his grocery list with checkmarks",
+      "language": "hi",
+      "video_id": "20261225-083503-hi-jobless-ceo-flexing",
+      "created": "2026-12-25T10:32+05:30"
     }
   ],
   "backlog": [
@@ -2056,6 +2065,74 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "Trash‑dumping as a zero‑cost recycling deal",
+      "category": "the housing society WhatsApp group",
+      "hook": "Our building's waste management is a strategic partnership",
+      "setup": "I negotiated a zero‑cost recycling deal with the society",
+      "twist": "The ‘deal’ is me dumping my trash in the neighbor’s bin",
+      "visual_gag": "A trash bag sliding into a neighbor’s door while he smiles smugly",
+      "scores": {
+        "funny": 6,
+        "relatable": 5,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-25T10:32+05:30"
+    },
+    {
+      "canonical_en": "Paying loan instalment with a mango",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Salary day is a cash‑flow celebration for my portfolio",
+      "setup": "I allocate funds to strategic debt reduction",
+      "twist": "I pay my loan by handing my mom a mango",
+      "visual_gag": "A mango placed on a handwritten IOU note labeled ‘Loan Payment’",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 6,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-25T10:32+05:30"
+    },
+    {
+      "canonical_en": "Folded towel as a prototype that scales instantly",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "I'm rehearsing the Shark Tank pitch that will change my life",
+      "setup": "I demo a prototype that scales in seconds",
+      "twist": "Prototype is a folded towel I call ‘instant revenue generator’",
+      "visual_gag": "He unfurls a bath towel like a banner while a camera zooms in",
+      "scores": {
+        "funny": 7,
+        "relatable": 5,
+        "originality": 7,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-25T10:32+05:30"
+    },
+    {
+      "canonical_en": "Bus ride as a market expansion tour",
+      "category": "the morning commute he calls a business trip",
+      "hook": "My daily commute is a high‑impact market expansion tour",
+      "setup": "I network with commuters, close micro‑deals on the bus",
+      "twist": "I’m just holding a coffee cup and swapping seats for a better view",
+      "visual_gag": "He shows a hand‑shake emoji on his phone while seated beside a stranger",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 6,
+        "visual": 5,
+        "twist": 6
+      },
+      "language": "hi",
+      "added": "2026-12-25T10:32+05:30"
     }
   ]
 }

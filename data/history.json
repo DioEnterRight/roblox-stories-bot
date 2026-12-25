@@ -6830,6 +6830,32 @@
       "tag": "vid-20261225-050517-hi-cashback",
       "status": "queued",
       "created": "2026-12-25T07:20+05:30"
+    },
+    {
+      "id": "20261225-083503-hi-jobless-ceo-flexing",
+      "title": "मेरा केपीआई चार्ट शर्मा जी के बेटे से बेहतर है!",
+      "topic": "jobless CEO flexing",
+      "canonical_en": "Grocery list masquerading as a KPI chart",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "jab Sharma ji ka beta startup launch karta hai, main apna mindset launch karta hoon.",
+      "duration": 26.54,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.7,
+      "tag": "vid-20261225-083503-hi-jobless-ceo-flexing",
+      "status": "queued",
+      "created": "2026-12-25T10:32+05:30"
     }
   ],
   "missed_slots": [
