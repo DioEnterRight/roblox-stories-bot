@@ -3358,7 +3358,8 @@
       "ig_media_id": "18024539291971086",
       "ig_link": "https://www.instagram.com/reel/DgzkzkUzjX8/",
       "ig_state": "posted",
-      "published_at": "2026-12-11T16:32+05:30"
+      "published_at": "2026-12-11T16:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261211-131052-hi-thermal-hack",
@@ -6866,8 +6867,13 @@
       "critic_score": 7.0,
       "studio_score": 5.7,
       "tag": "vid-20261225-083503-hi-jobless-ceo-flexing",
-      "status": "queued",
-      "created": "2026-12-25T10:32+05:30"
+      "status": "published",
+      "created": "2026-12-25T10:32+05:30",
+      "slot": "2026-12-25 16:30",
+      "ig_media_id": "18138241414756817",
+      "ig_link": "https://www.instagram.com/reel/DhXn7fOhmWv/",
+      "ig_state": "posted",
+      "published_at": "2026-12-25T16:32+05:30"
     },
     {
       "id": "20261225-103441-hi-the-jobless-ceo",
