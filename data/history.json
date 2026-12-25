@@ -6899,8 +6899,13 @@
       "critic_score": 6.0,
       "studio_score": 5.6,
       "tag": "vid-20261225-103441-hi-the-jobless-ceo",
-      "status": "queued",
-      "created": "2026-12-25T12:53+05:30"
+      "status": "published",
+      "created": "2026-12-25T12:53+05:30",
+      "slot": "2026-12-25 19:30",
+      "ig_media_id": "17918136390484678",
+      "ig_link": "https://www.instagram.com/reel/DhX8bUeBsng/",
+      "ig_state": "posted",
+      "published_at": "2026-12-25T19:31+05:30"
     },
     {
       "id": "20261225-135903-hi-paying-loan-with-a-mango",
