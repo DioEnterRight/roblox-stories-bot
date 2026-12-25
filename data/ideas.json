@@ -1989,6 +1989,15 @@
       "language": "en",
       "video_id": "20261225-225825-en-family-hustle",
       "created": "2026-12-26T00:55+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls staring into his dead phone screen a confidential one-on-one executive review.",
+      "category": "meetings",
+      "hook": "I never delegate critical performance reviews. Today I had a high-stakes sync with our Lead Strategist.",
+      "twist": "His phone battery died hours ago, and he was just aggressively nodding at his own reflection in the black glass.",
+      "language": "en",
+      "video_id": "20261226-020017-en-meetings",
+      "created": "2026-12-26T03:52+05:30"
     }
   ],
   "backlog": [
@@ -2127,23 +2136,6 @@
       },
       "language": "hi",
       "added": "2026-12-25T10:32+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls staring into his dead phone screen a confidential one-on-one executive review.",
-      "category": "meetings",
-      "hook": "I never delegate critical performance reviews. Today I had a high-stakes sync with our Lead Strategist.",
-      "setup": "Claims he spent an intense hour staring down his top executive to realign on company vision.",
-      "twist": "His phone battery died hours ago, and he was just aggressively nodding at his own reflection in the black glass.",
-      "visual_gag": "Holding a black unlit smartphone two inches from his nose, making serious corporate gestures at his faint reflection.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-25T22:23+05:30"
     },
     {
       "canonical_en": "The CEO calls finding a coin stuck in a vending machine a successful capital exit.",

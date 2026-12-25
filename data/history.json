@@ -7025,6 +7025,32 @@
       "tag": "vid-20261225-225825-en-family-hustle",
       "status": "queued",
       "created": "2026-12-26T00:55+05:30"
+    },
+    {
+      "id": "20261226-020017-en-meetings",
+      "title": "Executive Alignment Session 📱",
+      "topic": "meetings",
+      "canonical_en": "The CEO calls staring into his dead phone screen a confidential one-on-one executive review.",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "I never delegate critical performance reviews. Today I synced with our Lead Strategist.",
+      "duration": 27.48,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261226-020017-en-meetings",
+      "status": "queued",
+      "created": "2026-12-26T03:52+05:30"
     }
   ],
   "missed_slots": [
