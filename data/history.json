@@ -3390,7 +3390,8 @@
       "ig_media_id": "18053077532831071",
       "ig_link": "https://www.instagram.com/reel/Dgz5Veepgyp/",
       "ig_state": "posted",
-      "published_at": "2026-12-11T19:32+05:30"
+      "published_at": "2026-12-11T19:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261211-152957-hi-a-linkedin-announcement-that",
@@ -3421,7 +3422,8 @@
       "ig_media_id": "18030224579869238",
       "ig_link": "https://www.instagram.com/reel/Dg0Ofbjqbwf/",
       "ig_state": "posted",
-      "published_at": "2026-12-11T22:37+05:30"
+      "published_at": "2026-12-11T22:37+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261211-180214-en-productivity-hacks",
@@ -6931,8 +6933,13 @@
       "critic_score": 7.0,
       "studio_score": 4.0,
       "tag": "vid-20261225-135903-hi-paying-loan-with-a-mango",
-      "status": "queued",
-      "created": "2026-12-25T17:06+05:30"
+      "status": "published",
+      "created": "2026-12-25T17:06+05:30",
+      "slot": "2026-12-25 22:30",
+      "ig_media_id": "17922677796664318",
+      "ig_link": "https://www.instagram.com/reel/DhYSXCWC50o/",
+      "ig_state": "posted",
+      "published_at": "2026-12-25T22:43+05:30"
     },
     {
       "id": "20261225-170844-en-hiring-a-pigeon",
