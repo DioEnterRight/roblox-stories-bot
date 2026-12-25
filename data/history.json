@@ -6933,6 +6933,32 @@
       "tag": "vid-20261225-135903-hi-paying-loan-with-a-mango",
       "status": "queued",
       "created": "2026-12-25T17:06+05:30"
+    },
+    {
+      "id": "20261225-170844-en-hiring-a-pigeon",
+      "title": "How I hired my new Head of Logistics 🐦",
+      "topic": "Hiring a pigeon",
+      "canonical_en": "the CEO calls a pigeon his Head of Logistics for urban terrain navigation",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "I only hire top talent who can navigate complex urban environments without relying on GPS.",
+      "duration": 33.64,
+      "look": {
+        "main": "street",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261225-170844-en-hiring-a-pigeon",
+      "status": "queued",
+      "created": "2026-12-25T19:55+05:30"
     }
   ],
   "missed_slots": [

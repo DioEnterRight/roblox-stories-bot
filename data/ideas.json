@@ -1962,6 +1962,15 @@
       "language": "hi",
       "video_id": "20261225-135903-hi-paying-loan-with-a-mango",
       "created": "2026-12-25T17:06+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a pigeon his Head of Logistics for urban terrain navigation",
+      "category": "team and hiring",
+      "hook": "I only hire 'Force Multipliers' who can navigate complex urban terrains without a GPS.",
+      "twist": "He is saluting a pigeon that landed on his window sill with a discarded piece of bread.",
+      "language": "en",
+      "video_id": "20261225-170844-en-hiring-a-pigeon",
+      "created": "2026-12-25T19:55+05:30"
     }
   ],
   "backlog": [
@@ -2063,23 +2072,6 @@
         "originality": 7,
         "visual": 9,
         "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a pigeon his Head of Logistics for urban terrain navigation",
-      "category": "team and hiring",
-      "hook": "I only hire 'Force Multipliers' who can navigate complex urban terrains without a GPS.",
-      "setup": "He introduces his new Head of Logistics, praising his 24/7 availability and ability to find resources in any environment.",
-      "twist": "He is saluting a pigeon that landed on his window sill with a discarded piece of bread.",
-      "visual_gag": "The CEO pointing a laser pointer at a pigeon while the pigeon stares blankly back at him.",
-      "scores": {
-        "funny": 8,
-        "relatable": 5,
-        "originality": 8,
-        "visual": 8,
-        "twist": 7
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
