@@ -1971,6 +1971,15 @@
       "language": "en",
       "video_id": "20261225-170844-en-hiring-a-pigeon",
       "created": "2026-12-25T19:55+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls setting dozens of phone alarms one minute apart a micro-burst sleep scheduling hack.",
+      "category": "productivity hacks",
+      "hook": "Eight hours of continuous sleep is a legacy mindset. I run high-frequency micro-rest sprints.",
+      "twist": "His phone alarm screen shows 47 consecutive alarms toggled on from 6:00 AM to 6:47 AM, one minute apart.",
+      "language": "en",
+      "video_id": "20261225-195720-en-productivity-hacks",
+      "created": "2026-12-25T22:23+05:30"
     }
   ],
   "backlog": [
@@ -2109,6 +2118,125 @@
       },
       "language": "hi",
       "added": "2026-12-25T10:32+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his dad dropping him off at the bus stop an executive chauffeur sync.",
+      "category": "family asking about the job",
+      "hook": "Top founders don't drive—they use transit time for high-level board governance.",
+      "setup": "Describes a private vehicular transit where a senior advisor provides real-time feedback on leadership strategy.",
+      "twist": "His dad in an undershirt is yelling at him to get out of the car so he isn't late to sit at the bus stop.",
+      "visual_gag": "Sitting in the passenger seat of an old rusty hatchback while his annoyed dad hands him a plastic lunchbox.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls staring into his dead phone screen a confidential one-on-one executive review.",
+      "category": "meetings",
+      "hook": "I never delegate critical performance reviews. Today I had a high-stakes sync with our Lead Strategist.",
+      "setup": "Claims he spent an intense hour staring down his top executive to realign on company vision.",
+      "twist": "His phone battery died hours ago, and he was just aggressively nodding at his own reflection in the black glass.",
+      "visual_gag": "Holding a black unlit smartphone two inches from his nose, making serious corporate gestures at his faint reflection.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls finding a coin stuck in a vending machine a successful capital exit.",
+      "category": "salary and payday",
+      "hook": "Today was payday at HQ, and we hit our target payout structure ahead of schedule.",
+      "setup": "Boasts about a major liquidity event resulting in an immediate physical payout from an automated financial terminal.",
+      "twist": "He repeatedly kicked a rusty vending machine until a single quarter fell into the coin tray.",
+      "visual_gag": "Kneeling on dirty linoleum in front of an off-brand soda machine, holding up a single 25-cent coin like a trophy.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a frozen 0% computer update screen a zero-volatility quarterly performance metric.",
+      "category": "quarterly results",
+      "hook": "In a volatile market, consistency is everything. Our Q3 operational growth line is completely flat.",
+      "setup": "Shows off a steady, non-fluctuating digital metric to prove his organization has absolute stability.",
+      "twist": "It's just an old monitor stuck on a frozen screen reading 'Updating 0% - Do not turn off your computer'.",
+      "visual_gag": "Pointing proudly with a laser pointer at a dusty monitor stuck on 'Windows Update 0%' for 8 straight hours.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls falling asleep upright in his desk chair an unlimited paid sabbatical.",
+      "category": "vacation and leave",
+      "hook": "Most founders burn out because they don't offer unlimited PTO. I just took a three-week luxury retreat.",
+      "setup": "Claims to have taken an executive remote sabbatical to recharge without losing operational momentum.",
+      "twist": "He passed out in his plastic desk chair with his sweatshirt pulled over his head for 14 hours straight.",
+      "visual_gag": "Sleeping sitting completely upright in a plastic lawn chair with a paper bowl taped over his eyes as a sleep mask.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls using free fast-food Wi-Fi from the parking lot securing an enterprise fiber network.",
+      "category": "the office",
+      "hook": "We just migrated HQ to a dedicated gigabit fiber line with zero setup cost.",
+      "setup": "Explains how he bypassed traditional ISP contracts to secure hyper-fast enterprise bandwidth for global deployment.",
+      "twist": "He's squatting outside a closed diner holding a greasy crumpled receipt up to a streetlight to read the Wi-Fi password.",
+      "visual_gag": "Squatting on an upturned bucket behind a restaurant trash bin, holding a laptop on his knees while typing in 'FreeGuestWiFi2024'.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls writing 'BETA' on his torn sneaker a v2 hardware product rollout.",
+      "category": "product launch",
+      "hook": "Static hardware is dead. Today we pushed a major v2 physical update to our daily operational gear.",
+      "setup": "Explains how agile continuous deployment applies to physical assets to extend equipment lifecycle.",
+      "twist": "He used a white dry-erase marker to write the word 'BETA' over a hole in the toe of his shoe.",
+      "visual_gag": "Crouching on the floor applying a fresh strip of duct tape over his bare sock visible through his torn sneaker.",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-25T22:23+05:30"
     }
   ]
 }

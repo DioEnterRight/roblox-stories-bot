@@ -6959,6 +6959,33 @@
       "tag": "vid-20261225-170844-en-hiring-a-pigeon",
       "status": "queued",
       "created": "2026-12-25T19:55+05:30"
+    },
+    {
+      "id": "20261225-195720-en-productivity-hacks",
+      "title": "My 47-Alarm CEO Sleep Protocol ⏰",
+      "topic": "productivity hacks",
+      "canonical_en": "The CEO calls setting dozens of phone alarms one minute apart a micro-burst sleep scheduling hack.",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "I wake up at four a.m. because empires don't build themselves.",
+      "duration": 35.58,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261225-195720-en-productivity-hacks",
+      "status": "queued",
+      "created": "2026-12-25T22:23+05:30"
     }
   ],
   "missed_slots": [
