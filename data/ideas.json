@@ -1944,6 +1944,15 @@
       "language": "hi",
       "video_id": "20261225-083503-hi-jobless-ceo-flexing",
       "created": "2026-12-25T10:32+05:30"
+    },
+    {
+      "canonical_en": "Trash‑dumping as a zero‑cost recycling deal",
+      "category": "the housing society WhatsApp group",
+      "hook": "Our building's waste management is a strategic partnership",
+      "twist": "The ‘deal’ is me dumping my trash in the neighbor’s bin",
+      "language": "hi",
+      "video_id": "20261225-103441-hi-the-jobless-ceo",
+      "created": "2026-12-25T12:53+05:30"
     }
   ],
   "backlog": [
@@ -2065,23 +2074,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Trash‑dumping as a zero‑cost recycling deal",
-      "category": "the housing society WhatsApp group",
-      "hook": "Our building's waste management is a strategic partnership",
-      "setup": "I negotiated a zero‑cost recycling deal with the society",
-      "twist": "The ‘deal’ is me dumping my trash in the neighbor’s bin",
-      "visual_gag": "A trash bag sliding into a neighbor’s door while he smiles smugly",
-      "scores": {
-        "funny": 6,
-        "relatable": 5,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-25T10:32+05:30"
     },
     {
       "canonical_en": "Paying loan instalment with a mango",

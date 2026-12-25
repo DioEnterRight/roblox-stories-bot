@@ -6862,6 +6862,33 @@
       "tag": "vid-20261225-083503-hi-jobless-ceo-flexing",
       "status": "queued",
       "created": "2026-12-25T10:32+05:30"
+    },
+    {
+      "id": "20261225-103441-hi-the-jobless-ceo",
+      "title": "Zero Cost Recycling Deal 😎",
+      "topic": "the jobless CEO",
+      "canonical_en": "Trash‑dumping as a zero‑cost recycling deal",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "hamari building ka waste management ek strategic partnership hai",
+      "duration": 32.17,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.6,
+      "tag": "vid-20261225-103441-hi-the-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-25T12:53+05:30"
     }
   ],
   "missed_slots": [
