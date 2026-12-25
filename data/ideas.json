@@ -1980,6 +1980,15 @@
       "language": "en",
       "video_id": "20261225-195720-en-productivity-hacks",
       "created": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his dad dropping him off at the bus stop an executive chauffeur sync.",
+      "category": "family asking about the job",
+      "hook": "Top founders don't drive—they use transit time for high-level board governance.",
+      "twist": "His dad in an undershirt is yelling at him to get out of the car so he isn't late to sit at the bus stop.",
+      "language": "en",
+      "video_id": "20261225-225825-en-family-hustle",
+      "created": "2026-12-26T00:55+05:30"
     }
   ],
   "backlog": [
@@ -2118,23 +2127,6 @@
       },
       "language": "hi",
       "added": "2026-12-25T10:32+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls his dad dropping him off at the bus stop an executive chauffeur sync.",
-      "category": "family asking about the job",
-      "hook": "Top founders don't drive—they use transit time for high-level board governance.",
-      "setup": "Describes a private vehicular transit where a senior advisor provides real-time feedback on leadership strategy.",
-      "twist": "His dad in an undershirt is yelling at him to get out of the car so he isn't late to sit at the bus stop.",
-      "visual_gag": "Sitting in the passenger seat of an old rusty hatchback while his annoyed dad hands him a plastic lunchbox.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-25T22:23+05:30"
     },
     {
       "canonical_en": "The CEO calls staring into his dead phone screen a confidential one-on-one executive review.",
