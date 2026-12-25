@@ -6797,6 +6797,33 @@
       "tag": "vid-20261225-013307-en-social-media-engagement",
       "status": "queued",
       "created": "2026-12-25T04:12+05:30"
+    },
+    {
+      "id": "20261225-050517-hi-cashback",
+      "title": "₹1 High Yield Dividend 🤑",
+      "topic": "cashback",
+      "canonical_en": "The CEO calls a one-rupee phone cashback a 'high-yield liquid dividend' from a fintech partner.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "sacha businessman wahi hai jo sote waqt bhi passive income kamaye",
+      "duration": 33.11,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FF9D2E",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261225-050517-hi-cashback",
+      "status": "queued",
+      "created": "2026-12-25T07:20+05:30"
     }
   ],
   "missed_slots": [

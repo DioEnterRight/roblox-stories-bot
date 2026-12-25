@@ -1926,6 +1926,15 @@
       "language": "en",
       "video_id": "20261225-013307-en-social-media-engagement",
       "created": "2026-12-25T04:12+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a one-rupee phone cashback a 'high-yield liquid dividend' from a fintech partner.",
+      "category": "phone payments and cashback offers",
+      "hook": "We only partner with platforms that offer immediate, scalable returns on every transaction.",
+      "twist": "His phone screen shows a Google Pay scratch card reward for exactly one rupee.",
+      "language": "hi",
+      "video_id": "20261225-050517-hi-cashback",
+      "created": "2026-12-25T07:20+05:30"
     }
   ],
   "backlog": [
@@ -2013,24 +2022,6 @@
       },
       "language": "en",
       "added": "2026-12-21T01:58+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls a one-rupee phone cashback a 'high-yield liquid dividend' from a fintech partner.",
-      "category": "phone payments and cashback offers",
-      "hook": "We only partner with platforms that offer immediate, scalable returns on every transaction.",
-      "setup": "He mentions a 'strategic capital injection' that just hit his primary liquidity account.",
-      "twist": "His phone screen shows a Google Pay scratch card reward for exactly one rupee.",
-      "punch_line": "Our latest transaction has yielded a hundred percent increase from our previous zero-rupee balance.",
-      "visual_gag": "The phone screen showing a giant 'You Won ₹1' trophy animation in a very fancy font.",
-      "scores": {
-        "funny": 7,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-23T14:58+05:30"
     },
     {
       "canonical_en": "the CEO calls hiding under the bed from the landlord a strategic stealth-mode operation",
