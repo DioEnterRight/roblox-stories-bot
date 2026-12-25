@@ -6901,6 +6901,33 @@
       "tag": "vid-20261225-103441-hi-the-jobless-ceo",
       "status": "queued",
       "created": "2026-12-25T12:53+05:30"
+    },
+    {
+      "id": "20261225-135903-hi-paying-loan-with-a-mango",
+      "title": "Paying EMI With A Mango 🥭",
+      "topic": "paying loan with a mango",
+      "canonical_en": "Paying loan instalment with a mango",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "salary day mere portfolio ke liye ek cash flow celebration hota hai.",
+      "duration": 30.78,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.0,
+      "tag": "vid-20261225-135903-hi-paying-loan-with-a-mango",
+      "status": "queued",
+      "created": "2026-12-25T17:06+05:30"
     }
   ],
   "missed_slots": [

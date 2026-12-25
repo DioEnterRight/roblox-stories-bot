@@ -1953,6 +1953,15 @@
       "language": "hi",
       "video_id": "20261225-103441-hi-the-jobless-ceo",
       "created": "2026-12-25T12:53+05:30"
+    },
+    {
+      "canonical_en": "Paying loan instalment with a mango",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Salary day is a cash‑flow celebration for my portfolio",
+      "twist": "I pay my loan by handing my mom a mango",
+      "language": "hi",
+      "video_id": "20261225-135903-hi-paying-loan-with-a-mango",
+      "created": "2026-12-25T17:06+05:30"
     }
   ],
   "backlog": [
@@ -2074,23 +2083,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Paying loan instalment with a mango",
-      "category": "salary day and monthly loan instalments",
-      "hook": "Salary day is a cash‑flow celebration for my portfolio",
-      "setup": "I allocate funds to strategic debt reduction",
-      "twist": "I pay my loan by handing my mom a mango",
-      "visual_gag": "A mango placed on a handwritten IOU note labeled ‘Loan Payment’",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 6,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-25T10:32+05:30"
     },
     {
       "canonical_en": "Folded towel as a prototype that scales instantly",
