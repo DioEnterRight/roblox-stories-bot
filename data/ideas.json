@@ -2016,6 +2016,15 @@
       "language": "hi",
       "video_id": "20261226-075857-hi-the-jobless-ceo",
       "created": "2026-12-26T10:14+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls his aunt asking why he doesn't have a job an unsolicited audit by non-voting advisory board members",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "Managing external stakeholders requires firm boundaries when unaccredited observers demand reporting.",
+      "twist": "His aunt on speakerphone is screaming at him to apply for a bank clerk job before he turns thirty.",
+      "language": "hi",
+      "video_id": "20261226-105920-hi-relative-audit",
+      "created": "2026-12-26T14:32+05:30"
     }
   ],
   "backlog": [
@@ -2205,6 +2214,91 @@
       },
       "language": "en",
       "added": "2026-12-25T22:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls tying a wet dish towel to a desk fan a proprietary zero-emissions climate-control HVAC unit",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "High-density server facilities require custom thermodynamic cooling without inflating energy overhead.",
+      "setup": "He showcases his in-house hardware engineering team's latest sustainable climate innovation.",
+      "twist": "It's a dripping wet kitchen cloth tied with rubber bands onto a noisy 10-year-old plastic table fan.",
+      "visual_gag": "Water droplets spraying onto his tie as the wobbly fan oscillates back and forth.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-26T14:32+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls sending one rupee on UPI to check if his account works a peer-to-peer liquidity stress test",
+      "category": "phone payments and cashback offers",
+      "hook": "Before executing large-scale transactions, we run real-time latency tests on the payment rail.",
+      "setup": "He describes running high-volume micro-transaction stress tests across digital banking interfaces.",
+      "twist": "He sends ₹1 to his friend via UPI just to confirm his account hasn't been blocked for low balance.",
+      "visual_gag": "A phone screen showing a UPI payment of ₹1.00 marked 'SUCCESS' followed by a low balance warning SMS.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-26T14:32+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls an auto-debit bounce alert from his bank a hostile takeover attempt by institutional lenders",
+      "category": "salary day and monthly loan instalments",
+      "hook": "When aggressive institutional funds attempt automated capital drawdowns, we initiate defensive protocols.",
+      "setup": "He explains how his legal and finance team neutralized an unauthorized liquidity drain on payday.",
+      "twist": "His ₹800 EMI bounced because his account only had ₹42.",
+      "visual_gag": "An SMS popup reading 'EMI Debit Failed due to Insufficient Funds' while he nods thoughtfully.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-26T14:32+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls paying his housing society maintenance late a strategic extension of accounts payable credit terms",
+      "category": "the housing society WhatsApp group",
+      "hook": "Top-tier CFOs know that managing cash flow means strategically optimizing payment windows.",
+      "setup": "He explains how he delays vendor disbursements to maximize short-term liquidity.",
+      "twist": "The society secretary is furiously pounding on his front door demanding ₹500 maintenance fee.",
+      "visual_gag": "The CEO standing in a suit while a red final notice notice is slipped under his apartment door.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-26T14:32+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls walking three kilometers to save fifteen rupees auto fare a zero-emission transport cost optimization",
+      "category": "bargaining with an auto driver on the street",
+      "hook": "We cut operational expenses by auditing micro-logistics at the pedestrian level.",
+      "setup": "He talks about bypassing legacy transport networks to achieve 100% margin retention on daily travel.",
+      "twist": "He refused to pay ₹30 to an auto driver and is sweating profusely while walking home in full suit.",
+      "visual_gag": "The CEO trudging down a dusty roadside in leather shoes carrying a briefcase filled with tap water bottles.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-26T14:32+05:30"
     }
   ]
 }

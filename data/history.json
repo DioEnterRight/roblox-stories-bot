@@ -7126,6 +7126,32 @@
       "tag": "vid-20261226-075857-hi-the-jobless-ceo",
       "status": "queued",
       "created": "2026-12-26T10:14+05:30"
+    },
+    {
+      "id": "20261226-105920-hi-relative-audit",
+      "title": "Aunt Audit in CEO Mode 😂",
+      "topic": "Relative audit",
+      "canonical_en": "the CEO calls his aunt asking why he doesn't have a job an unsolicited audit by non-voting advisory board members",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "bahri stakeholders ko manage karne ke liye main fixed boundary set karta hoon",
+      "duration": 31.04,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261226-105920-hi-relative-audit",
+      "status": "queued",
+      "created": "2026-12-26T14:32+05:30"
     }
   ],
   "missed_slots": [
