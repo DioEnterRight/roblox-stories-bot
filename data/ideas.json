@@ -2007,6 +2007,15 @@
       "language": "hi",
       "video_id": "20261226-050337-hi-startup-pitch",
       "created": "2026-12-26T07:01+05:30"
+    },
+    {
+      "canonical_en": "Bus ride as a market expansion tour",
+      "category": "the morning commute he calls a business trip",
+      "hook": "My daily commute is a high‑impact market expansion tour",
+      "twist": "I’m just holding a coffee cup and swapping seats for a better view",
+      "language": "hi",
+      "video_id": "20261226-075857-hi-the-jobless-ceo",
+      "created": "2026-12-26T10:14+05:30"
     }
   ],
   "backlog": [
@@ -2111,23 +2120,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Bus ride as a market expansion tour",
-      "category": "the morning commute he calls a business trip",
-      "hook": "My daily commute is a high‑impact market expansion tour",
-      "setup": "I network with commuters, close micro‑deals on the bus",
-      "twist": "I’m just holding a coffee cup and swapping seats for a better view",
-      "visual_gag": "He shows a hand‑shake emoji on his phone while seated beside a stranger",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 5,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-25T10:32+05:30"
     },
     {
       "canonical_en": "The CEO calls finding a coin stuck in a vending machine a successful capital exit.",

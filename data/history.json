@@ -7089,6 +7089,32 @@
       "tag": "vid-20261226-050337-hi-startup-pitch",
       "status": "queued",
       "created": "2026-12-26T07:01+05:30"
+    },
+    {
+      "id": "20261226-075857-hi-the-jobless-ceo",
+      "title": "Bus Ride = Market Expansion Tour 🚍",
+      "topic": "the jobless CEO",
+      "canonical_en": "Bus ride as a market expansion tour",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the morning commute he calls a business trip",
+      "hook_line": "meri daily commute ek high-impact market expansion tour hai",
+      "duration": 31.98,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261226-075857-hi-the-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-26T10:14+05:30"
     }
   ],
   "missed_slots": [
