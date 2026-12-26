@@ -2034,6 +2034,15 @@
       "language": "hi",
       "video_id": "20261226-143408-hi-jugaad-fixes-he-calls-innova",
       "created": "2026-12-26T18:47+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls finding a coin stuck in a vending machine a successful capital exit.",
+      "category": "salary and payday",
+      "hook": "Today was payday at HQ, and we hit our target payout structure ahead of schedule.",
+      "twist": "He repeatedly kicked a rusty vending machine until a single quarter fell into the coin tray.",
+      "language": "en",
+      "video_id": "20261226-185233-en-salary-and-payday",
+      "created": "2026-12-26T20:30+05:30"
     }
   ],
   "backlog": [
@@ -2138,23 +2147,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls finding a coin stuck in a vending machine a successful capital exit.",
-      "category": "salary and payday",
-      "hook": "Today was payday at HQ, and we hit our target payout structure ahead of schedule.",
-      "setup": "Boasts about a major liquidity event resulting in an immediate physical payout from an automated financial terminal.",
-      "twist": "He repeatedly kicked a rusty vending machine until a single quarter fell into the coin tray.",
-      "visual_gag": "Kneeling on dirty linoleum in front of an off-brand soda machine, holding up a single 25-cent coin like a trophy.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-25T22:23+05:30"
     },
     {
       "canonical_en": "The CEO calls a frozen 0% computer update screen a zero-volatility quarterly performance metric.",

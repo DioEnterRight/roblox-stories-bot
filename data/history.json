@@ -7191,6 +7191,32 @@
       "tag": "vid-20261226-143408-hi-jugaad-fixes-he-calls-innova",
       "status": "queued",
       "created": "2026-12-26T18:47+05:30"
+    },
+    {
+      "id": "20261226-185233-en-salary-and-payday",
+      "title": "Quarterly Exit Strategy 💰",
+      "topic": "salary and payday",
+      "canonical_en": "The CEO calls finding a coin stuck in a vending machine a successful capital exit.",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I just closed a ten million dollar round before my first coffee.",
+      "duration": 21.78,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "keys",
+        "accent": "#5CE1FF",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261226-185233-en-salary-and-payday",
+      "status": "queued",
+      "created": "2026-12-26T20:30+05:30"
     }
   ],
   "missed_slots": [
