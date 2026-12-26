@@ -3617,7 +3617,8 @@
       "ig_media_id": "17926426077448562",
       "ig_link": "https://www.instagram.com/reel/Dg2K5tRy8No/",
       "ig_state": "posted",
-      "published_at": "2026-12-12T16:44+05:30"
+      "published_at": "2026-12-12T16:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261212-111939-hi-checking-cricket-stream-prev",
@@ -3648,7 +3649,8 @@
       "ig_media_id": "17979353082206764",
       "ig_link": "https://www.instagram.com/reel/Dg2eD7awzXh/",
       "ig_state": "posted",
-      "published_at": "2026-12-12T19:31+05:30"
+      "published_at": "2026-12-12T19:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261212-142218-hi-matrimonial-profile",
@@ -7156,8 +7158,13 @@
       "critic_score": 4.0,
       "studio_score": 5.4,
       "tag": "vid-20261226-105920-hi-relative-audit",
-      "status": "queued",
-      "created": "2026-12-26T14:32+05:30"
+      "status": "published",
+      "created": "2026-12-26T14:32+05:30",
+      "slot": "2026-12-26 19:30",
+      "ig_media_id": "18018868883990711",
+      "ig_link": "https://www.instagram.com/reel/DhahvXhPLSV/",
+      "ig_state": "posted",
+      "published_at": "2026-12-26T19:36+05:30"
     },
     {
       "id": "20261226-143408-hi-jugaad-fixes-he-calls-innova",
