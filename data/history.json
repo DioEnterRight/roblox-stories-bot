@@ -7221,8 +7221,13 @@
       "critic_score": 6.0,
       "studio_score": 5.9,
       "tag": "vid-20261226-185233-en-salary-and-payday",
-      "status": "queued",
-      "created": "2026-12-26T20:30+05:30"
+      "status": "published",
+      "created": "2026-12-26T20:30+05:30",
+      "slot": "2026-12-27 01:30",
+      "ig_media_id": "18138042628839444",
+      "ig_link": "https://www.instagram.com/reel/DhbKiRShF51/",
+      "ig_state": "posted",
+      "published_at": "2026-12-27T01:32+05:30"
     },
     {
       "id": "20261226-203802-en-quarterly-performance",
