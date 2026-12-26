@@ -7254,6 +7254,32 @@
       "tag": "vid-20261226-203802-en-quarterly-performance",
       "status": "queued",
       "created": "2026-12-27T00:02+05:30"
+    },
+    {
+      "id": "20261227-000441-en-unlimited-pto",
+      "title": "Unlimited PTO? My 14‑Hour Desk Chair Retreat 🪑",
+      "topic": "Unlimited PTO",
+      "canonical_en": "The CEO calls falling asleep upright in his desk chair an unlimited paid sabbatical.",
+      "language": "en",
+      "format": "ceo",
+      "category": "vacation and leave",
+      "hook_line": "Most founders burn out without unlimited PTO; I just booked a threeweek luxury retreat.",
+      "duration": 35.65,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261227-000441-en-unlimited-pto",
+      "status": "queued",
+      "created": "2026-12-27T02:33+05:30"
     }
   ],
   "missed_slots": [

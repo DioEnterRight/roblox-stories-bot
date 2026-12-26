@@ -2052,6 +2052,15 @@
       "language": "en",
       "video_id": "20261226-203802-en-quarterly-performance",
       "created": "2026-12-27T00:02+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls falling asleep upright in his desk chair an unlimited paid sabbatical.",
+      "category": "vacation and leave",
+      "hook": "Most founders burn out because they don't offer unlimited PTO. I just took a three-week luxury retreat.",
+      "twist": "He passed out in his plastic desk chair with his sweatshirt pulled over his head for 14 hours straight.",
+      "language": "en",
+      "video_id": "20261227-000441-en-unlimited-pto",
+      "created": "2026-12-27T02:33+05:30"
     }
   ],
   "backlog": [
@@ -2156,23 +2165,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls falling asleep upright in his desk chair an unlimited paid sabbatical.",
-      "category": "vacation and leave",
-      "hook": "Most founders burn out because they don't offer unlimited PTO. I just took a three-week luxury retreat.",
-      "setup": "Claims to have taken an executive remote sabbatical to recharge without losing operational momentum.",
-      "twist": "He passed out in his plastic desk chair with his sweatshirt pulled over his head for 14 hours straight.",
-      "visual_gag": "Sleeping sitting completely upright in a plastic lawn chair with a paper bowl taped over his eyes as a sleep mask.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-25T22:23+05:30"
     },
     {
       "canonical_en": "The CEO calls using free fast-food Wi-Fi from the parking lot securing an enterprise fiber network.",
