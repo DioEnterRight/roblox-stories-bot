@@ -7056,6 +7056,32 @@
       "tag": "vid-20261226-020017-en-meetings",
       "status": "queued",
       "created": "2026-12-26T03:52+05:30"
+    },
+    {
+      "id": "20261226-050337-hi-startup-pitch",
+      "title": "Instant Revenue Generator Towel 😂",
+      "topic": "startup pitch",
+      "canonical_en": "Folded towel as a prototype that scales instantly",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "main shark tank pitch rehearsal kar raha hoon jo mere jeevan ko badal dega",
+      "duration": 29.42,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.3,
+      "tag": "vid-20261226-050337-hi-startup-pitch",
+      "status": "queued",
+      "created": "2026-12-26T07:01+05:30"
     }
   ],
   "missed_slots": [

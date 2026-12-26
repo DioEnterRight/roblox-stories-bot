@@ -1998,6 +1998,15 @@
       "language": "en",
       "video_id": "20261226-020017-en-meetings",
       "created": "2026-12-26T03:52+05:30"
+    },
+    {
+      "canonical_en": "Folded towel as a prototype that scales instantly",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "I'm rehearsing the Shark Tank pitch that will change my life",
+      "twist": "Prototype is a folded towel I call ‘instant revenue generator’",
+      "language": "hi",
+      "video_id": "20261226-050337-hi-startup-pitch",
+      "created": "2026-12-26T07:01+05:30"
     }
   ],
   "backlog": [
@@ -2102,23 +2111,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Folded towel as a prototype that scales instantly",
-      "category": "practising his startup reality show pitch in his room",
-      "hook": "I'm rehearsing the Shark Tank pitch that will change my life",
-      "setup": "I demo a prototype that scales in seconds",
-      "twist": "Prototype is a folded towel I call ‘instant revenue generator’",
-      "visual_gag": "He unfurls a bath towel like a banner while a camera zooms in",
-      "scores": {
-        "funny": 7,
-        "relatable": 5,
-        "originality": 7,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2026-12-25T10:32+05:30"
     },
     {
       "canonical_en": "Bus ride as a market expansion tour",
