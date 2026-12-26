@@ -2025,6 +2025,15 @@
       "language": "hi",
       "video_id": "20261226-105920-hi-relative-audit",
       "created": "2026-12-26T14:32+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls tying a wet dish towel to a desk fan a proprietary zero-emissions climate-control HVAC unit",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "High-density server facilities require custom thermodynamic cooling without inflating energy overhead.",
+      "twist": "It's a dripping wet kitchen cloth tied with rubber bands onto a noisy 10-year-old plastic table fan.",
+      "language": "hi",
+      "video_id": "20261226-143408-hi-jugaad-fixes-he-calls-innova",
+      "created": "2026-12-26T18:47+05:30"
     }
   ],
   "backlog": [
@@ -2214,23 +2223,6 @@
       },
       "language": "en",
       "added": "2026-12-25T22:23+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls tying a wet dish towel to a desk fan a proprietary zero-emissions climate-control HVAC unit",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "High-density server facilities require custom thermodynamic cooling without inflating energy overhead.",
-      "setup": "He showcases his in-house hardware engineering team's latest sustainable climate innovation.",
-      "twist": "It's a dripping wet kitchen cloth tied with rubber bands onto a noisy 10-year-old plastic table fan.",
-      "visual_gag": "Water droplets spraying onto his tie as the wobbly fan oscillates back and forth.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-26T14:32+05:30"
     },
     {
       "canonical_en": "the CEO calls sending one rupee on UPI to check if his account works a peer-to-peer liquidity stress test",

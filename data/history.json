@@ -7158,6 +7158,32 @@
       "tag": "vid-20261226-105920-hi-relative-audit",
       "status": "queued",
       "created": "2026-12-26T14:32+05:30"
+    },
+    {
+      "id": "20261226-143408-hi-jugaad-fixes-he-calls-innova",
+      "title": "Zero emission HVAC cooling at my startup 🌀",
+      "topic": "jugaad fixes he calls innovation",
+      "canonical_en": "the CEO calls tying a wet dish towel to a desk fan a proprietary zero-emissions climate-control HVAC unit",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "bade-bade data center ko thanda rakhne ke liye bhaari electricity bill dene ki bilkul zaroorat nahi hai.",
+      "duration": 35.58,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 7.0,
+      "tag": "vid-20261226-143408-hi-jugaad-fixes-he-calls-innova",
+      "status": "queued",
+      "created": "2026-12-26T18:47+05:30"
     }
   ],
   "missed_slots": [
