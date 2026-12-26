@@ -7093,8 +7093,13 @@
       "critic_score": 4.0,
       "studio_score": 5.3,
       "tag": "vid-20261226-050337-hi-startup-pitch",
-      "status": "queued",
-      "created": "2026-12-26T07:01+05:30"
+      "status": "published",
+      "created": "2026-12-26T07:01+05:30",
+      "slot": "2026-12-26 13:30",
+      "ig_media_id": "17975037063236549",
+      "ig_link": "https://www.instagram.com/reel/DhZ4AoRy_Br/",
+      "ig_state": "posted",
+      "published_at": "2026-12-26T13:31+05:30"
     },
     {
       "id": "20261226-075857-hi-the-jobless-ceo",
