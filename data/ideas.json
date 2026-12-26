@@ -2043,6 +2043,15 @@
       "language": "en",
       "video_id": "20261226-185233-en-salary-and-payday",
       "created": "2026-12-26T20:30+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a frozen 0% computer update screen a zero-volatility quarterly performance metric.",
+      "category": "quarterly results",
+      "hook": "In a volatile market, consistency is everything. Our Q3 operational growth line is completely flat.",
+      "twist": "It's just an old monitor stuck on a frozen screen reading 'Updating 0% - Do not turn off your computer'.",
+      "language": "en",
+      "video_id": "20261226-203802-en-quarterly-performance",
+      "created": "2026-12-27T00:02+05:30"
     }
   ],
   "backlog": [
@@ -2147,23 +2156,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls a frozen 0% computer update screen a zero-volatility quarterly performance metric.",
-      "category": "quarterly results",
-      "hook": "In a volatile market, consistency is everything. Our Q3 operational growth line is completely flat.",
-      "setup": "Shows off a steady, non-fluctuating digital metric to prove his organization has absolute stability.",
-      "twist": "It's just an old monitor stuck on a frozen screen reading 'Updating 0% - Do not turn off your computer'.",
-      "visual_gag": "Pointing proudly with a laser pointer at a dusty monitor stuck on 'Windows Update 0%' for 8 straight hours.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-25T22:23+05:30"
     },
     {
       "canonical_en": "The CEO calls falling asleep upright in his desk chair an unlimited paid sabbatical.",

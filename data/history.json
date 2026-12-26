@@ -7223,6 +7223,32 @@
       "tag": "vid-20261226-185233-en-salary-and-payday",
       "status": "queued",
       "created": "2026-12-26T20:30+05:30"
+    },
+    {
+      "id": "20261226-203802-en-quarterly-performance",
+      "title": "Flatline CEO's Secret 📊",
+      "topic": "Quarterly Performance",
+      "canonical_en": "The CEO calls a frozen 0% computer update screen a zero-volatility quarterly performance metric.",
+      "language": "en",
+      "format": "ceo",
+      "category": "quarterly results",
+      "hook_line": "I wake up at 5 am to lock in market stability before the coffee even brews.",
+      "duration": 29.42,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.7,
+      "tag": "vid-20261226-203802-en-quarterly-performance",
+      "status": "queued",
+      "created": "2026-12-27T00:02+05:30"
     }
   ],
   "missed_slots": [
