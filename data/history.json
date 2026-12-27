@@ -7287,6 +7287,33 @@
       "tag": "vid-20261227-000441-en-unlimited-pto",
       "status": "queued",
       "created": "2026-12-27T02:33+05:30"
+    },
+    {
+      "id": "20261227-023511-en-networking-infrastructure",
+      "title": "Enterprise grade connectivity 📶",
+      "topic": "Networking Infrastructure",
+      "canonical_en": "The CEO calls using free fast-food Wi-Fi from the parking lot securing an enterprise fiber network.",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "We just migrated our headquarters to a dedicated gigabit fiber line with zero setup cost.",
+      "duration": 33.75,
+      "look": {
+        "main": "street",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#5CE1FF",
+        "locations": [
+          "street",
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261227-023511-en-networking-infrastructure",
+      "status": "queued",
+      "created": "2026-12-27T06:22+05:30"
     }
   ],
   "missed_slots": [
