@@ -3810,7 +3810,8 @@
       "ig_media_id": "18118571261146061",
       "ig_link": "https://www.instagram.com/reel/Dg4FFceBwzS/",
       "ig_state": "posted",
-      "published_at": "2026-12-13T10:31+05:30"
+      "published_at": "2026-12-13T10:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261213-090608-hi-rent-negotiation",
@@ -7318,8 +7319,13 @@
       "critic_score": 7.0,
       "studio_score": 5.9,
       "tag": "vid-20261227-023511-en-networking-infrastructure",
-      "status": "queued",
-      "created": "2026-12-27T06:22+05:30"
+      "status": "published",
+      "created": "2026-12-27T06:22+05:30",
+      "slot": "2026-12-27 10:30",
+      "ig_media_id": "17930167491447678",
+      "ig_link": "https://www.instagram.com/reel/DhcIOpgh7h8/",
+      "ig_state": "posted",
+      "published_at": "2026-12-27T10:32+05:30"
     },
     {
       "id": "20261227-062439-hi-upi-liquidity-stress-test",
