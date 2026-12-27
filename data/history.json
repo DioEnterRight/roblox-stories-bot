@@ -7320,6 +7320,32 @@
       "tag": "vid-20261227-023511-en-networking-infrastructure",
       "status": "queued",
       "created": "2026-12-27T06:22+05:30"
+    },
+    {
+      "id": "20261227-062439-hi-upi-liquidity-stress-test",
+      "title": "CEO Ka 1 Rupaye Ka Stress Test 💰",
+      "topic": "UPI liquidity stress test",
+      "canonical_en": "the CEO calls sending one rupee on UPI to check if his account works a peer-to-peer liquidity stress test",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "main har subah paanch baje uthta hoon, kyunki mere deals khud nahi bante",
+      "duration": 35.52,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261227-062439-hi-upi-liquidity-stress-test",
+      "status": "queued",
+      "created": "2026-12-27T10:13+05:30"
     }
   ],
   "missed_slots": [
