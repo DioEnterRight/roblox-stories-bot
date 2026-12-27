@@ -7352,6 +7352,33 @@
       "tag": "vid-20261227-062439-hi-upi-liquidity-stress-test",
       "status": "queued",
       "created": "2026-12-27T10:13+05:30"
+    },
+    {
+      "id": "20261227-101533-hi-hostile-takeover-emi",
+      "title": "Hostile Takeover Attempt: EMI Edition 🚀",
+      "topic": "hostile takeover EMI",
+      "canonical_en": "the CEO calls an auto-debit bounce alert from his bank a hostile takeover attempt by institutional lenders",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "jab main paanch baje uthta hoon impact banta hai",
+      "duration": 33.58,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FF9D2E",
+        "locations": [
+          "apartment",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.7,
+      "tag": "vid-20261227-101533-hi-hostile-takeover-emi",
+      "status": "queued",
+      "created": "2026-12-27T13:17+05:30"
     }
   ],
   "missed_slots": [

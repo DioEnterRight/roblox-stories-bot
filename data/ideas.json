@@ -2079,6 +2079,15 @@
       "language": "hi",
       "video_id": "20261227-062439-hi-upi-liquidity-stress-test",
       "created": "2026-12-27T10:13+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls an auto-debit bounce alert from his bank a hostile takeover attempt by institutional lenders",
+      "category": "salary day and monthly loan instalments",
+      "hook": "When aggressive institutional funds attempt automated capital drawdowns, we initiate defensive protocols.",
+      "twist": "His ₹800 EMI bounced because his account only had ₹42.",
+      "language": "hi",
+      "video_id": "20261227-101533-hi-hostile-takeover-emi",
+      "created": "2026-12-27T13:17+05:30"
     }
   ],
   "backlog": [
@@ -2200,23 +2209,6 @@
       },
       "language": "en",
       "added": "2026-12-25T22:23+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls an auto-debit bounce alert from his bank a hostile takeover attempt by institutional lenders",
-      "category": "salary day and monthly loan instalments",
-      "hook": "When aggressive institutional funds attempt automated capital drawdowns, we initiate defensive protocols.",
-      "setup": "He explains how his legal and finance team neutralized an unauthorized liquidity drain on payday.",
-      "twist": "His ₹800 EMI bounced because his account only had ₹42.",
-      "visual_gag": "An SMS popup reading 'EMI Debit Failed due to Insufficient Funds' while he nods thoughtfully.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-26T14:32+05:30"
     },
     {
       "canonical_en": "the CEO calls paying his housing society maintenance late a strategic extension of accounts payable credit terms",

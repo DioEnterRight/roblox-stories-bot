@@ -14,14 +14,14 @@
     }
   },
   "2026-12": {
-    "calls": 1566,
-    "prompt_tokens": 3462268,
-    "completion_tokens": 2049555,
+    "calls": 1571,
+    "prompt_tokens": 3495177,
+    "completion_tokens": 2071340,
     "by_model": {
-      "groq/openai/gpt-oss-120b": 432,
+      "groq/openai/gpt-oss-120b": 434,
       "ovh/Meta-Llama-3_3-70B-Instruct": 37,
       "ovh/gpt-oss-120b": 69,
-      "google/gemini-2.5-flash-lite": 248,
+      "google/gemini-2.5-flash-lite": 249,
       "google/gemini-3-flash-preview": 472,
       "google/gemini-3.6-flash": 5,
       "google/gemini-3.1-flash-lite": 5,
@@ -43,8 +43,9 @@
       "fusion(openai/gpt-oss-120b+gemini-robotics-er-2-preview -> groq/openai/gpt-oss-120b)": 1,
       "fusion(openai/gpt-oss-120b+Qwen3.6-27B+qwen/qwen3.8-27b -> google/gemini-3.1-flash-lite)": 1,
       "fusion(openai/gpt-oss-120b+qwen/qwen3.8-27b -> google/gemini-flash-lite-latest)": 1,
-      "nvidia/poolside/laguna-xs-2.1": 1,
-      "fusion(openai/gpt-oss-120b+nvidia/nemotron-3.5-lightning-30b-a3b+koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M+qwen/qwen3.8-27b -> google/gemini-3.5-flash-lite)": 1
+      "nvidia/poolside/laguna-xs-2.1": 2,
+      "fusion(openai/gpt-oss-120b+nvidia/nemotron-3.5-lightning-30b-a3b+koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M+qwen/qwen3.8-27b -> google/gemini-3.5-flash-lite)": 1,
+      "fusion(openai/gpt-oss-120b+poolside/laguna-xs-2.1+Qwen3.6-27B+qwen/qwen3.8-27b -> nvidia/poolside/laguna-xs-2.1)": 1
     }
   }
 }
