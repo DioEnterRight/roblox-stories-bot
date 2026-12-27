@@ -7448,6 +7448,33 @@
       "tag": "vid-20261227-163744-hi-zero-emission-transport-cost",
       "status": "queued",
       "created": "2026-12-27T18:49+05:30"
+    },
+    {
+      "id": "20261227-185103-en-hardware-product-launch",
+      "title": "Hardware update version two 👟",
+      "topic": "Hardware product launch",
+      "canonical_en": "The CEO calls writing 'BETA' on his torn sneaker a v2 hardware product rollout.",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "Static hardware is dead. Today we pushed a major physical update to our daily operational gear.",
+      "duration": 35.65,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261227-185103-en-hardware-product-launch",
+      "status": "queued",
+      "created": "2026-12-27T21:15+05:30"
     }
   ],
   "missed_slots": [

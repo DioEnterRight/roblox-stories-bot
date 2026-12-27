@@ -2106,6 +2106,15 @@
       "language": "hi",
       "video_id": "20261227-163744-hi-zero-emission-transport-cost",
       "created": "2026-12-27T18:49+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls writing 'BETA' on his torn sneaker a v2 hardware product rollout.",
+      "category": "product launch",
+      "hook": "Static hardware is dead. Today we pushed a major v2 physical update to our daily operational gear.",
+      "twist": "He used a white dry-erase marker to write the word 'BETA' over a hole in the toe of his shoe.",
+      "language": "en",
+      "video_id": "20261227-185103-en-hardware-product-launch",
+      "created": "2026-12-27T21:15+05:30"
     }
   ],
   "backlog": [
@@ -2210,23 +2219,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls writing 'BETA' on his torn sneaker a v2 hardware product rollout.",
-      "category": "product launch",
-      "hook": "Static hardware is dead. Today we pushed a major v2 physical update to our daily operational gear.",
-      "setup": "Explains how agile continuous deployment applies to physical assets to extend equipment lifecycle.",
-      "twist": "He used a white dry-erase marker to write the word 'BETA' over a hole in the toe of his shoe.",
-      "visual_gag": "Crouching on the floor applying a fresh strip of duct tape over his bare sock visible through his torn sneaker.",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-25T22:23+05:30"
     }
   ]
 }
