@@ -7514,6 +7514,33 @@
       "tag": "vid-20261227-211837-en-ai-startup-hype",
       "status": "queued",
       "created": "2026-12-27T23:25+05:30"
+    },
+    {
+      "id": "20261227-232711-en-payroll-strategy",
+      "title": "How I pay my top talent 🍫",
+      "topic": "Payroll Strategy",
+      "canonical_en": "His monthly payroll includes a chocolate bar he labels as a gold bar",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I treat my team like royalty because top talent requires top-tier compensation.",
+      "duration": 34.22,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261227-232711-en-payroll-strategy",
+      "status": "queued",
+      "created": "2026-12-28T03:27+05:30"
     }
   ],
   "missed_slots": [

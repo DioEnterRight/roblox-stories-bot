@@ -2124,6 +2124,15 @@
       "language": "en",
       "video_id": "20261227-211837-en-ai-startup-hype",
       "created": "2026-12-27T23:25+05:30"
+    },
+    {
+      "canonical_en": "His monthly payroll includes a chocolate bar he labels as a gold bar",
+      "category": "salary and payday",
+      "hook": "This month’s payroll includes equity, crypto, and a solid gold bar for each employee",
+      "twist": "The gold bar is actually a chocolate bar wrapped in foil",
+      "language": "en",
+      "video_id": "20261227-232711-en-payroll-strategy",
+      "created": "2026-12-28T03:27+05:30"
     }
   ],
   "backlog": [
@@ -2228,23 +2237,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "His monthly payroll includes a chocolate bar he labels as a gold bar",
-      "category": "salary and payday",
-      "hook": "This month’s payroll includes equity, crypto, and a solid gold bar for each employee",
-      "setup": "Mentions gold bar in payroll compensation",
-      "twist": "The gold bar is actually a chocolate bar wrapped in foil",
-      "visual_gag": "CEO holding a chocolate bar with a label “Equity – 100% Cocoa”",
-      "scores": {
-        "funny": 7,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-27T23:25+05:30"
     },
     {
       "canonical_en": "His LinkedIn KPI dashboard is actually a grocery list",
