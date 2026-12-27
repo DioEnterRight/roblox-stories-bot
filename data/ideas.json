@@ -2133,6 +2133,15 @@
       "language": "en",
       "video_id": "20261227-232711-en-payroll-strategy",
       "created": "2026-12-28T03:27+05:30"
+    },
+    {
+      "canonical_en": "His LinkedIn KPI dashboard is actually a grocery list",
+      "category": "social media flexing",
+      "hook": "My LinkedIn followers exploded after I posted my KPI dashboard showing exponential growth",
+      "twist": "The dashboard is a screenshot of his grocery list",
+      "language": "en",
+      "video_id": "20261228-032933-en-social-media-flexing",
+      "created": "2026-12-28T05:27+05:30"
     }
   ],
   "backlog": [
@@ -2237,23 +2246,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "His LinkedIn KPI dashboard is actually a grocery list",
-      "category": "social media flexing",
-      "hook": "My LinkedIn followers exploded after I posted my KPI dashboard showing exponential growth",
-      "setup": "Shows a KPI dashboard that boosted followers",
-      "twist": "The dashboard is a screenshot of his grocery list",
-      "visual_gag": "Phone screen displaying a grocery list titled “KPIs” with items like milk, eggs",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-27T23:25+05:30"
     },
     {
       "canonical_en": "Series A funded by a fast‑food gift card he calls a strategic partner",

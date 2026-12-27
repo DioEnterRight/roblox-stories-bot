@@ -7546,6 +7546,33 @@
       "tag": "vid-20261227-232711-en-payroll-strategy",
       "status": "queued",
       "created": "2026-12-28T03:27+05:30"
+    },
+    {
+      "id": "20261228-032933-en-social-media-flexing",
+      "title": "When KPIs Turn Into Grocery Lists 🛒",
+      "topic": "social media flexing",
+      "canonical_en": "His LinkedIn KPI dashboard is actually a grocery list",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "My LinkedIn followers exploded after I posted my KPI dashboard showing exponential growth.",
+      "duration": 29.12,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FF9D2E",
+        "locations": [
+          "boardroom",
+          "street",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.3,
+      "tag": "vid-20261228-032933-en-social-media-flexing",
+      "status": "queued",
+      "created": "2026-12-28T05:27+05:30"
     }
   ],
   "missed_slots": [
