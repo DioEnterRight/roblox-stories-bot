@@ -3778,7 +3778,8 @@
       "ig_media_id": "18006548898009565",
       "ig_link": "https://www.instagram.com/reel/Dg3wiPdCEeb/",
       "ig_state": "posted",
-      "published_at": "2026-12-13T07:32+05:30"
+      "published_at": "2026-12-13T07:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261213-051205-en-family-asking-about-the-job",
@@ -7285,8 +7286,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261227-000441-en-unlimited-pto",
-      "status": "queued",
-      "created": "2026-12-27T02:33+05:30"
+      "status": "published",
+      "created": "2026-12-27T02:33+05:30",
+      "slot": "2026-12-27 07:30",
+      "ig_media_id": "18107527058652385",
+      "ig_link": "https://www.instagram.com/reel/DhbzsP6sqMG/",
+      "ig_state": "posted",
+      "published_at": "2026-12-27T07:32+05:30"
     },
     {
       "id": "20261227-023511-en-networking-infrastructure",
