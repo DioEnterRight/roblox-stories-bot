@@ -7391,6 +7391,32 @@
       "ig_link": "https://www.instagram.com/reel/DhcxaaOIdUv/",
       "ig_state": "posted",
       "published_at": "2026-12-27T16:31+05:30"
+    },
+    {
+      "id": "20261227-131903-hi-housing-society-maintenance",
+      "title": "Maintenance ka Scam!",
+      "topic": "housing society maintenance",
+      "canonical_en": "the CEO calls paying his housing society maintenance late a strategic extension of accounts payable credit terms",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "top-tier cfos jaante hain ki cash flow ko manage karne ka matlab payment window ko strategically optimize karna hai.",
+      "duration": 29.08,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261227-131903-hi-housing-society-maintenance",
+      "status": "queued",
+      "created": "2026-12-27T16:35+05:30"
     }
   ],
   "missed_slots": [

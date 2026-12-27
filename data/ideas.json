@@ -2088,6 +2088,15 @@
       "language": "hi",
       "video_id": "20261227-101533-hi-hostile-takeover-emi",
       "created": "2026-12-27T13:17+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls paying his housing society maintenance late a strategic extension of accounts payable credit terms",
+      "category": "the housing society WhatsApp group",
+      "hook": "Top-tier CFOs know that managing cash flow means strategically optimizing payment windows.",
+      "twist": "The society secretary is furiously pounding on his front door demanding ₹500 maintenance fee.",
+      "language": "hi",
+      "video_id": "20261227-131903-hi-housing-society-maintenance",
+      "created": "2026-12-27T16:35+05:30"
     }
   ],
   "backlog": [
@@ -2209,23 +2218,6 @@
       },
       "language": "en",
       "added": "2026-12-25T22:23+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls paying his housing society maintenance late a strategic extension of accounts payable credit terms",
-      "category": "the housing society WhatsApp group",
-      "hook": "Top-tier CFOs know that managing cash flow means strategically optimizing payment windows.",
-      "setup": "He explains how he delays vendor disbursements to maximize short-term liquidity.",
-      "twist": "The society secretary is furiously pounding on his front door demanding ₹500 maintenance fee.",
-      "visual_gag": "The CEO standing in a suit while a red final notice notice is slipped under his apartment door.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-26T14:32+05:30"
     },
     {
       "canonical_en": "the CEO calls walking three kilometers to save fifteen rupees auto fare a zero-emission transport cost optimization",
