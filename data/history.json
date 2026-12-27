@@ -7482,6 +7482,32 @@
       "tag": "vid-20261227-185103-en-hardware-product-launch",
       "status": "queued",
       "created": "2026-12-27T21:15+05:30"
+    },
+    {
+      "id": "20261227-211837-en-ai-startup-hype",
+      "title": "AI Market Predictor: 99.9% Accurate? 🤖",
+      "topic": "AI startup hype",
+      "canonical_en": "His AI market predictor is just an Excel RAND function",
+      "language": "en",
+      "format": "ceo",
+      "category": "AI startup trend",
+      "hook_line": "Our AI predicts market trends with ninetynine point nine percent accuracy using cuttingedge neural nets.",
+      "duration": 30.1,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261227-211837-en-ai-startup-hype",
+      "status": "queued",
+      "created": "2026-12-27T23:25+05:30"
     }
   ],
   "missed_slots": [
