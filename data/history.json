@@ -7415,8 +7415,13 @@
       "critic_score": 5.0,
       "studio_score": 5.4,
       "tag": "vid-20261227-131903-hi-housing-society-maintenance",
-      "status": "queued",
-      "created": "2026-12-27T16:35+05:30"
+      "status": "published",
+      "created": "2026-12-27T16:35+05:30",
+      "slot": "2026-12-27 19:30",
+      "ig_media_id": "18119075798637970",
+      "ig_link": "https://www.instagram.com/reel/DhdGDD2AJnV/",
+      "ig_state": "posted",
+      "published_at": "2026-12-27T19:32+05:30"
     },
     {
       "id": "20261227-163744-hi-zero-emission-transport-cost",
