@@ -7350,8 +7350,13 @@
       "critic_score": 6.0,
       "studio_score": 5.4,
       "tag": "vid-20261227-062439-hi-upi-liquidity-stress-test",
-      "status": "queued",
-      "created": "2026-12-27T10:13+05:30"
+      "status": "published",
+      "created": "2026-12-27T10:13+05:30",
+      "slot": "2026-12-27 13:30",
+      "ig_media_id": "17921125950510023",
+      "ig_link": "https://www.instagram.com/reel/Dhcc2svpADy/",
+      "ig_state": "posted",
+      "published_at": "2026-12-27T13:32+05:30"
     },
     {
       "id": "20261227-101533-hi-hostile-takeover-emi",
