@@ -3971,7 +3971,8 @@
       "ig_media_id": "18133926056477019",
       "ig_link": "https://www.instagram.com/reel/Dg5sDAPtkxo/",
       "ig_state": "posted",
-      "published_at": "2026-12-14T01:31+05:30"
+      "published_at": "2026-12-14T01:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261214-004744-en-cross-functional-meetings",
@@ -7480,8 +7481,13 @@
       "critic_score": 7.0,
       "studio_score": 5.5,
       "tag": "vid-20261227-185103-en-hardware-product-launch",
-      "status": "queued",
-      "created": "2026-12-27T21:15+05:30"
+      "status": "published",
+      "created": "2026-12-27T21:15+05:30",
+      "slot": "2026-12-28 01:30",
+      "ig_media_id": "18135483658878703",
+      "ig_link": "https://www.instagram.com/reel/DhdvWz2p8b2/",
+      "ig_state": "posted",
+      "published_at": "2026-12-28T01:33+05:30"
     },
     {
       "id": "20261227-211837-en-ai-startup-hype",
