@@ -3907,7 +3907,8 @@
       "ig_media_id": "18138095215885747",
       "ig_link": "https://www.instagram.com/reel/Dg5EUN3Bzw-/",
       "ig_state": "posted",
-      "published_at": "2026-12-13T19:44+05:30"
+      "published_at": "2026-12-13T19:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261213-175836-hi-the-housing-society-whatsapp",
@@ -3938,7 +3939,8 @@
       "ig_media_id": "17943057384127702",
       "ig_link": "https://www.instagram.com/reel/Dg5XlRiq60G/",
       "ig_state": "posted",
-      "published_at": "2026-12-13T22:32+05:30"
+      "published_at": "2026-12-13T22:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261213-210619-en-strategic-retreat",
@@ -7446,8 +7448,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261227-163744-hi-zero-emission-transport-cost",
-      "status": "queued",
-      "created": "2026-12-27T18:49+05:30"
+      "status": "published",
+      "created": "2026-12-27T18:49+05:30",
+      "slot": "2026-12-27 22:30",
+      "ig_media_id": "18083458388774812",
+      "ig_link": "https://www.instagram.com/reel/DhdbCJExKC0/",
+      "ig_state": "posted",
+      "published_at": "2026-12-27T22:35+05:30"
     },
     {
       "id": "20261227-185103-en-hardware-product-launch",
