@@ -7417,6 +7417,32 @@
       "tag": "vid-20261227-131903-hi-housing-society-maintenance",
       "status": "queued",
       "created": "2026-12-27T16:35+05:30"
+    },
+    {
+      "id": "20261227-163744-hi-zero-emission-transport-cost",
+      "title": "Zero Emission CEO Savings Strategy 🚶‍♂️",
+      "topic": "zero emission transport cost optimization",
+      "canonical_en": "the CEO calls walking three kilometers to save fifteen rupees auto fare a zero-emission transport cost optimization",
+      "language": "hi",
+      "format": "ceo",
+      "category": "bargaining with an auto driver on the street",
+      "hook_line": "hum operational kharch kam karne ke liye ground-level par micro-logistics audit karte hain",
+      "duration": 32.32,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261227-163744-hi-zero-emission-transport-cost",
+      "status": "queued",
+      "created": "2026-12-27T18:49+05:30"
     }
   ],
   "missed_slots": [
