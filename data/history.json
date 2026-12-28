@@ -7709,6 +7709,32 @@
       "tag": "vid-20261228-143316-hi-the-festive-bonus",
       "status": "queued",
       "created": "2026-12-28T17:02+05:30"
+    },
+    {
+      "id": "20261228-170518-en-funding",
+      "title": "Series A secured with a fast‑food gift card 🍔",
+      "topic": "Funding",
+      "canonical_en": "Series A funded by a fast‑food gift card he calls a strategic partner",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "Closed a Series A with a partner that sent a fivedollar gift card.",
+      "duration": 29.03,
+      "look": {
+        "main": "apartment",
+        "main_mood": "evening",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.7,
+      "tag": "vid-20261228-170518-en-funding",
+      "status": "queued",
+      "created": "2026-12-28T20:25+05:30"
     }
   ],
   "missed_slots": [

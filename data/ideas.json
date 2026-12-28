@@ -2178,6 +2178,15 @@
       "language": "hi",
       "video_id": "20261228-143316-hi-the-festive-bonus",
       "created": "2026-12-28T17:02+05:30"
+    },
+    {
+      "canonical_en": "Series A funded by a fast‑food gift card he calls a strategic partner",
+      "category": "investors and funding",
+      "hook": "Closed a Series A with a strategic partner that just sent us a $5 gift card",
+      "twist": "The “partner” is a fast‑food app’s promo, not an investor",
+      "language": "en",
+      "video_id": "20261228-170518-en-funding",
+      "created": "2026-12-28T20:25+05:30"
     }
   ],
   "backlog": [
@@ -2282,23 +2291,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Series A funded by a fast‑food gift card he calls a strategic partner",
-      "category": "investors and funding",
-      "hook": "Closed a Series A with a strategic partner that just sent us a $5 gift card",
-      "setup": "Claims a Series A round secured via a gift card",
-      "twist": "The “partner” is a fast‑food app’s promo, not an investor",
-      "visual_gag": "Screenshot of a $5 gift card with a big “Series A” stamp",
-      "scores": {
-        "funny": 6,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 7,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-27T23:25+05:30"
     },
     {
       "canonical_en": "CEO calls walking in a heavy rainstorm a stress-test for his all-weather logistics infrastructure.",
