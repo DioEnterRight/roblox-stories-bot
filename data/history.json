@@ -4004,7 +4004,8 @@
       "ig_media_id": "18060305060810727",
       "ig_link": "https://www.instagram.com/reel/Dg6BnisBRxE/",
       "ig_state": "posted",
-      "published_at": "2026-12-14T04:40+05:30"
+      "published_at": "2026-12-14T04:40+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261214-044245-en-linkedin-bot-followers",
@@ -4036,7 +4037,8 @@
       "ig_media_id": "17893887012475310",
       "ig_link": "https://www.instagram.com/reel/Dg6VQAshGXL/",
       "ig_state": "posted",
-      "published_at": "2026-12-14T07:31+05:30"
+      "published_at": "2026-12-14T07:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261214-064332-en-morning-routine",
@@ -7544,8 +7546,13 @@
       "critic_score": 7.0,
       "studio_score": 5.9,
       "tag": "vid-20261227-232711-en-payroll-strategy",
-      "status": "queued",
-      "created": "2026-12-28T03:27+05:30"
+      "status": "published",
+      "created": "2026-12-28T03:27+05:30",
+      "slot": "2026-12-28 07:30",
+      "ig_media_id": "18035002493865042",
+      "ig_link": "https://www.instagram.com/reel/DheYsZUKoM2/",
+      "ig_state": "posted",
+      "published_at": "2026-12-28T07:34+05:30"
     },
     {
       "id": "20261228-032933-en-social-media-flexing",
