@@ -2142,6 +2142,15 @@
       "language": "en",
       "video_id": "20261228-032933-en-social-media-flexing",
       "created": "2026-12-28T05:27+05:30"
+    },
+    {
+      "canonical_en": "CEO calls being compared to the neighbor's successful son a comparative benchmarking analysis against a legacy competitor.",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook": "I perform weekly benchmarking against the most aggressive players in my local market.",
+      "twist": "his dad is showing him a photo of Sharma ji’s son in front of a new car",
+      "language": "hi",
+      "video_id": "20261228-053454-hi-benchmarking-comedy",
+      "created": "2026-12-28T07:46+05:30"
     }
   ],
   "backlog": [
@@ -2263,6 +2272,108 @@
       },
       "language": "en",
       "added": "2026-12-27T23:25+05:30"
+    },
+    {
+      "canonical_en": "CEO calls a failed UPI transaction an automated circuit breaker to prevent capital leakage.",
+      "category": "phone payments and cashback offers",
+      "hook": "We’ve implemented a proprietary circuit breaker to prevent unauthorized capital leakage during high-frequency trades.",
+      "setup": "claims his system automatically pauses outflows to protect the company's valuation",
+      "twist": "his Google Pay says 'Transaction Failed' while trying to pay 10 rupees for a samosa",
+      "visual_gag": "The red 'Payment Failed' screen on his phone while a confused street vendor waits in the background.",
+      "scores": {
+        "funny": 9,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 8,
+        "twist": 9
+      },
+      "language": "hi",
+      "added": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "CEO calls his 5th-grade plastic trophies a board of industry veterans he is pitching to.",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "I only present my roadmap to a board that understands what it takes to win.",
+      "setup": "claims he is defending his Q4 strategy to a panel of high-achieving mentors",
+      "twist": "he is pitching to three dusty plastic 'Participation' trophies from primary school",
+      "visual_gag": "A row of small, peeling gold-painted plastic figures on a shelf, one of which is missing an arm.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 9,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "CEO calls a single free sample sweet a localized performance-based incentive for the executive team.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "I believe in rewarding the executive team with high-impact, immediate performance incentives.",
+      "setup": "claims he is distributing a exclusive quarterly bonus based on current liquidity",
+      "twist": "he is eating one free 'tasting' laddu from a tray at a local sweet shop",
+      "visual_gag": "He is carefully cutting a single free sample sweet into four tiny pieces with a toothpick.",
+      "scores": {
+        "funny": 8,
+        "relatable": 7,
+        "originality": 9,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "CEO calls walking in a heavy rainstorm a stress-test for his all-weather logistics infrastructure.",
+      "category": "the morning commute he calls a business trip",
+      "hook": "Our logistics network must be capable of operating in extreme, high-volatility environments.",
+      "setup": "claims he is personally overseeing a stress-test of the company's last-mile delivery system",
+      "twist": "he is walking home in a downpour with a tattered plastic grocery bag over his head",
+      "visual_gag": "The CEO in a suit jacket, soaking wet, holding a plastic bag like an umbrella while a bus splashes him.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 10,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "CEO calls his cousin asking for a party treat a dividend distribution request from a minority stakeholder.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "Managing shareholder expectations is the hardest part of being a founder.",
+      "setup": "claims he is dealing with aggressive demands for immediate profit sharing",
+      "twist": "his cousin is texting him 'Bhai, job lag gayi toh party kab de raha hai?'",
+      "visual_gag": "A WhatsApp chat notification pops up on a cracked phone screen while he sips plain water.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 5,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "CEO calls his empty Amazon cart a lean inventory management strategy to maximize efficiency.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "I have successfully transitioned my entire supply chain to a zero-inventory model.",
+      "setup": "claims he is optimizing warehouse costs by removing all physical stock",
+      "twist": "he is staring at an empty Amazon cart during a Big Billion sale because he has no money",
+      "visual_gag": "His laptop screen shows a shopping cart with '0 items' and a 'Save for Later' list of basic essentials.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 6,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-28T07:46+05:30"
     }
   ]
 }

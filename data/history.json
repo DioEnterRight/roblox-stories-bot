@@ -7580,6 +7580,32 @@
       "tag": "vid-20261228-032933-en-social-media-flexing",
       "status": "queued",
       "created": "2026-12-28T05:27+05:30"
+    },
+    {
+      "id": "20261228-053454-hi-benchmarking-comedy",
+      "title": "Sharma Ji ka beta vs CEO 🤔",
+      "topic": "benchmarking comedy",
+      "canonical_en": "CEO calls being compared to the neighbor's successful son a comparative benchmarking analysis against a legacy competitor.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "being compared with Sharma ji's son on the family WhatsApp group",
+      "hook_line": "main har hafte apne local market ke sabse aggressive players ke saath benchmarking karta hoon",
+      "duration": 32.77,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.3,
+      "tag": "vid-20261228-053454-hi-benchmarking-comedy",
+      "status": "queued",
+      "created": "2026-12-28T07:46+05:30"
     }
   ],
   "missed_slots": [
