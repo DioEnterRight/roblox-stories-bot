@@ -7767,6 +7767,32 @@
       "tag": "vid-20261228-202838-en-ai-startup-trend",
       "status": "queued",
       "created": "2026-12-28T23:20+05:30"
+    },
+    {
+      "id": "20261228-232316-en-keynote-speech",
+      "title": "How to deliver a killer keynote presentation 🐦",
+      "topic": "Keynote Speech",
+      "canonical_en": "He delivers a keynote to pigeons on a park bench",
+      "language": "en",
+      "format": "ceo",
+      "category": "networking events",
+      "hook_line": "I’m delivering the keynote at the most exclusive summit of the year.",
+      "duration": 25.45,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261228-232316-en-keynote-speech",
+      "status": "queued",
+      "created": "2026-12-29T01:03+05:30"
     }
   ],
   "missed_slots": [

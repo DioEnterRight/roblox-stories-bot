@@ -2196,6 +2196,15 @@
       "language": "en",
       "video_id": "20261228-202838-en-ai-startup-trend",
       "created": "2026-12-28T23:20+05:30"
+    },
+    {
+      "canonical_en": "He delivers a keynote to pigeons on a park bench",
+      "category": "networking events",
+      "hook": "At the summit I’m delivering a keynote on disruptive synergies.",
+      "twist": "I’m on a park bench talking to pigeons",
+      "language": "en",
+      "video_id": "20261228-232316-en-keynote-speech",
+      "created": "2026-12-29T01:03+05:30"
     }
   ],
   "backlog": [
@@ -2351,23 +2360,6 @@
       },
       "language": "hi",
       "added": "2026-12-28T07:46+05:30"
-    },
-    {
-      "canonical_en": "He delivers a keynote to pigeons on a park bench",
-      "category": "networking events",
-      "hook": "At the summit I’m delivering a keynote on disruptive synergies.",
-      "setup": "Speaking to 200 founders about scaling networks",
-      "twist": "I’m on a park bench talking to pigeons",
-      "visual_gag": "Pigeons perched on a microphone stand while CEO gestures",
-      "scores": {
-        "funny": 8,
-        "relatable": 5,
-        "originality": 8,
-        "visual": 8,
-        "twist": 9
-      },
-      "language": "en",
-      "added": "2026-12-28T23:20+05:30"
     },
     {
       "canonical_en": "His boardroom is a nature documentary and he’s the only attendee",
