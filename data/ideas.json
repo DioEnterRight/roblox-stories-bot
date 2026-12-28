@@ -2169,6 +2169,15 @@
       "language": "hi",
       "video_id": "20261228-105921-hi-ceo-of-nothing",
       "created": "2026-12-28T14:31+05:30"
+    },
+    {
+      "canonical_en": "CEO calls a single free sample sweet a localized performance-based incentive for the executive team.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "I believe in rewarding the executive team with high-impact, immediate performance incentives.",
+      "twist": "he is eating one free 'tasting' laddu from a tray at a local sweet shop",
+      "language": "hi",
+      "video_id": "20261228-143316-hi-the-festive-bonus",
+      "created": "2026-12-28T17:02+05:30"
     }
   ],
   "backlog": [
@@ -2290,23 +2299,6 @@
       },
       "language": "en",
       "added": "2026-12-27T23:25+05:30"
-    },
-    {
-      "canonical_en": "CEO calls a single free sample sweet a localized performance-based incentive for the executive team.",
-      "category": "the festive season bonus and big online sale shopping",
-      "hook": "I believe in rewarding the executive team with high-impact, immediate performance incentives.",
-      "setup": "claims he is distributing a exclusive quarterly bonus based on current liquidity",
-      "twist": "he is eating one free 'tasting' laddu from a tray at a local sweet shop",
-      "visual_gag": "He is carefully cutting a single free sample sweet into four tiny pieces with a toothpick.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 9,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-28T07:46+05:30"
     },
     {
       "canonical_en": "CEO calls walking in a heavy rainstorm a stress-test for his all-weather logistics infrastructure.",

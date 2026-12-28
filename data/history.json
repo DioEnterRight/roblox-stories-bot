@@ -7675,6 +7675,33 @@
       "tag": "vid-20261228-105921-hi-ceo-of-nothing",
       "status": "queued",
       "created": "2026-12-28T14:31+05:30"
+    },
+    {
+      "id": "20261228-143316-hi-the-festive-bonus",
+      "title": "CEO ka Micro-Bonus 🍬",
+      "topic": "The Festive Bonus",
+      "canonical_en": "CEO calls a single free sample sweet a localized performance-based incentive for the executive team.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "asli leader wahi hai jo liquidity crunch mein bhi apni executive team ko reward dena jaanta hai",
+      "duration": 35.52,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "nook",
+          "cafe"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 4.7,
+      "tag": "vid-20261228-143316-hi-the-festive-bonus",
+      "status": "queued",
+      "created": "2026-12-28T17:02+05:30"
     }
   ],
   "missed_slots": [
