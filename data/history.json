@@ -4132,7 +4132,8 @@
       "ig_media_id": "18475493368187719",
       "ig_link": "https://www.instagram.com/reel/Dg7TLzUtw2N/",
       "ig_state": "posted",
-      "published_at": "2026-12-14T16:32+05:30"
+      "published_at": "2026-12-14T16:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261214-155850-hi-strategic-bargaining",
@@ -4163,7 +4164,8 @@
       "ig_media_id": "18668627269005398",
       "ig_link": "https://www.instagram.com/reel/Dg7nxi2Au8K/",
       "ig_state": "posted",
-      "published_at": "2026-12-14T19:32+05:30"
+      "published_at": "2026-12-14T19:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261214-182522-hi-upsc-age-limit-audit",
@@ -7673,8 +7675,13 @@
       "critic_score": 7.0,
       "studio_score": 5.4,
       "tag": "vid-20261228-105921-hi-ceo-of-nothing",
-      "status": "queued",
-      "created": "2026-12-28T14:31+05:30"
+      "status": "published",
+      "created": "2026-12-28T14:31+05:30",
+      "slot": "2026-12-28 19:30",
+      "ig_media_id": "18106590608065574",
+      "ig_link": "https://www.instagram.com/reel/Dhfq1cuA0Fp/",
+      "ig_state": "posted",
+      "published_at": "2026-12-28T19:32+05:30"
     },
     {
       "id": "20261228-143316-hi-the-festive-bonus",
