@@ -2205,6 +2205,15 @@
       "language": "en",
       "video_id": "20261228-232316-en-keynote-speech",
       "created": "2026-12-29T01:03+05:30"
+    },
+    {
+      "canonical_en": "His boardroom is a nature documentary and he’s the only attendee",
+      "category": "meetings",
+      "hook": "My weekly boardroom is a 30‑minute stand‑up that aligns global vision.",
+      "twist": "The boardroom is my living room, empty chairs, and a TV playing a nature documentary",
+      "language": "en",
+      "video_id": "20261229-020000-en-boardroom-nature-gag",
+      "created": "2026-12-29T05:06+05:30"
     }
   ],
   "backlog": [
@@ -2360,23 +2369,6 @@
       },
       "language": "hi",
       "added": "2026-12-28T07:46+05:30"
-    },
-    {
-      "canonical_en": "His boardroom is a nature documentary and he’s the only attendee",
-      "category": "meetings",
-      "hook": "My weekly boardroom is a 30‑minute stand‑up that aligns global vision.",
-      "setup": "I lead a virtual board meeting with investors from three continents",
-      "twist": "The boardroom is my living room, empty chairs, and a TV playing a nature documentary",
-      "visual_gag": "CEO standing alone gesturing while a TV shows wildlife",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-28T23:20+05:30"
     },
     {
       "canonical_en": "He runs a marathon to the kitchen for coffee like a market sprint",

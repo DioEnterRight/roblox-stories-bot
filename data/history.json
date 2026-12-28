@@ -7804,6 +7804,32 @@
       "tag": "vid-20261228-232316-en-keynote-speech",
       "status": "queued",
       "created": "2026-12-29T01:03+05:30"
+    },
+    {
+      "id": "20261229-020000-en-boardroom-nature-gag",
+      "title": "Boardroom Safari: When the CEO Calls Home a Meeting 🦁",
+      "topic": "boardroom nature gag",
+      "canonical_en": "His boardroom is a nature documentary and he’s the only attendee",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "My weekly boardroom is a thirtyminute standup that aligns global vision.",
+      "duration": 33.15,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261229-020000-en-boardroom-nature-gag",
+      "status": "queued",
+      "created": "2026-12-29T05:06+05:30"
     }
   ],
   "missed_slots": [
