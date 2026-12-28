@@ -2160,6 +2160,15 @@
       "language": "hi",
       "video_id": "20261228-074831-hi-upi-transaction-failed",
       "created": "2026-12-28T09:54+05:30"
+    },
+    {
+      "canonical_en": "CEO calls his 5th-grade plastic trophies a board of industry veterans he is pitching to.",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "I only present my roadmap to a board that understands what it takes to win.",
+      "twist": "he is pitching to three dusty plastic 'Participation' trophies from primary school",
+      "language": "hi",
+      "video_id": "20261228-105921-hi-ceo-of-nothing",
+      "created": "2026-12-28T14:31+05:30"
     }
   ],
   "backlog": [
@@ -2281,23 +2290,6 @@
       },
       "language": "en",
       "added": "2026-12-27T23:25+05:30"
-    },
-    {
-      "canonical_en": "CEO calls his 5th-grade plastic trophies a board of industry veterans he is pitching to.",
-      "category": "practising his startup reality show pitch in his room",
-      "hook": "I only present my roadmap to a board that understands what it takes to win.",
-      "setup": "claims he is defending his Q4 strategy to a panel of high-achieving mentors",
-      "twist": "he is pitching to three dusty plastic 'Participation' trophies from primary school",
-      "visual_gag": "A row of small, peeling gold-painted plastic figures on a shelf, one of which is missing an arm.",
-      "scores": {
-        "funny": 8,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 9,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-28T07:46+05:30"
     },
     {
       "canonical_en": "CEO calls a single free sample sweet a localized performance-based incentive for the executive team.",
