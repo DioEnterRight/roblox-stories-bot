@@ -4228,7 +4228,8 @@
       "ig_media_id": "18134867701911909",
       "ig_link": "https://www.instagram.com/reel/Dg8REL8y7XD/",
       "ig_state": "posted",
-      "published_at": "2026-12-15T01:33+05:30"
+      "published_at": "2026-12-15T01:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261215-003128-en-meetings",
@@ -7770,8 +7771,13 @@
       "critic_score": 7.0,
       "studio_score": 5.9,
       "tag": "vid-20261228-202838-en-ai-startup-trend",
-      "status": "queued",
-      "created": "2026-12-28T23:20+05:30"
+      "status": "published",
+      "created": "2026-12-28T23:20+05:30",
+      "slot": "2026-12-29 04:30",
+      "ig_media_id": "18386946559300740",
+      "ig_link": "https://www.instagram.com/reel/DhgopJjBEma/",
+      "ig_state": "posted",
+      "published_at": "2026-12-29T04:32+05:30"
     },
     {
       "id": "20261228-232316-en-keynote-speech",
