@@ -2187,6 +2187,15 @@
       "language": "en",
       "video_id": "20261228-170518-en-funding",
       "created": "2026-12-28T20:25+05:30"
+    },
+    {
+      "canonical_en": "His “neural net” is spaghetti with a calculator",
+      "category": "AI startup trend",
+      "hook": "Our neural net predicts market trends with 99.9% accuracy.",
+      "twist": "The neural net is a bowl of spaghetti with a calculator on the side",
+      "language": "en",
+      "video_id": "20261228-202838-en-ai-startup-trend",
+      "created": "2026-12-28T23:20+05:30"
     }
   ],
   "backlog": [
@@ -2342,6 +2351,74 @@
       },
       "language": "hi",
       "added": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "He delivers a keynote to pigeons on a park bench",
+      "category": "networking events",
+      "hook": "At the summit I’m delivering a keynote on disruptive synergies.",
+      "setup": "Speaking to 200 founders about scaling networks",
+      "twist": "I’m on a park bench talking to pigeons",
+      "visual_gag": "Pigeons perched on a microphone stand while CEO gestures",
+      "scores": {
+        "funny": 8,
+        "relatable": 5,
+        "originality": 8,
+        "visual": 8,
+        "twist": 9
+      },
+      "language": "en",
+      "added": "2026-12-28T23:20+05:30"
+    },
+    {
+      "canonical_en": "His boardroom is a nature documentary and he’s the only attendee",
+      "category": "meetings",
+      "hook": "My weekly boardroom is a 30‑minute stand‑up that aligns global vision.",
+      "setup": "I lead a virtual board meeting with investors from three continents",
+      "twist": "The boardroom is my living room, empty chairs, and a TV playing a nature documentary",
+      "visual_gag": "CEO standing alone gesturing while a TV shows wildlife",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 7,
+        "visual": 8,
+        "twist": 8
+      },
+      "language": "en",
+      "added": "2026-12-28T23:20+05:30"
+    },
+    {
+      "canonical_en": "He runs a marathon to the kitchen for coffee like a market sprint",
+      "category": "morning routine",
+      "hook": "I start every day with a power sprint to the office, because time is equity.",
+      "setup": "I clock a 5km run to activate market momentum before the first call",
+      "twist": "I’m just sprinting from my bedroom to the kitchen for a coffee",
+      "visual_gag": "CEO in pajamas dashing past a sleeping cat, coffee mug in hand",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 6,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-28T23:20+05:30"
+    },
+    {
+      "canonical_en": "AI coffee optimizer is really a timer on a cheap brewer",
+      "category": "product launch",
+      "hook": "Today we unveil the beta of our AI‑powered coffee optimizer.",
+      "setup": "Our app will brew the perfect cup based on real‑time data",
+      "twist": "I’m just adjusting the timer on my cheap drip coffee maker",
+      "visual_gag": "Phone screen with doodles next to a coffee maker covered in sticky notes",
+      "scores": {
+        "funny": 6,
+        "relatable": 8,
+        "originality": 6,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "en",
+      "added": "2026-12-28T23:20+05:30"
     }
   ]
 }

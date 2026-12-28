@@ -7741,6 +7741,32 @@
       "tag": "vid-20261228-170518-en-funding",
       "status": "queued",
       "created": "2026-12-28T20:25+05:30"
+    },
+    {
+      "id": "20261228-202838-en-ai-startup-trend",
+      "title": "CEO’s Spaghetti Neural Net 🍝",
+      "topic": "AI startup trend",
+      "canonical_en": "His “neural net” is spaghetti with a calculator",
+      "language": "en",
+      "format": "ceo",
+      "category": "AI startup trend",
+      "hook_line": "Our neural net predicts market trends with ninetynine point nine percent accuracy.",
+      "duration": 27.97,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261228-202838-en-ai-startup-trend",
+      "status": "queued",
+      "created": "2026-12-28T23:20+05:30"
     }
   ],
   "missed_slots": [
