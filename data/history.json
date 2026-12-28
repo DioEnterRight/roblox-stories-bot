@@ -4196,7 +4196,8 @@
       "ig_media_id": "18513808369101583",
       "ig_link": "https://www.instagram.com/reel/Dg78SmByrpf/",
       "ig_state": "posted",
-      "published_at": "2026-12-14T22:32+05:30"
+      "published_at": "2026-12-14T22:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261214-205841-en-product-launch",
@@ -7707,8 +7708,13 @@
       "critic_score": 8.0,
       "studio_score": 4.7,
       "tag": "vid-20261228-143316-hi-the-festive-bonus",
-      "status": "queued",
-      "created": "2026-12-28T17:02+05:30"
+      "status": "published",
+      "created": "2026-12-28T17:02+05:30",
+      "slot": "2026-12-28 22:30",
+      "ig_media_id": "18115024103189887",
+      "ig_link": "https://www.instagram.com/reel/Dhf_bgEu5eJ/",
+      "ig_state": "posted",
+      "published_at": "2026-12-28T22:32+05:30"
     },
     {
       "id": "20261228-170518-en-funding",
