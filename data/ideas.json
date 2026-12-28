@@ -2151,6 +2151,15 @@
       "language": "hi",
       "video_id": "20261228-053454-hi-benchmarking-comedy",
       "created": "2026-12-28T07:46+05:30"
+    },
+    {
+      "canonical_en": "CEO calls a failed UPI transaction an automated circuit breaker to prevent capital leakage.",
+      "category": "phone payments and cashback offers",
+      "hook": "We’ve implemented a proprietary circuit breaker to prevent unauthorized capital leakage during high-frequency trades.",
+      "twist": "his Google Pay says 'Transaction Failed' while trying to pay 10 rupees for a samosa",
+      "language": "hi",
+      "video_id": "20261228-074831-hi-upi-transaction-failed",
+      "created": "2026-12-28T09:54+05:30"
     }
   ],
   "backlog": [
@@ -2272,23 +2281,6 @@
       },
       "language": "en",
       "added": "2026-12-27T23:25+05:30"
-    },
-    {
-      "canonical_en": "CEO calls a failed UPI transaction an automated circuit breaker to prevent capital leakage.",
-      "category": "phone payments and cashback offers",
-      "hook": "We’ve implemented a proprietary circuit breaker to prevent unauthorized capital leakage during high-frequency trades.",
-      "setup": "claims his system automatically pauses outflows to protect the company's valuation",
-      "twist": "his Google Pay says 'Transaction Failed' while trying to pay 10 rupees for a samosa",
-      "visual_gag": "The red 'Payment Failed' screen on his phone while a confused street vendor waits in the background.",
-      "scores": {
-        "funny": 9,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 8,
-        "twist": 9
-      },
-      "language": "hi",
-      "added": "2026-12-28T07:46+05:30"
     },
     {
       "canonical_en": "CEO calls his 5th-grade plastic trophies a board of industry veterans he is pitching to.",

@@ -7606,6 +7606,32 @@
       "tag": "vid-20261228-053454-hi-benchmarking-comedy",
       "status": "queued",
       "created": "2026-12-28T07:46+05:30"
+    },
+    {
+      "id": "20261228-074831-hi-upi-transaction-failed",
+      "title": "CEO's Security System Activated 💸",
+      "topic": "UPI Transaction Failed",
+      "canonical_en": "CEO calls a failed UPI transaction an automated circuit breaker to prevent capital leakage.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "meri company mein capital leakage rokne ke liye ek automated circuit breaker laga hai.",
+      "duration": 24.68,
+      "look": {
+        "main": "apartment",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FF9D2E",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261228-074831-hi-upi-transaction-failed",
+      "status": "queued",
+      "created": "2026-12-28T09:54+05:30"
     }
   ],
   "missed_slots": [
