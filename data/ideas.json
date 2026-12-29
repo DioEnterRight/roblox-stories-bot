@@ -2241,6 +2241,15 @@
       "language": "hi",
       "video_id": "20261229-105920-hi-the-jobless-ceo",
       "created": "2026-12-29T14:00+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his mother shouting at him to buy ginger a direct procurement request from a primary stakeholder.",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "Supply chain disruptions stop for no one, not even at the C-suite level.",
+      "twist": "His mom is screaming from the kitchen because he forgot to buy 'adrak' for the tea.",
+      "language": "hi",
+      "video_id": "20261229-145902-hi-ginger-procurement",
+      "created": "2026-12-29T17:43+05:30"
     }
   ],
   "backlog": [
@@ -2379,6 +2388,57 @@
       },
       "language": "en",
       "added": "2026-12-28T23:20+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his uncle's criticism at a wedding an unsolicited performance audit from a legacy competitor.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I don't attend social gatherings; I navigate high-level industry mixers with aggressive stakeholders.",
+      "setup": "He mentions defending his market position against outdated business models and intrusive regulatory queries.",
+      "twist": "His Chacha is pointing a finger at him, asking why he hasn't cleared the Bank PO exam yet.",
+      "visual_gag": "The CEO standing with a plate of wedding snacks, being lectured by a middle-aged man in a sweater vest.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-29T17:43+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a 'Better Luck Next Time' reward on a payment app a temporary market consolidation phase to build resilience.",
+      "category": "phone payments and cashback offers",
+      "hook": "True leaders don't see missed opportunities; they see data-driven cooling-off periods.",
+      "setup": "He talks about a fintech-enabled cashback strategy and managing high-frequency digital dividends.",
+      "twist": "He is staring intensely at a Google Pay 'Better Luck Next Time' screen after paying for a 10-rupee biscuit.",
+      "visual_gag": "His phone screen reflecting in his glasses, showing the colorful but empty reward card.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 7,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-29T17:43+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls fixing his broken spectacles with a rubber band a modular hardware upgrade for high-mobility environments.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Innovation isn't about having the best resources; it's about being the most resource-full.",
+      "setup": "He explains a proprietary structural integrity fix using flexible polymer-based tension technology.",
+      "twist": "He has wrapped a thick yellow rubber band around his glasses to keep the stem from falling off.",
+      "visual_gag": "A deadpan close-up of his face with the lopsided, rubber-banded glasses.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 9,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-29T17:43+05:30"
     }
   ]
 }

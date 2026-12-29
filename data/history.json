@@ -7934,6 +7934,33 @@
       "tag": "vid-20261229-105920-hi-the-jobless-ceo",
       "status": "queued",
       "created": "2026-12-29T14:00+05:30"
+    },
+    {
+      "id": "20261229-145902-hi-ginger-procurement",
+      "title": "CEO Ginger Mission 😂",
+      "topic": "Ginger Procurement",
+      "canonical_en": "The CEO calls his mother shouting at him to buy ginger a direct procurement request from a primary stakeholder.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "meri company 24/7 on-demand hai",
+      "duration": 29.91,
+      "look": {
+        "main": "street",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "nook",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261229-145902-hi-ginger-procurement",
+      "status": "queued",
+      "created": "2026-12-29T17:43+05:30"
     }
   ],
   "missed_slots": [
