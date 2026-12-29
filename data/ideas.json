@@ -2250,6 +2250,15 @@
       "language": "hi",
       "video_id": "20261229-145902-hi-ginger-procurement",
       "created": "2026-12-29T17:43+05:30"
+    },
+    {
+      "canonical_en": "He runs a marathon to the kitchen for coffee like a market sprint",
+      "category": "morning routine",
+      "hook": "I start every day with a power sprint to the office, because time is equity.",
+      "twist": "I’m just sprinting from my bedroom to the kitchen for a coffee",
+      "language": "en",
+      "video_id": "20261229-174514-en-morning-routine",
+      "created": "2026-12-29T20:59+05:30"
     }
   ],
   "backlog": [
@@ -2354,23 +2363,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "He runs a marathon to the kitchen for coffee like a market sprint",
-      "category": "morning routine",
-      "hook": "I start every day with a power sprint to the office, because time is equity.",
-      "setup": "I clock a 5km run to activate market momentum before the first call",
-      "twist": "I’m just sprinting from my bedroom to the kitchen for a coffee",
-      "visual_gag": "CEO in pajamas dashing past a sleeping cat, coffee mug in hand",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-28T23:20+05:30"
     },
     {
       "canonical_en": "AI coffee optimizer is really a timer on a cheap brewer",

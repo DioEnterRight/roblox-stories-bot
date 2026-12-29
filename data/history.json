@@ -7966,6 +7966,32 @@
       "tag": "vid-20261229-145902-hi-ginger-procurement",
       "status": "queued",
       "created": "2026-12-29T17:43+05:30"
+    },
+    {
+      "id": "20261229-174514-en-morning-routine",
+      "title": "Why I run five kilometers before breakfast 🏃‍♂️",
+      "topic": "morning routine",
+      "canonical_en": "He runs a marathon to the kitchen for coffee like a market sprint",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I start every day with a power sprint because time is the only equity I cannot reclaim.",
+      "duration": 28.44,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261229-174514-en-morning-routine",
+      "status": "queued",
+      "created": "2026-12-29T20:59+05:30"
     }
   ],
   "missed_slots": [
