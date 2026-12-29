@@ -7932,8 +7932,13 @@
       "critic_score": 7.0,
       "studio_score": 5.8,
       "tag": "vid-20261229-105920-hi-the-jobless-ceo",
-      "status": "queued",
-      "created": "2026-12-29T14:00+05:30"
+      "status": "published",
+      "created": "2026-12-29T14:00+05:30",
+      "slot": "2026-12-29 19:30",
+      "ig_media_id": "18123418822800072",
+      "ig_link": "https://www.instagram.com/reel/DhiPn_qoDdw/",
+      "ig_state": "posted",
+      "published_at": "2026-12-29T19:32+05:30"
     },
     {
       "id": "20261229-145902-hi-ginger-procurement",
