@@ -2277,6 +2277,15 @@
       "language": "en",
       "video_id": "20261229-231125-en-vacation-and-leave",
       "created": "2026-12-30T01:19+05:30"
+    },
+    {
+      "canonical_en": "CEO’s ‘strategic partnership’ is a free snack from a vending machine",
+      "category": "investors and funding",
+      "hook": "Just secured a strategic partnership that will fund our next growth sprint.",
+      "twist": "The partner is the vending machine that gave him a free snack",
+      "language": "en",
+      "video_id": "20261230-015900-en-funding",
+      "created": "2026-12-30T05:06+05:30"
     }
   ],
   "backlog": [
@@ -2432,23 +2441,6 @@
       },
       "language": "hi",
       "added": "2026-12-29T17:43+05:30"
-    },
-    {
-      "canonical_en": "CEO’s ‘strategic partnership’ is a free snack from a vending machine",
-      "category": "investors and funding",
-      "hook": "Just secured a strategic partnership that will fund our next growth sprint.",
-      "setup": "Claims a big partnership funding the startup",
-      "twist": "The partner is the vending machine that gave him a free snack",
-      "visual_gag": "Holding a snack bag with a label that reads \"Series A\"",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-30T01:19+05:30"
     },
     {
       "canonical_en": "CEO’s open‑concept HQ is literally a kitchen table",

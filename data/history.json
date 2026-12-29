@@ -8064,6 +8064,32 @@
       "tag": "vid-20261229-231125-en-vacation-and-leave",
       "status": "queued",
       "created": "2026-12-30T01:19+05:30"
+    },
+    {
+      "id": "20261230-015900-en-funding",
+      "title": "Strategic Snack Partnership 🤝",
+      "topic": "Funding",
+      "canonical_en": "CEO’s ‘strategic partnership’ is a free snack from a vending machine",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I just locked down a partnership that will bankroll our next growth sprint.",
+      "duration": 28.5,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261230-015900-en-funding",
+      "status": "queued",
+      "created": "2026-12-30T05:06+05:30"
     }
   ],
   "missed_slots": [
