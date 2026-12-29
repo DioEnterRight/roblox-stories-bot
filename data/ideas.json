@@ -2268,6 +2268,15 @@
       "language": "en",
       "video_id": "20261229-210104-en-ai-coffee-optimizer",
       "created": "2026-12-29T23:09+05:30"
+    },
+    {
+      "canonical_en": "CEO’s ‘strategic sabbatical’ is binge‑watching Netflix",
+      "category": "vacation and leave",
+      "hook": "Taking a strategic sabbatical to re‑align our market positioning.",
+      "twist": "He’s just binge‑watching a series on his couch",
+      "language": "en",
+      "video_id": "20261229-231125-en-vacation-and-leave",
+      "created": "2026-12-30T01:19+05:30"
     }
   ],
   "backlog": [
@@ -2423,6 +2432,74 @@
       },
       "language": "hi",
       "added": "2026-12-29T17:43+05:30"
+    },
+    {
+      "canonical_en": "CEO’s ‘strategic partnership’ is a free snack from a vending machine",
+      "category": "investors and funding",
+      "hook": "Just secured a strategic partnership that will fund our next growth sprint.",
+      "setup": "Claims a big partnership funding the startup",
+      "twist": "The partner is the vending machine that gave him a free snack",
+      "visual_gag": "Holding a snack bag with a label that reads \"Series A\"",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 6,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-30T01:19+05:30"
+    },
+    {
+      "canonical_en": "CEO’s open‑concept HQ is literally a kitchen table",
+      "category": "the office",
+      "hook": "Our open‑concept HQ maximizes cross‑functional collaboration at zero percent overhead.",
+      "setup": "Claims a massive open office",
+      "twist": "His HQ is a single kitchen table with one chair",
+      "visual_gag": "Wide‑angle shot of a tiny table labeled \"HQ\" with a laptop and coffee mug",
+      "scores": {
+        "funny": 6,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 7,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-30T01:19+05:30"
+    },
+    {
+      "canonical_en": "CEO’s ‘multi‑million contract’ is a cheap flight to aunt’s house",
+      "category": "family asking about the job",
+      "hook": "I just closed a multi‑million contract that will fund our expansion to three continents.",
+      "setup": "Claims a huge deal covering global expansion",
+      "twist": "He’s actually booking a cheap flight to his aunt’s home",
+      "visual_gag": "Boarding pass with destination \"Auntville\" and price \"$5\"",
+      "scores": {
+        "funny": 6,
+        "relatable": 6,
+        "originality": 6,
+        "visual": 6,
+        "twist": 6
+      },
+      "language": "en",
+      "added": "2026-12-30T01:19+05:30"
+    },
+    {
+      "canonical_en": "CEO’s net worth doubles after finding a lucky coin",
+      "category": "salary and payday",
+      "hook": "Payroll this month hit a historic high—my net worth just doubled.",
+      "setup": "Claims a massive payday",
+      "twist": "His net worth doubled because he found a two‑rupee coin",
+      "visual_gag": "Close‑up of a penny glowing like gold on his desk",
+      "scores": {
+        "funny": 5,
+        "relatable": 5,
+        "originality": 6,
+        "visual": 6,
+        "twist": 5
+      },
+      "language": "en",
+      "added": "2026-12-30T01:19+05:30"
     }
   ]
 }
