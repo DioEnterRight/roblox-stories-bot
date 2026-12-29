@@ -7864,6 +7864,32 @@
       "tag": "vid-20261229-051231-hi-rainy-commute",
       "status": "queued",
       "created": "2026-12-29T08:17+05:30"
+    },
+    {
+      "id": "20261229-081925-hi-dividends-vs-party",
+      "title": "Dividend ka party request? 🤔",
+      "topic": "Dividends vs Party",
+      "canonical_en": "CEO calls his cousin asking for a party treat a dividend distribution request from a minority stakeholder.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "shareholder ki ummeedein manage karna CEO ka sabse bada kaam hai",
+      "duration": 28.78,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.4,
+      "tag": "vid-20261229-081925-hi-dividends-vs-party",
+      "status": "queued",
+      "created": "2026-12-29T10:21+05:30"
     }
   ],
   "missed_slots": [

@@ -2223,6 +2223,15 @@
       "language": "hi",
       "video_id": "20261229-051231-hi-rainy-commute",
       "created": "2026-12-29T08:17+05:30"
+    },
+    {
+      "canonical_en": "CEO calls his cousin asking for a party treat a dividend distribution request from a minority stakeholder.",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "Managing shareholder expectations is the hardest part of being a founder.",
+      "twist": "his cousin is texting him 'Bhai, job lag gayi toh party kab de raha hai?'",
+      "language": "hi",
+      "video_id": "20261229-081925-hi-dividends-vs-party",
+      "created": "2026-12-29T10:21+05:30"
     }
   ],
   "backlog": [
@@ -2327,23 +2336,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "CEO calls his cousin asking for a party treat a dividend distribution request from a minority stakeholder.",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "Managing shareholder expectations is the hardest part of being a founder.",
-      "setup": "claims he is dealing with aggressive demands for immediate profit sharing",
-      "twist": "his cousin is texting him 'Bhai, job lag gayi toh party kab de raha hai?'",
-      "visual_gag": "A WhatsApp chat notification pops up on a cracked phone screen while he sips plain water.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 5,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-28T07:46+05:30"
     },
     {
       "canonical_en": "CEO calls his empty Amazon cart a lean inventory management strategy to maximize efficiency.",
