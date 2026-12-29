@@ -4326,7 +4326,8 @@
       "ig_media_id": "17869850583693130",
       "ig_link": "https://www.instagram.com/reel/Dg9Owh3ByTL/",
       "ig_state": "posted",
-      "published_at": "2026-12-15T10:32+05:30"
+      "published_at": "2026-12-15T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261215-063844-hi-jobless-ceo",
@@ -7835,8 +7836,13 @@
       "critic_score": 4.0,
       "studio_score": 5.5,
       "tag": "vid-20261229-020000-en-boardroom-nature-gag",
-      "status": "queued",
-      "created": "2026-12-29T05:06+05:30"
+      "status": "published",
+      "created": "2026-12-29T05:06+05:30",
+      "slot": "2026-12-29 10:30",
+      "ig_media_id": "17989821014900299",
+      "ig_link": "https://www.instagram.com/reel/DhhTYa_pHkf/",
+      "ig_state": "posted",
+      "published_at": "2026-12-29T10:45+05:30"
     },
     {
       "id": "20261229-051231-hi-rainy-commute",
