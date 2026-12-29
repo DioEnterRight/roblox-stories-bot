@@ -2259,6 +2259,15 @@
       "language": "en",
       "video_id": "20261229-174514-en-morning-routine",
       "created": "2026-12-29T20:59+05:30"
+    },
+    {
+      "canonical_en": "AI coffee optimizer is really a timer on a cheap brewer",
+      "category": "product launch",
+      "hook": "Today we unveil the beta of our AI‑powered coffee optimizer.",
+      "twist": "I’m just adjusting the timer on my cheap drip coffee maker",
+      "language": "en",
+      "video_id": "20261229-210104-en-ai-coffee-optimizer",
+      "created": "2026-12-29T23:09+05:30"
     }
   ],
   "backlog": [
@@ -2363,23 +2372,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "AI coffee optimizer is really a timer on a cheap brewer",
-      "category": "product launch",
-      "hook": "Today we unveil the beta of our AI‑powered coffee optimizer.",
-      "setup": "Our app will brew the perfect cup based on real‑time data",
-      "twist": "I’m just adjusting the timer on my cheap drip coffee maker",
-      "visual_gag": "Phone screen with doodles next to a coffee maker covered in sticky notes",
-      "scores": {
-        "funny": 6,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-28T23:20+05:30"
     },
     {
       "canonical_en": "The CEO calls his uncle's criticism at a wedding an unsolicited performance audit from a legacy competitor.",

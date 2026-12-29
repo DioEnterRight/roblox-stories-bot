@@ -7999,6 +7999,33 @@
       "tag": "vid-20261229-174514-en-morning-routine",
       "status": "queued",
       "created": "2026-12-29T20:59+05:30"
+    },
+    {
+      "id": "20261229-210104-en-ai-coffee-optimizer",
+      "title": "AI Coffee Optimizer Launch ☕",
+      "topic": "AI Coffee Optimizer",
+      "canonical_en": "AI coffee optimizer is really a timer on a cheap brewer",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "I just launched the world’s first AIpowered coffee optimizer.",
+      "duration": 32.68,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261229-210104-en-ai-coffee-optimizer",
+      "status": "queued",
+      "created": "2026-12-29T23:09+05:30"
     }
   ],
   "missed_slots": [
