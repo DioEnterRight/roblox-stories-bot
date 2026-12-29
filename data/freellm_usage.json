@@ -14,14 +14,14 @@
     }
   },
   "2026-12": {
-    "calls": 1680,
-    "prompt_tokens": 3759004,
-    "completion_tokens": 2246680,
+    "calls": 1685,
+    "prompt_tokens": 3775996,
+    "completion_tokens": 2260826,
     "by_model": {
-      "groq/openai/gpt-oss-120b": 472,
+      "groq/openai/gpt-oss-120b": 474,
       "ovh/Meta-Llama-3_3-70B-Instruct": 39,
       "ovh/gpt-oss-120b": 70,
-      "google/gemini-2.5-flash-lite": 260,
+      "google/gemini-2.5-flash-lite": 261,
       "google/gemini-3-flash-preview": 499,
       "google/gemini-3.6-flash": 5,
       "google/gemini-3.1-flash-lite": 5,
@@ -33,7 +33,7 @@
       "google/gemini-flash-latest": 1,
       "google/gemini-3.8-flash": 2,
       "fusion(z-ai/glm-5.3-flash+gemini-3.5-flash-lite -> google/gemini-flash-lite-latest)": 1,
-      "google/gemini-flash-lite-latest": 5,
+      "google/gemini-flash-lite-latest": 6,
       "google/gemini-robotics-er-2-preview": 2,
       "ovh/Qwen3.8-27B": 1,
       "google/gemini-3.5-flash-lite": 8,
@@ -50,7 +50,8 @@
       "fusion(openai/gpt-oss-120b)": 1,
       "ovh/Mistral-Small-3.2-24B-Instruct-2506": 1,
       "fusion(qwen/qwen3.8-27b+gemini-robotics-er-2-preview -> google/gemini-3.5-flash-lite)": 1,
-      "fusion(openai/gpt-oss-120b+Qwen3.6-27B+gemini-robotics-er-2-preview -> google/gemini-3.1-flash-lite)": 1
+      "fusion(openai/gpt-oss-120b+Qwen3.6-27B+gemini-robotics-er-2-preview -> google/gemini-3.1-flash-lite)": 1,
+      "fusion(gemini-flash-lite-latest+openai/gpt-oss-120b+gemini-3.5-flash-lite)": 1
     }
   }
 }

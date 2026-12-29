@@ -2232,6 +2232,15 @@
       "language": "hi",
       "video_id": "20261229-081925-hi-dividends-vs-party",
       "created": "2026-12-29T10:21+05:30"
+    },
+    {
+      "canonical_en": "CEO calls his empty Amazon cart a lean inventory management strategy to maximize efficiency.",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "I have successfully transitioned my entire supply chain to a zero-inventory model.",
+      "twist": "he is staring at an empty Amazon cart during a Big Billion sale because he has no money",
+      "language": "hi",
+      "video_id": "20261229-105920-hi-the-jobless-ceo",
+      "created": "2026-12-29T14:00+05:30"
     }
   ],
   "backlog": [
@@ -2336,23 +2345,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "CEO calls his empty Amazon cart a lean inventory management strategy to maximize efficiency.",
-      "category": "the festive season bonus and big online sale shopping",
-      "hook": "I have successfully transitioned my entire supply chain to a zero-inventory model.",
-      "setup": "claims he is optimizing warehouse costs by removing all physical stock",
-      "twist": "he is staring at an empty Amazon cart during a Big Billion sale because he has no money",
-      "visual_gag": "His laptop screen shows a shopping cart with '0 items' and a 'Save for Later' list of basic essentials.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 6,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-28T07:46+05:30"
     },
     {
       "canonical_en": "He runs a marathon to the kitchen for coffee like a market sprint",

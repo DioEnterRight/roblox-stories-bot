@@ -7902,6 +7902,32 @@
       "tag": "vid-20261229-081925-hi-dividends-vs-party",
       "status": "queued",
       "created": "2026-12-29T10:21+05:30"
+    },
+    {
+      "id": "20261229-105920-hi-the-jobless-ceo",
+      "title": "Zero Inventory CEO 😂",
+      "topic": "the jobless CEO",
+      "canonical_en": "CEO calls his empty Amazon cart a lean inventory management strategy to maximize efficiency.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "maine apna supply chain poori tarah se zero-inventory model mein transform kiya hai",
+      "duration": 35.65,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.8,
+      "tag": "vid-20261229-105920-hi-the-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-29T14:00+05:30"
     }
   ],
   "missed_slots": [
