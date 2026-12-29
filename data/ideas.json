@@ -2214,6 +2214,15 @@
       "language": "en",
       "video_id": "20261229-020000-en-boardroom-nature-gag",
       "created": "2026-12-29T05:06+05:30"
+    },
+    {
+      "canonical_en": "CEO calls walking in a heavy rainstorm a stress-test for his all-weather logistics infrastructure.",
+      "category": "the morning commute he calls a business trip",
+      "hook": "Our logistics network must be capable of operating in extreme, high-volatility environments.",
+      "twist": "he is walking home in a downpour with a tattered plastic grocery bag over his head",
+      "language": "hi",
+      "video_id": "20261229-051231-hi-rainy-commute",
+      "created": "2026-12-29T08:17+05:30"
     }
   ],
   "backlog": [
@@ -2318,23 +2327,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "CEO calls walking in a heavy rainstorm a stress-test for his all-weather logistics infrastructure.",
-      "category": "the morning commute he calls a business trip",
-      "hook": "Our logistics network must be capable of operating in extreme, high-volatility environments.",
-      "setup": "claims he is personally overseeing a stress-test of the company's last-mile delivery system",
-      "twist": "he is walking home in a downpour with a tattered plastic grocery bag over his head",
-      "visual_gag": "The CEO in a suit jacket, soaking wet, holding a plastic bag like an umbrella while a bus splashes him.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 10,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-28T07:46+05:30"
     },
     {
       "canonical_en": "CEO calls his cousin asking for a party treat a dividend distribution request from a minority stakeholder.",

@@ -7837,6 +7837,33 @@
       "tag": "vid-20261229-020000-en-boardroom-nature-gag",
       "status": "queued",
       "created": "2026-12-29T05:06+05:30"
+    },
+    {
+      "id": "20261229-051231-hi-rainy-commute",
+      "title": "Rainy Day Logistics Stress Test 🌧️",
+      "topic": "rainy commute",
+      "canonical_en": "CEO calls walking in a heavy rainstorm a stress-test for his all-weather logistics infrastructure.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the morning commute he calls a business trip",
+      "hook_line": "hamari logistic network ko extreme, high-volatile environment mein chalna chahiye",
+      "duration": 26.77,
+      "look": {
+        "main": "cafe",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261229-051231-hi-rainy-commute",
+      "status": "queued",
+      "created": "2026-12-29T08:17+05:30"
     }
   ],
   "missed_slots": [
