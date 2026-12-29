@@ -4424,7 +4424,8 @@
       "ig_media_id": "18124441684964868",
       "ig_link": "https://www.instagram.com/reel/Dg-MoV0vvOR/",
       "ig_state": "posted",
-      "published_at": "2026-12-15T19:33+05:30"
+      "published_at": "2026-12-15T19:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261215-154855-hi-ceo-announces-dividend-payou",
@@ -4455,7 +4456,8 @@
       "ig_media_id": "17876963928679392",
       "ig_link": "https://www.instagram.com/reel/Dg-hHo2hCIQ/",
       "ig_state": "posted",
-      "published_at": "2026-12-15T22:32+05:30"
+      "published_at": "2026-12-15T22:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261215-180707-en-senior-engineer-hiring",
@@ -7964,8 +7966,13 @@
       "critic_score": 7.0,
       "studio_score": 5.0,
       "tag": "vid-20261229-145902-hi-ginger-procurement",
-      "status": "queued",
-      "created": "2026-12-29T17:43+05:30"
+      "status": "published",
+      "created": "2026-12-29T17:43+05:30",
+      "slot": "2026-12-29 22:30",
+      "ig_media_id": "18137552479773950",
+      "ig_link": "https://www.instagram.com/reel/DhikP3tThiJ/",
+      "ig_state": "posted",
+      "published_at": "2026-12-29T22:32+05:30"
     },
     {
       "id": "20261229-174514-en-morning-routine",
