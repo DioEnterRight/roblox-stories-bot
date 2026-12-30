@@ -4554,7 +4554,8 @@
       "ig_media_id": "17969278047214753",
       "ig_link": "https://www.instagram.com/reel/Dg_e-BnCkk2/",
       "ig_state": "posted",
-      "published_at": "2026-12-16T07:32+05:30"
+      "published_at": "2026-12-16T07:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261216-030636-en-product-launch",
@@ -8062,8 +8063,13 @@
       "critic_score": 7.0,
       "studio_score": 4.8,
       "tag": "vid-20261229-231125-en-vacation-and-leave",
-      "status": "queued",
-      "created": "2026-12-30T01:19+05:30"
+      "status": "published",
+      "created": "2026-12-30T01:19+05:30",
+      "slot": "2026-12-30 07:30",
+      "ig_media_id": "18668247913059272",
+      "ig_link": "https://www.instagram.com/reel/DhjiBJHhvxk/",
+      "ig_state": "posted",
+      "published_at": "2026-12-30T07:32+05:30"
     },
     {
       "id": "20261230-015900-en-funding",
