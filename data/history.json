@@ -4718,7 +4718,8 @@
       "ig_media_id": "18380430346211075",
       "ig_link": "https://www.instagram.com/reel/DhBF3ASiLj7/",
       "ig_state": "posted",
-      "published_at": "2026-12-16T22:31+05:30"
+      "published_at": "2026-12-16T22:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261216-180856-en-office-lease-negotiation",
@@ -8223,8 +8224,13 @@
       "critic_score": 6.0,
       "studio_score": 5.5,
       "tag": "vid-20261230-140545-hi-networking-and-revenue",
-      "status": "queued",
-      "created": "2026-12-30T16:57+05:30"
+      "status": "published",
+      "created": "2026-12-30T16:57+05:30",
+      "slot": "2026-12-30 22:30",
+      "ig_media_id": "18131336368935111",
+      "ig_link": "https://www.instagram.com/reel/DhlJH9MgiZ3/",
+      "ig_state": "posted",
+      "published_at": "2026-12-30T22:32+05:30"
     },
     {
       "id": "20261230-165927-en-the-open-concept-hq",
