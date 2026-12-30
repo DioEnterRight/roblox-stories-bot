@@ -8315,6 +8315,32 @@
       "tag": "vid-20261230-225019-en-net-worth-growth",
       "status": "queued",
       "created": "2026-12-31T00:38+05:30"
+    },
+    {
+      "id": "20261231-015853-en-product-launch",
+      "title": "Launching an IoT toaster that’s just a stickered relic 😅",
+      "topic": "product launch",
+      "canonical_en": "IoT device launch that’s just a stickered toaster",
+      "language": "en",
+      "format": "ceo",
+      "category": "product launch",
+      "hook_line": "Our beta hardware ships tomorrow, a gamechanging IoT device.",
+      "duration": 29.57,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261231-015853-en-product-launch",
+      "status": "queued",
+      "created": "2026-12-31T04:39+05:30"
     }
   ],
   "missed_slots": [
