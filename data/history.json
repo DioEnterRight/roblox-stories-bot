@@ -8160,6 +8160,32 @@
       "tag": "vid-20261230-075142-hi-cashback-and-fintech-rewards",
       "status": "queued",
       "created": "2026-12-30T12:00+05:30"
+    },
+    {
+      "id": "20261230-120215-hi-ceo-of-nothing-jokes",
+      "title": "CEO Ka Jugaad Glasses 😎",
+      "topic": "CEO of nothing jokes",
+      "canonical_en": "The CEO calls fixing his broken spectacles with a rubber band a modular hardware upgrade for high-mobility environments.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "main subah paanch baje uthta hoon, kyunki mere jaise CEO ko empire khud nahi banta.",
+      "duration": 32.64,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 3.8,
+      "tag": "vid-20261230-120215-hi-ceo-of-nothing-jokes",
+      "status": "queued",
+      "created": "2026-12-30T14:03+05:30"
     }
   ],
   "missed_slots": [

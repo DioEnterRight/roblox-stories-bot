@@ -2304,6 +2304,15 @@
       "language": "hi",
       "video_id": "20261230-075142-hi-cashback-and-fintech-rewards",
       "created": "2026-12-30T12:00+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls fixing his broken spectacles with a rubber band a modular hardware upgrade for high-mobility environments.",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Innovation isn't about having the best resources; it's about being the most resource-full.",
+      "twist": "He has wrapped a thick yellow rubber band around his glasses to keep the stem from falling off.",
+      "language": "hi",
+      "video_id": "20261230-120215-hi-ceo-of-nothing-jokes",
+      "created": "2026-12-30T14:03+05:30"
     }
   ],
   "backlog": [
@@ -2408,23 +2417,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls fixing his broken spectacles with a rubber band a modular hardware upgrade for high-mobility environments.",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "Innovation isn't about having the best resources; it's about being the most resource-full.",
-      "setup": "He explains a proprietary structural integrity fix using flexible polymer-based tension technology.",
-      "twist": "He has wrapped a thick yellow rubber band around his glasses to keep the stem from falling off.",
-      "visual_gag": "A deadpan close-up of his face with the lopsided, rubber-banded glasses.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 8,
-        "visual": 9,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-29T17:43+05:30"
     },
     {
       "canonical_en": "CEO’s open‑concept HQ is literally a kitchen table",
