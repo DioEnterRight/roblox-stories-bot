@@ -2295,6 +2295,15 @@
       "language": "hi",
       "video_id": "20261230-051305-hi-jobless-ceo",
       "created": "2026-12-30T07:49+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls a 'Better Luck Next Time' reward on a payment app a temporary market consolidation phase to build resilience.",
+      "category": "phone payments and cashback offers",
+      "hook": "True leaders don't see missed opportunities; they see data-driven cooling-off periods.",
+      "twist": "He is staring intensely at a Google Pay 'Better Luck Next Time' screen after paying for a 10-rupee biscuit.",
+      "language": "hi",
+      "video_id": "20261230-075142-hi-cashback-and-fintech-rewards",
+      "created": "2026-12-30T12:00+05:30"
     }
   ],
   "backlog": [
@@ -2399,23 +2408,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls a 'Better Luck Next Time' reward on a payment app a temporary market consolidation phase to build resilience.",
-      "category": "phone payments and cashback offers",
-      "hook": "True leaders don't see missed opportunities; they see data-driven cooling-off periods.",
-      "setup": "He talks about a fintech-enabled cashback strategy and managing high-frequency digital dividends.",
-      "twist": "He is staring intensely at a Google Pay 'Better Luck Next Time' screen after paying for a 10-rupee biscuit.",
-      "visual_gag": "His phone screen reflecting in his glasses, showing the colorful but empty reward card.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 7,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-29T17:43+05:30"
     },
     {
       "canonical_en": "The CEO calls fixing his broken spectacles with a rubber band a modular hardware upgrade for high-mobility environments.",

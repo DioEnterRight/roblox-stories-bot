@@ -8128,6 +8128,32 @@
       "tag": "vid-20261230-051305-hi-jobless-ceo",
       "status": "queued",
       "created": "2026-12-30T07:49+05:30"
+    },
+    {
+      "id": "20261230-075142-hi-cashback-and-fintech-rewards",
+      "title": "When your 10 Rupee Cashback Strategy Fails 💸",
+      "topic": "cashback and fintech rewards",
+      "canonical_en": "The CEO calls a 'Better Luck Next Time' reward on a payment app a temporary market consolidation phase to build resilience.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "phone payments and cashback offers",
+      "hook_line": "sacche leaders kabhi nuksaan nahi dekhte, wo sirf data driven cooling off period dekhte hain",
+      "duration": 35.48,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.8,
+      "tag": "vid-20261230-075142-hi-cashback-and-fintech-rewards",
+      "status": "queued",
+      "created": "2026-12-30T12:00+05:30"
     }
   ],
   "missed_slots": [
