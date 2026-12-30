@@ -2340,6 +2340,15 @@
       "language": "en",
       "video_id": "20261230-205405-en-fake-deal",
       "created": "2026-12-30T22:48+05:30"
+    },
+    {
+      "canonical_en": "CEO’s net worth doubles after finding a lucky coin",
+      "category": "salary and payday",
+      "hook": "Payroll this month hit a historic high—my net worth just doubled.",
+      "twist": "His net worth doubled because he found a two‑rupee coin",
+      "language": "en",
+      "video_id": "20261230-225019-en-net-worth-growth",
+      "created": "2026-12-31T00:38+05:30"
     }
   ],
   "backlog": [
@@ -2444,23 +2453,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "CEO’s net worth doubles after finding a lucky coin",
-      "category": "salary and payday",
-      "hook": "Payroll this month hit a historic high—my net worth just doubled.",
-      "setup": "Claims a massive payday",
-      "twist": "His net worth doubled because he found a two‑rupee coin",
-      "visual_gag": "Close‑up of a penny glowing like gold on his desk",
-      "scores": {
-        "funny": 5,
-        "relatable": 5,
-        "originality": 6,
-        "visual": 6,
-        "twist": 5
-      },
-      "language": "en",
-      "added": "2026-12-30T01:19+05:30"
     }
   ]
 }

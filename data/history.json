@@ -8284,6 +8284,32 @@
       "tag": "vid-20261230-205405-en-fake-deal",
       "status": "queued",
       "created": "2026-12-30T22:48+05:30"
+    },
+    {
+      "id": "20261230-225019-en-net-worth-growth",
+      "title": "How I doubled my net worth 📈",
+      "topic": "Net worth growth",
+      "canonical_en": "CEO’s net worth doubles after finding a lucky coin",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "Payroll this month hit a historic high—my net worth just doubled.",
+      "duration": 28.2,
+      "look": {
+        "main": "street",
+        "main_mood": "night",
+        "music_style": "lofi",
+        "accent": "#7CFF6B",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261230-225019-en-net-worth-growth",
+      "status": "queued",
+      "created": "2026-12-31T00:38+05:30"
     }
   ],
   "missed_slots": [
