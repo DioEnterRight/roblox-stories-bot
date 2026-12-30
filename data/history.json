@@ -8255,8 +8255,13 @@
       "critic_score": 6.0,
       "studio_score": 4.5,
       "tag": "vid-20261230-165927-en-the-open-concept-hq",
-      "status": "queued",
-      "created": "2026-12-30T20:52+05:30"
+      "status": "published",
+      "created": "2026-12-30T20:52+05:30",
+      "slot": "2026-12-31 01:30",
+      "ig_media_id": "18382235386246585",
+      "ig_link": "https://www.instagram.com/reel/DhldlB7tzph/",
+      "ig_state": "posted",
+      "published_at": "2026-12-31T01:31+05:30"
     },
     {
       "id": "20261230-205405-en-fake-deal",
