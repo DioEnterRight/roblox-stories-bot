@@ -8192,6 +8192,33 @@
       "tag": "vid-20261230-120215-hi-ceo-of-nothing-jokes",
       "status": "queued",
       "created": "2026-12-30T14:03+05:30"
+    },
+    {
+      "id": "20261230-140545-hi-networking-and-revenue",
+      "title": "CEO ka 5 Lakh wala Business 📈",
+      "topic": "Networking and Revenue",
+      "canonical_en": "He claims to be closing big deals while actually just scrolling meme chats with relatives.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "Maa, main har subah 5 baje revenue dashboards dekh leta hoon.",
+      "duration": 32.87,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.5,
+      "tag": "vid-20261230-140545-hi-networking-and-revenue",
+      "status": "queued",
+      "created": "2026-12-30T16:57+05:30"
     }
   ],
   "missed_slots": [
