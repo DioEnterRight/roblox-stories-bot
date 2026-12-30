@@ -8225,6 +8225,32 @@
       "tag": "vid-20261230-140545-hi-networking-and-revenue",
       "status": "queued",
       "created": "2026-12-30T16:57+05:30"
+    },
+    {
+      "id": "20261230-165927-en-the-open-concept-hq",
+      "title": "Touring the Global HQ 🏢",
+      "topic": "The Open Concept HQ",
+      "canonical_en": "CEO’s open‑concept HQ is literally a kitchen table",
+      "language": "en",
+      "format": "ceo",
+      "category": "the office",
+      "hook_line": "Our global headquarters operates at zero percent overhead.",
+      "duration": 34.07,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261230-165927-en-the-open-concept-hq",
+      "status": "queued",
+      "created": "2026-12-30T20:52+05:30"
     }
   ],
   "missed_slots": [
