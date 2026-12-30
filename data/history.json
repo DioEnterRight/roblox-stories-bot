@@ -8257,6 +8257,33 @@
       "tag": "vid-20261230-165927-en-the-open-concept-hq",
       "status": "queued",
       "created": "2026-12-30T20:52+05:30"
+    },
+    {
+      "id": "20261230-205405-en-fake-deal",
+      "title": "CEO's Multi‑Million Deal Leads to Auntville ✈️",
+      "topic": "Fake Deal",
+      "canonical_en": "CEO’s ‘multi‑million contract’ is a cheap flight to aunt’s house",
+      "language": "en",
+      "format": "ceo",
+      "category": "family asking about the job",
+      "hook_line": "I just closed a multimillion contract that will fund our expansion to three continents.",
+      "duration": 30.57,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20261230-205405-en-fake-deal",
+      "status": "queued",
+      "created": "2026-12-30T22:48+05:30"
     }
   ],
   "missed_slots": [

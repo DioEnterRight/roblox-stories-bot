@@ -2331,6 +2331,15 @@
       "language": "en",
       "video_id": "20261230-165927-en-the-open-concept-hq",
       "created": "2026-12-30T20:52+05:30"
+    },
+    {
+      "canonical_en": "CEO’s ‘multi‑million contract’ is a cheap flight to aunt’s house",
+      "category": "family asking about the job",
+      "hook": "I just closed a multi‑million contract that will fund our expansion to three continents.",
+      "twist": "He’s actually booking a cheap flight to his aunt’s home",
+      "language": "en",
+      "video_id": "20261230-205405-en-fake-deal",
+      "created": "2026-12-30T22:48+05:30"
     }
   ],
   "backlog": [
@@ -2435,23 +2444,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "CEO’s ‘multi‑million contract’ is a cheap flight to aunt’s house",
-      "category": "family asking about the job",
-      "hook": "I just closed a multi‑million contract that will fund our expansion to three continents.",
-      "setup": "Claims a huge deal covering global expansion",
-      "twist": "He’s actually booking a cheap flight to his aunt’s home",
-      "visual_gag": "Boarding pass with destination \"Auntville\" and price \"$5\"",
-      "scores": {
-        "funny": 6,
-        "relatable": 6,
-        "originality": 6,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": "en",
-      "added": "2026-12-30T01:19+05:30"
     },
     {
       "canonical_en": "CEO’s net worth doubles after finding a lucky coin",
