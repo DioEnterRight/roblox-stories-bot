@@ -4620,7 +4620,8 @@
       "ig_media_id": "18097599545191690",
       "ig_link": "https://www.instagram.com/reel/DhAIHR6PxOX/",
       "ig_state": "posted",
-      "published_at": "2026-12-16T13:32+05:30"
+      "published_at": "2026-12-16T13:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261216-084528-hi-debt-restructuring",
@@ -8126,8 +8127,13 @@
       "critic_score": 7.0,
       "studio_score": 5.7,
       "tag": "vid-20261230-051305-hi-jobless-ceo",
-      "status": "queued",
-      "created": "2026-12-30T07:49+05:30"
+      "status": "published",
+      "created": "2026-12-30T07:49+05:30",
+      "slot": "2026-12-30 13:30",
+      "ig_media_id": "17995634124093468",
+      "ig_link": "https://www.instagram.com/reel/DhkLOI9BFYf/",
+      "ig_state": "posted",
+      "published_at": "2026-12-30T13:32+05:30"
     },
     {
       "id": "20261230-075142-hi-cashback-and-fintech-rewards",
