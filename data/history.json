@@ -4587,7 +4587,8 @@
       "ig_media_id": "18112480460357634",
       "ig_link": "https://www.instagram.com/reel/Dg_ziTWBY0j/",
       "ig_state": "posted",
-      "published_at": "2026-12-16T10:32+05:30"
+      "published_at": "2026-12-16T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261216-065538-hi-cloud-storage-solution",
@@ -8094,8 +8095,13 @@
       "critic_score": 7.0,
       "studio_score": 5.4,
       "tag": "vid-20261230-015900-en-funding",
-      "status": "queued",
-      "created": "2026-12-30T05:06+05:30"
+      "status": "published",
+      "created": "2026-12-30T05:06+05:30",
+      "slot": "2026-12-30 10:30",
+      "ig_media_id": "18430181035155964",
+      "ig_link": "https://www.instagram.com/reel/Dhj2vAiBzBW/",
+      "ig_state": "posted",
+      "published_at": "2026-12-30T10:32+05:30"
     },
     {
       "id": "20261230-051305-hi-jobless-ceo",
