@@ -2286,6 +2286,15 @@
       "language": "en",
       "video_id": "20261230-015900-en-funding",
       "created": "2026-12-30T05:06+05:30"
+    },
+    {
+      "canonical_en": "The CEO calls his uncle's criticism at a wedding an unsolicited performance audit from a legacy competitor.",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I don't attend social gatherings; I navigate high-level industry mixers with aggressive stakeholders.",
+      "twist": "His Chacha is pointing a finger at him, asking why he hasn't cleared the Bank PO exam yet.",
+      "language": "hi",
+      "video_id": "20261230-051305-hi-jobless-ceo",
+      "created": "2026-12-30T07:49+05:30"
     }
   ],
   "backlog": [
@@ -2390,23 +2399,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "The CEO calls his uncle's criticism at a wedding an unsolicited performance audit from a legacy competitor.",
-      "category": "relatives asking why he never cleared the competitive exam",
-      "hook": "I don't attend social gatherings; I navigate high-level industry mixers with aggressive stakeholders.",
-      "setup": "He mentions defending his market position against outdated business models and intrusive regulatory queries.",
-      "twist": "His Chacha is pointing a finger at him, asking why he hasn't cleared the Bank PO exam yet.",
-      "visual_gag": "The CEO standing with a plate of wedding snacks, being lectured by a middle-aged man in a sweater vest.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-29T17:43+05:30"
     },
     {
       "canonical_en": "The CEO calls a 'Better Luck Next Time' reward on a payment app a temporary market consolidation phase to build resilience.",

@@ -8096,6 +8096,32 @@
       "tag": "vid-20261230-015900-en-funding",
       "status": "queued",
       "created": "2026-12-30T05:06+05:30"
+    },
+    {
+      "id": "20261230-051305-hi-jobless-ceo",
+      "title": "Chacha Ka Audit",
+      "topic": "Jobless CEO",
+      "canonical_en": "The CEO calls his uncle's criticism at a wedding an unsolicited performance audit from a legacy competitor.",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook_line": "main social gathering me nahi jata; main high level industry mixer me aggressive stakeholders ke saath navigate karta hoon",
+      "duration": 33.6,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FF9D2E",
+        "locations": [
+          "boardroom",
+          "cafe"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.7,
+      "tag": "vid-20261230-051305-hi-jobless-ceo",
+      "status": "queued",
+      "created": "2026-12-30T07:49+05:30"
     }
   ],
   "missed_slots": [
