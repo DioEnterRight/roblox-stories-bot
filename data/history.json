@@ -4751,7 +4751,8 @@
       "ig_media_id": "17918433084589363",
       "ig_link": "https://www.instagram.com/reel/DhBahSquw61/",
       "ig_state": "posted",
-      "published_at": "2026-12-17T01:32+05:30"
+      "published_at": "2026-12-17T01:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261216-204834-en-productivity-hacks",
@@ -4782,7 +4783,8 @@
       "ig_media_id": "17880171651585120",
       "ig_link": "https://www.instagram.com/reel/DhBvG8BhIVR/",
       "ig_state": "posted",
-      "published_at": "2026-12-17T04:32+05:30"
+      "published_at": "2026-12-17T04:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261216-224021-en-pizza-revenue",
@@ -8287,8 +8289,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261230-205405-en-fake-deal",
-      "status": "queued",
-      "created": "2026-12-30T22:48+05:30"
+      "status": "published",
+      "created": "2026-12-30T22:48+05:30",
+      "slot": "2026-12-31 04:30",
+      "ig_media_id": "17937370044162601",
+      "ig_link": "https://www.instagram.com/reel/DhlzRiBgHKd/",
+      "ig_state": "posted",
+      "published_at": "2026-12-31T04:41+05:30"
     },
     {
       "id": "20261230-225019-en-net-worth-growth",
