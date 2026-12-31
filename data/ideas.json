@@ -2367,6 +2367,15 @@
       "language": "hi",
       "video_id": "20261231-044502-hi-pitching-to-a-pillow",
       "created": "2026-12-31T07:13+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a bank exam admit card a legacy certification bottleneck he has chosen to bypass",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I don't participate in standardized testing because my vision doesn't fit into an OMR sheet.",
+      "twist": "His relative is holding his failed bank entrance exam admit card and looking disappointed.",
+      "language": "hi",
+      "video_id": "20261231-075844-hi-bank-po-exam",
+      "created": "2026-12-31T10:18+05:30"
     }
   ],
   "backlog": [
@@ -2522,23 +2531,6 @@
       },
       "language": "en",
       "added": "2026-12-31T04:39+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls a bank exam admit card a legacy certification bottleneck he has chosen to bypass",
-      "category": "relatives asking why he never cleared the competitive exam",
-      "hook": "I don't participate in standardized testing because my vision doesn't fit into an OMR sheet.",
-      "setup": "Claims he is disrupting the traditional recruitment funnel by rejecting outdated institutional validation metrics.",
-      "twist": "His relative is holding his failed bank entrance exam admit card and looking disappointed.",
-      "visual_gag": "An uncle in the background shaking his head while the CEO holds a 'Bank PO Admit Card' used as a coaster.",
-      "scores": {
-        "funny": 8,
-        "relatable": 9,
-        "originality": 8,
-        "visual": 7,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2026-12-31T07:13+05:30"
     },
     {
       "canonical_en": "the CEO calls a 500 rupee debt to a friend a strategic short-term bridge loan for operational liquidity",
