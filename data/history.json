@@ -4815,7 +4815,8 @@
       "ig_media_id": "18666246940018576",
       "ig_link": "https://www.instagram.com/reel/DhCDvbChz2Z/",
       "ig_state": "posted",
-      "published_at": "2026-12-17T07:32+05:30"
+      "published_at": "2026-12-17T07:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261217-015938-en-funding",
@@ -4846,7 +4847,8 @@
       "ig_media_id": "18135075145695419",
       "ig_link": "https://www.instagram.com/reel/DhCYT71h8YS/",
       "ig_state": "posted",
-      "published_at": "2026-12-17T10:32+05:30"
+      "published_at": "2026-12-17T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261217-050405-hi-hiding-bank-balance-from-rel",
@@ -8351,8 +8353,13 @@
       "critic_score": 6.0,
       "studio_score": 6.0,
       "tag": "vid-20261231-015853-en-product-launch",
-      "status": "queued",
-      "created": "2026-12-31T04:39+05:30"
+      "status": "published",
+      "created": "2026-12-31T04:39+05:30",
+      "slot": "2026-12-31 10:30",
+      "ig_media_id": "17960487498312547",
+      "ig_link": "https://www.instagram.com/reel/DhmbaiSB2jr/",
+      "ig_state": "posted",
+      "published_at": "2026-12-31T10:32+05:30"
     },
     {
       "id": "20261231-044502-hi-pitching-to-a-pillow",
