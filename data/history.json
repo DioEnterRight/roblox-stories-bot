@@ -8549,6 +8549,32 @@
       "tag": "vid-20261231-220708-en-series-a-funding",
       "status": "queued",
       "created": "2027-01-01T00:04+05:30"
+    },
+    {
+      "id": "20270101-000556-en-productivity-hacks",
+      "title": "My Secret Triple-Screen Setup 🖥️",
+      "topic": "productivity hacks",
+      "canonical_en": "Triple‑screen workflow that’s actually three phone apps",
+      "language": "en",
+      "format": "ceo",
+      "category": "productivity hacks",
+      "hook_line": "High performers don't switch tabs, so I engineered a custom triple-screen setup.",
+      "duration": 27.84,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "cafe"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20270101-000556-en-productivity-hacks",
+      "status": "queued",
+      "created": "2027-01-01T02:01+05:30"
     }
   ],
   "missed_slots": [

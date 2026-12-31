@@ -2412,6 +2412,15 @@
       "language": "en",
       "video_id": "20261231-220708-en-series-a-funding",
       "created": "2027-01-01T00:04+05:30"
+    },
+    {
+      "canonical_en": "Triple‑screen workflow that’s actually three phone apps",
+      "category": "productivity hacks",
+      "hook": "I use a triple‑screen workflow that lets me execute three tasks simultaneously.",
+      "twist": "the three screens are my phone’s calendar, alarm, and meme feed",
+      "language": "en",
+      "video_id": "20270101-000556-en-productivity-hacks",
+      "created": "2027-01-01T02:01+05:30"
     }
   ],
   "backlog": [
@@ -2516,23 +2525,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Triple‑screen workflow that’s actually three phone apps",
-      "category": "productivity hacks",
-      "hook": "I use a triple‑screen workflow that lets me execute three tasks simultaneously.",
-      "setup": "triple‑screen setup for multitasking",
-      "twist": "the three screens are my phone’s calendar, alarm, and meme feed",
-      "visual_gag": "phone mounted on a tripod displaying three apps side by side",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2026-12-31T04:39+05:30"
     }
   ]
 }
