@@ -8575,6 +8575,32 @@
       "tag": "vid-20270101-000556-en-productivity-hacks",
       "status": "queued",
       "created": "2027-01-01T02:01+05:30"
+    },
+    {
+      "id": "20270101-020334-en-hiring-a-stray-cat",
+      "title": "How to hire the best talent 🐈",
+      "topic": "hiring a stray cat",
+      "canonical_en": "the CEO calls trying to lure a stray cat with treats 'headhunting top-tier talent for an agile role'",
+      "language": "en",
+      "format": "ceo",
+      "category": "team and hiring",
+      "hook_line": "Attracting top-tier talent requires a magnetic company culture.",
+      "duration": 32.41,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.0,
+      "tag": "vid-20270101-020334-en-hiring-a-stray-cat",
+      "status": "queued",
+      "created": "2027-01-01T04:15+05:30"
     }
   ],
   "missed_slots": [
