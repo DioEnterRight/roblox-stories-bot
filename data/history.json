@@ -8348,6 +8348,33 @@
       "tag": "vid-20261231-015853-en-product-launch",
       "status": "queued",
       "created": "2026-12-31T04:39+05:30"
+    },
+    {
+      "id": "20261231-044502-hi-pitching-to-a-pillow",
+      "title": "Mera Board of Directors 😴",
+      "topic": "Pitching to a pillow",
+      "canonical_en": "the CEO calls a pillow with a face drawn on it his Chief People Officer during a pitch rehearsal",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "pre-seed pitching mein 10% product and 90% energy hoti hai",
+      "duration": 33.77,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#5CE1FF",
+        "locations": [
+          "boardroom",
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261231-044502-hi-pitching-to-a-pillow",
+      "status": "queued",
+      "created": "2026-12-31T07:13+05:30"
     }
   ],
   "missed_slots": [

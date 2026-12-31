@@ -2358,6 +2358,15 @@
       "language": "en",
       "video_id": "20261231-015853-en-product-launch",
       "created": "2026-12-31T04:39+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a pillow with a face drawn on it his Chief People Officer during a pitch rehearsal",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Pre-seed pitching is 10% product and 90% the energy you project into the boardroom.",
+      "twist": "He is shouting his pitch at a pillow and a teddy bear sitting on his bed.",
+      "language": "hi",
+      "video_id": "20261231-044502-hi-pitching-to-a-pillow",
+      "created": "2026-12-31T07:13+05:30"
     }
   ],
   "backlog": [
@@ -2513,6 +2522,57 @@
       },
       "language": "en",
       "added": "2026-12-31T04:39+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a bank exam admit card a legacy certification bottleneck he has chosen to bypass",
+      "category": "relatives asking why he never cleared the competitive exam",
+      "hook": "I don't participate in standardized testing because my vision doesn't fit into an OMR sheet.",
+      "setup": "Claims he is disrupting the traditional recruitment funnel by rejecting outdated institutional validation metrics.",
+      "twist": "His relative is holding his failed bank entrance exam admit card and looking disappointed.",
+      "visual_gag": "An uncle in the background shaking his head while the CEO holds a 'Bank PO Admit Card' used as a coaster.",
+      "scores": {
+        "funny": 8,
+        "relatable": 9,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-31T07:13+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls a 500 rupee debt to a friend a strategic short-term bridge loan for operational liquidity",
+      "category": "salary day and monthly loan instalments",
+      "hook": "Leverage is the secret sauce of every unicorn; you use other people's capital to build your dream.",
+      "setup": "Claims he is managing a sophisticated revolving credit facility with a private angel lender to bridge the gap.",
+      "twist": "He is checking his pockets for change to pay back the 500 rupees he borrowed from his friend for momos.",
+      "visual_gag": "A crumpled piece of paper that says 'Rahul 500/-' stuck to his mirror with a magnet.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 8,
+        "visual": 7,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2026-12-31T07:13+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls waiting for a 90% discount on a single t-shirt a lean procurement cycle",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "Timing the market is more profitable than working the market.",
+      "setup": "Claims he is executing a massive capital deployment during a period of extreme asset undervaluation.",
+      "twist": "He is staring at a '90% OFF' countdown timer on an app to buy one basic white t-shirt.",
+      "visual_gag": "The CEO’s finger hovering tremblingly over a 'Buy Now' button as a clock hits 12:00.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2026-12-31T07:13+05:30"
     }
   ]
 }
