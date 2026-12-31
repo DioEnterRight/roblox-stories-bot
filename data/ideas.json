@@ -2403,6 +2403,15 @@
       "language": "en",
       "video_id": "20261231-191201-en-morning-routine",
       "created": "2026-12-31T22:05+05:30"
+    },
+    {
+      "canonical_en": "Series A round that’s actually a coffee shop gift card",
+      "category": "investors and funding",
+      "hook": "We just closed a Series A round that will fund our global expansion.",
+      "twist": "the round is a $20 coffee‑shop gift card",
+      "language": "en",
+      "video_id": "20261231-220708-en-series-a-funding",
+      "created": "2027-01-01T00:04+05:30"
     }
   ],
   "backlog": [
@@ -2507,23 +2516,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "Series A round that’s actually a coffee shop gift card",
-      "category": "investors and funding",
-      "hook": "We just closed a Series A round that will fund our global expansion.",
-      "setup": "Series A funding for global expansion",
-      "twist": "the round is a $20 coffee‑shop gift card",
-      "visual_gag": "gift card with \"Series A\" stamped on it",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2026-12-31T04:39+05:30"
     },
     {
       "canonical_en": "Triple‑screen workflow that’s actually three phone apps",

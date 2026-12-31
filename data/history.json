@@ -8516,6 +8516,33 @@
       "tag": "vid-20261231-191201-en-morning-routine",
       "status": "queued",
       "created": "2026-12-31T22:05+05:30"
+    },
+    {
+      "id": "20261231-220708-en-series-a-funding",
+      "title": "Series A round… in a coffee shop ☕",
+      "topic": "Series A funding",
+      "canonical_en": "Series A round that’s actually a coffee shop gift card",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I closed a Series A round that will fund our global expansion.",
+      "duration": 27.82,
+      "look": {
+        "main": "cafe",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261231-220708-en-series-a-funding",
+      "status": "queued",
+      "created": "2027-01-01T00:04+05:30"
     }
   ],
   "missed_slots": [
