@@ -8451,8 +8451,13 @@
       "critic_score": 7.0,
       "studio_score": 5.9,
       "tag": "vid-20261231-115913-hi-financial-humor",
-      "status": "queued",
-      "created": "2026-12-31T15:22+05:30"
+      "status": "published",
+      "created": "2026-12-31T15:22+05:30",
+      "slot": "2026-12-31 19:30",
+      "ig_media_id": "18104745719560424",
+      "ig_link": "https://www.instagram.com/reel/DhnZSruBHP1/",
+      "ig_state": "posted",
+      "published_at": "2026-12-31T19:33+05:30"
     },
     {
       "id": "20261231-155857-hi-lean-procurement",
