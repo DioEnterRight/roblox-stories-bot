@@ -8420,6 +8420,33 @@
       "tag": "vid-20261231-075844-hi-bank-po-exam",
       "status": "queued",
       "created": "2026-12-31T10:18+05:30"
+    },
+    {
+      "id": "20261231-115913-hi-financial-humor",
+      "title": "Bridge Loan ka CEO 🤝",
+      "topic": "financial humor",
+      "canonical_en": "the CEO calls a 500 rupee debt to a friend a strategic short-term bridge loan for operational liquidity",
+      "language": "hi",
+      "format": "ceo",
+      "category": "salary day and monthly loan instalments",
+      "hook_line": "leverage hai unicorn ka sauce, aap dusron ki poonji se sapna banate",
+      "duration": 35.35,
+      "look": {
+        "main": "cafe",
+        "main_mood": "rain",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "boardroom",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.9,
+      "tag": "vid-20261231-115913-hi-financial-humor",
+      "status": "queued",
+      "created": "2026-12-31T15:22+05:30"
     }
   ],
   "missed_slots": [

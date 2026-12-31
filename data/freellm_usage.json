@@ -14,14 +14,14 @@
     }
   },
   "2026-12": {
-    "calls": 1796,
-    "prompt_tokens": 4046743,
-    "completion_tokens": 2430354,
+    "calls": 1801,
+    "prompt_tokens": 4059810,
+    "completion_tokens": 2440277,
     "by_model": {
-      "groq/openai/gpt-oss-120b": 511,
+      "groq/openai/gpt-oss-120b": 513,
       "ovh/Meta-Llama-3_3-70B-Instruct": 40,
       "ovh/gpt-oss-120b": 73,
-      "google/gemini-2.5-flash-lite": 266,
+      "google/gemini-2.5-flash-lite": 268,
       "google/gemini-3-flash-preview": 539,
       "google/gemini-3.6-flash": 5,
       "google/gemini-3.1-flash-lite": 7,
@@ -52,7 +52,8 @@
       "fusion(qwen/qwen3.8-27b+gemini-robotics-er-2-preview -> google/gemini-3.5-flash-lite)": 1,
       "fusion(openai/gpt-oss-120b+Qwen3.6-27B+gemini-robotics-er-2-preview -> google/gemini-3.1-flash-lite)": 1,
       "fusion(gemini-flash-lite-latest+openai/gpt-oss-120b+gemini-3.5-flash-lite)": 1,
-      "fusion(gemini-3.1-flash-lite+openai/gpt-oss-120b+nvidia/nemotron-3-ultra-550b-a55b+Qwen3.6-27B -> nvidia/poolside/laguna-xs-2.1)": 1
+      "fusion(gemini-3.1-flash-lite+openai/gpt-oss-120b+nvidia/nemotron-3-ultra-550b-a55b+Qwen3.6-27B -> nvidia/poolside/laguna-xs-2.1)": 1,
+      "google/gemini-3.7-flash": 1
     }
   }
 }
