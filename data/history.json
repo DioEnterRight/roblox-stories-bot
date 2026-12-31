@@ -8320,8 +8320,13 @@
       "critic_score": 4.0,
       "studio_score": 4.5,
       "tag": "vid-20261230-225019-en-net-worth-growth",
-      "status": "queued",
-      "created": "2026-12-31T00:38+05:30"
+      "status": "published",
+      "created": "2026-12-31T00:38+05:30",
+      "slot": "2026-12-31 07:30",
+      "ig_media_id": "17986964403129400",
+      "ig_link": "https://www.instagram.com/reel/DhmGwpeBdD0/",
+      "ig_state": "posted",
+      "published_at": "2026-12-31T07:31+05:30"
     },
     {
       "id": "20261231-015853-en-product-launch",
