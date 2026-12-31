@@ -4945,7 +4945,8 @@
       "ig_media_id": "18432578632158631",
       "ig_link": "https://www.instagram.com/reel/DhDXdkgp6pc/",
       "ig_state": "posted",
-      "published_at": "2026-12-17T19:44+05:30"
+      "published_at": "2026-12-17T19:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261217-145927-hi-liquidity-and-savings",
@@ -8482,8 +8483,13 @@
       "critic_score": 6.0,
       "studio_score": 4.5,
       "tag": "vid-20261231-155857-hi-lean-procurement",
-      "status": "queued",
-      "created": "2026-12-31T19:10+05:30"
+      "status": "published",
+      "created": "2026-12-31T19:10+05:30",
+      "slot": "2026-12-31 22:30",
+      "ig_media_id": "17949353772390395",
+      "ig_link": "https://www.instagram.com/reel/Dhntz3rqsTk/",
+      "ig_state": "posted",
+      "published_at": "2026-12-31T22:32+05:30"
     },
     {
       "id": "20261231-191201-en-morning-routine",
