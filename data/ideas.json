@@ -2385,6 +2385,15 @@
       "language": "hi",
       "video_id": "20261231-115913-hi-financial-humor",
       "created": "2026-12-31T15:22+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls waiting for a 90% discount on a single t-shirt a lean procurement cycle",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook": "Timing the market is more profitable than working the market.",
+      "twist": "He is staring at a '90% OFF' countdown timer on an app to buy one basic white t-shirt.",
+      "language": "hi",
+      "video_id": "20261231-155857-hi-lean-procurement",
+      "created": "2026-12-31T19:10+05:30"
     }
   ],
   "backlog": [
@@ -2540,23 +2549,6 @@
       },
       "language": "en",
       "added": "2026-12-31T04:39+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls waiting for a 90% discount on a single t-shirt a lean procurement cycle",
-      "category": "the festive season bonus and big online sale shopping",
-      "hook": "Timing the market is more profitable than working the market.",
-      "setup": "Claims he is executing a massive capital deployment during a period of extreme asset undervaluation.",
-      "twist": "He is staring at a '90% OFF' countdown timer on an app to buy one basic white t-shirt.",
-      "visual_gag": "The CEO’s finger hovering tremblingly over a 'Buy Now' button as a clock hits 12:00.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2026-12-31T07:13+05:30"
     }
   ]
 }

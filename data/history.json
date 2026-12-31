@@ -8453,6 +8453,32 @@
       "tag": "vid-20261231-115913-hi-financial-humor",
       "status": "queued",
       "created": "2026-12-31T15:22+05:30"
+    },
+    {
+      "id": "20261231-155857-hi-lean-procurement",
+      "title": "Lean Procurement ka 90% T-Shirt Hack 😎",
+      "topic": "Lean Procurement",
+      "canonical_en": "the CEO calls waiting for a 90% discount on a single t-shirt a lean procurement cycle",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the festive season bonus and big online sale shopping",
+      "hook_line": "market ko time karna, kaam karne se jyada profitable hai",
+      "duration": 31.34,
+      "look": {
+        "main": "apartment",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 4.5,
+      "tag": "vid-20261231-155857-hi-lean-procurement",
+      "status": "queued",
+      "created": "2026-12-31T19:10+05:30"
     }
   ],
   "missed_slots": [
