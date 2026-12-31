@@ -8484,6 +8484,32 @@
       "tag": "vid-20261231-155857-hi-lean-procurement",
       "status": "queued",
       "created": "2026-12-31T19:10+05:30"
+    },
+    {
+      "id": "20261231-191201-en-morning-routine",
+      "title": "Power Meditation or Alarm Snooze? 🧘‍♂️",
+      "topic": "morning routine",
+      "canonical_en": "Morning meditation that actually is just snoozing multiple alarms",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I start each day at four thirty a.m. with a power meditation that syncs my brain to market volatility.",
+      "duration": 32.62,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "street"
+        ]
+      },
+      "critic_score": 5.0,
+      "studio_score": 5.0,
+      "tag": "vid-20261231-191201-en-morning-routine",
+      "status": "queued",
+      "created": "2026-12-31T22:05+05:30"
     }
   ],
   "missed_slots": [
