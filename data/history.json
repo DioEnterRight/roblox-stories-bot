@@ -8711,6 +8711,32 @@
       "tag": "vid-20270101-123645-hi-the-jobless-ceo",
       "status": "queued",
       "created": "2027-01-01T15:24+05:30"
+    },
+    {
+      "id": "20270101-152639-hi-the-park-bench-headquarters",
+      "title": "CEO of Nature 🌳",
+      "topic": "The Park Bench Headquarters",
+      "canonical_en": "the CEO calls sitting on a public park bench an executive retreat to a biophilic co-working environment",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "modern leadership ke liye biophilic environment bahut zaroori hai taaki vision saaf rahe",
+      "duration": 32.68,
+      "look": {
+        "main": "nook",
+        "main_mood": "rain",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20270101-152639-hi-the-park-bench-headquarters",
+      "status": "queued",
+      "created": "2027-01-01T18:16+05:30"
     }
   ],
   "missed_slots": [

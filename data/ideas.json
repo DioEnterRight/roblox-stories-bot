@@ -2457,6 +2457,15 @@
       "language": "hi",
       "video_id": "20270101-123645-hi-the-jobless-ceo",
       "created": "2027-01-01T15:24+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls sitting on a public park bench an executive retreat to a biophilic co-working environment",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Modern leadership requires a biophilic environment to maximize cognitive output and vision clarity.",
+      "twist": "He is sitting on a chipped wooden park bench right next to a sign that says 'Do Not Sit on Grass'.",
+      "language": "hi",
+      "video_id": "20270101-152639-hi-the-park-bench-headquarters",
+      "created": "2027-01-01T18:16+05:30"
     }
   ],
   "backlog": [
@@ -2561,23 +2570,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls sitting on a public park bench an executive retreat to a biophilic co-working environment",
-      "category": "practising his startup reality show pitch in his room",
-      "hook": "Modern leadership requires a biophilic environment to maximize cognitive output and vision clarity.",
-      "setup": "He claims his new headquarters is designed for zero-carbon footprints and maximum mental agility.",
-      "twist": "He is sitting on a chipped wooden park bench right next to a sign that says 'Do Not Sit on Grass'.",
-      "visual_gag": "A stray dog sniffing the CEO's briefcase while he types on a calculator.",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2027-01-01T07:23+05:30"
     },
     {
       "canonical_en": "the CEO calls answering a wrong number call an unsolicited inbound lead qualification session",
