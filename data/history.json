@@ -8678,8 +8678,13 @@
       "critic_score": 7.0,
       "studio_score": 6.0,
       "tag": "vid-20270101-085839-hi-neighbor-s-wi-fi-as-a-strate",
-      "status": "queued",
-      "created": "2027-01-01T12:34+05:30"
+      "status": "published",
+      "created": "2027-01-01T12:34+05:30",
+      "slot": "2027-01-01 16:30",
+      "ig_media_id": "17986978116138721",
+      "ig_link": "https://www.instagram.com/reel/DhppZFaOtL0/",
+      "ig_state": "posted",
+      "published_at": "2027-01-01T16:32+05:30"
     },
     {
       "id": "20270101-123645-hi-the-jobless-ceo",
