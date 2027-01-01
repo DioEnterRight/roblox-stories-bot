@@ -5073,7 +5073,8 @@
       "ig_media_id": "18115644122241259",
       "ig_link": "https://www.instagram.com/reel/DhEqDzYhimw/",
       "ig_state": "posted",
-      "published_at": "2026-12-18T07:45+05:30"
+      "published_at": "2026-12-18T07:45+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261218-024325-en-ai-startup-trend",
@@ -5104,7 +5105,8 @@
       "ig_media_id": "18039433415854578",
       "ig_link": "https://www.instagram.com/reel/DhE9GnphNOk/",
       "ig_state": "posted",
-      "published_at": "2026-12-18T10:32+05:30"
+      "published_at": "2026-12-18T10:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261218-051323-hi-strategic-failure",
@@ -8611,8 +8613,13 @@
       "critic_score": 6.0,
       "studio_score": 4.0,
       "tag": "vid-20270101-020334-en-hiring-a-stray-cat",
-      "status": "queued",
-      "created": "2027-01-01T04:15+05:30"
+      "status": "published",
+      "created": "2027-01-01T04:15+05:30",
+      "slot": "2027-01-01 10:30",
+      "ig_media_id": "17918438451594643",
+      "ig_link": "https://www.instagram.com/reel/DhpAORhzgQj/",
+      "ig_state": "posted",
+      "published_at": "2027-01-01T10:32+05:30"
     },
     {
       "id": "20270101-050450-hi-ceo-calls-taking-out-trash-a",
