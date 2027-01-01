@@ -2493,6 +2493,15 @@
       "language": "en",
       "video_id": "20270101-231330-en-morning-routine",
       "created": "2027-01-02T01:45+05:30"
+    },
+    {
+      "canonical_en": "He hosts a global stakeholder stand‑up that’s really just him echoing in an empty room.",
+      "category": "meetings",
+      "hook": "My daily stand‑up has twelve global stakeholders on the call.",
+      "twist": "the call is only his own video tile",
+      "language": "en",
+      "video_id": "20270102-014756-en-standup-meetings",
+      "created": "2027-01-02T03:33+05:30"
     }
   ],
   "backlog": [
@@ -2631,23 +2640,6 @@
       },
       "language": "hi",
       "added": "2027-01-01T07:23+05:30"
-    },
-    {
-      "canonical_en": "He hosts a global stakeholder stand‑up that’s really just him echoing in an empty room.",
-      "category": "meetings",
-      "hook": "My daily stand‑up has twelve global stakeholders on the call.",
-      "setup": "claims twelve global stakeholders on a call",
-      "twist": "the call is only his own video tile",
-      "visual_gag": "laptop screen with only his face in the grid",
-      "scores": {
-        "funny": 7,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2027-01-01T20:46+05:30"
     },
     {
       "canonical_en": "He pays his team with chocolate coins he dubs gold‑standard tokens.",

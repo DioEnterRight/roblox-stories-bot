@@ -8834,6 +8834,33 @@
       "tag": "vid-20270101-231330-en-morning-routine",
       "status": "queued",
       "created": "2027-01-02T01:45+05:30"
+    },
+    {
+      "id": "20270102-014756-en-standup-meetings",
+      "title": "Global Stakeholder Stand‑up…Or Not 🤔",
+      "topic": "Stand‑up Meetings",
+      "canonical_en": "He hosts a global stakeholder stand‑up that’s really just him echoing in an empty room.",
+      "language": "en",
+      "format": "ceo",
+      "category": "meetings",
+      "hook_line": "My daily standup has twelve global stakeholders on the call.",
+      "duration": 25.11,
+      "look": {
+        "main": "nook",
+        "main_mood": "night",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "nook",
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20270102-014756-en-standup-meetings",
+      "status": "queued",
+      "created": "2027-01-02T03:33+05:30"
     }
   ],
   "missed_slots": [
