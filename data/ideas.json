@@ -2484,6 +2484,15 @@
       "language": "en",
       "video_id": "20270101-204812-en-series-b-vending-machine",
       "created": "2027-01-01T23:11+05:30"
+    },
+    {
+      "canonical_en": "He calls snoozing his alarm a power meditation that aligns market vectors.",
+      "category": "morning routine",
+      "hook": "I start every sunrise with a power meditation that aligns my market vectors.",
+      "twist": "he's just snoozing his alarm",
+      "language": "en",
+      "video_id": "20270101-231330-en-morning-routine",
+      "created": "2027-01-02T01:45+05:30"
     }
   ],
   "backlog": [
@@ -2622,23 +2631,6 @@
       },
       "language": "hi",
       "added": "2027-01-01T07:23+05:30"
-    },
-    {
-      "canonical_en": "He calls snoozing his alarm a power meditation that aligns market vectors.",
-      "category": "morning routine",
-      "hook": "I start every sunrise with a power meditation that aligns my market vectors.",
-      "setup": "claims he does a power meditation aligning market vectors",
-      "twist": "he's just snoozing his alarm",
-      "visual_gag": "phone screen showing six missed alarms",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2027-01-01T20:46+05:30"
     },
     {
       "canonical_en": "He hosts a global stakeholder stand‑up that’s really just him echoing in an empty room.",

@@ -8807,6 +8807,33 @@
       "tag": "vid-20270101-204812-en-series-b-vending-machine",
       "status": "queued",
       "created": "2027-01-01T23:11+05:30"
+    },
+    {
+      "id": "20270101-231330-en-morning-routine",
+      "title": "Coding the future from the kitchen 📈",
+      "topic": "morning routine",
+      "canonical_en": "He calls snoozing his alarm a power meditation that aligns market vectors.",
+      "language": "en",
+      "format": "ceo",
+      "category": "morning routine",
+      "hook_line": "I wake up at five a.m. to code the future of my empire.",
+      "duration": 25.3,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "rain",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "apartment",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.0,
+      "tag": "vid-20270101-231330-en-morning-routine",
+      "status": "queued",
+      "created": "2027-01-02T01:45+05:30"
     }
   ],
   "missed_slots": [
