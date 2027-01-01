@@ -10,22 +10,22 @@
   "dependencies": {
     "@react-three/drei": "10.7.9",
     "@react-three/fiber": "9.8.2",
-    "@react-three/postprocessing": "3.2.2",
-    "@remotion/bundler": "4.0.547",
-    "@remotion/cli": "4.0.547",
-    "@remotion/fonts": "4.0.547",
-    "@remotion/renderer": "4.0.547",
-    "@remotion/three": "4.0.547",
+    "@react-three/postprocessing": "3.2.3",
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/fonts": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "@remotion/three": "4.0.552",
     "postprocessing": "6.39.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.547",
-    "three": "0.187.0"
+    "remotion": "4.0.552",
+    "three": "0.188.0"
   },
   "devDependencies": {
-    "@types/react": "19.3.3",
-    "@types/three": "0.187.0",
-    "@types/web": "0.0.367",
+    "@types/react": "19.3.4",
+    "@types/three": "0.188.0",
+    "@types/web": "0.0.369",
     "typescript": "5.9.3"
   },
   "overrides": {
