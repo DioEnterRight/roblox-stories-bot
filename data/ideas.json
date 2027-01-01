@@ -2430,6 +2430,15 @@
       "language": "en",
       "video_id": "20270101-020334-en-hiring-a-stray-cat",
       "created": "2027-01-01T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls taking out the household trash a high-priority waste management and circular economy initiative",
+      "category": "mummy calling to ask what he actually does",
+      "hook": "Sustainability isn't a buzzword; it's a core operational pillar of my daily roadmap.",
+      "twist": "His mother is handing him a dripping black trash bag and telling him to hurry up before the truck leaves.",
+      "language": "hi",
+      "video_id": "20270101-050450-hi-ceo-calls-taking-out-trash-a",
+      "created": "2027-01-01T07:23+05:30"
     }
   ],
   "backlog": [
@@ -2534,6 +2543,91 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls using the neighbor's unsecured Wi-Fi a strategic cross-border resource sharing agreement",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Scaling doesn't require heavy infrastructure; it requires strategic alliances.",
+      "setup": "He explains how his firm leverages existing local networks to maintain a zero-overhead data pipeline.",
+      "twist": "He is leaning awkwardly against his neighbor's apartment wall to catch a single bar of free Wi-Fi.",
+      "visual_gag": "The CEO sitting on the floor of the hallway next to a neighbor's doorbell, holding a laptop.",
+      "scores": {
+        "funny": 8,
+        "relatable": 8,
+        "originality": 9,
+        "visual": 9,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2027-01-01T07:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls the society guard stopping his rusty bicycle a regulatory bottleneck in his fleet management",
+      "category": "the housing society WhatsApp group",
+      "hook": "Operating a logistics fleet in a tier-one urban corridor involves navigating complex regulatory hurdles.",
+      "setup": "He describes a standoff with a local enforcement agency regarding his enterprise's mobility assets.",
+      "twist": "The society security guard is refusing to let him park his old, bell-less bicycle in the car section.",
+      "visual_gag": "A frustrated security guard pointing at a 'No Parking' sign while the CEO stands proudly with a rusty cycle.",
+      "scores": {
+        "funny": 7,
+        "relatable": 8,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2027-01-01T07:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls sitting on a public park bench an executive retreat to a biophilic co-working environment",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "Modern leadership requires a biophilic environment to maximize cognitive output and vision clarity.",
+      "setup": "He claims his new headquarters is designed for zero-carbon footprints and maximum mental agility.",
+      "twist": "He is sitting on a chipped wooden park bench right next to a sign that says 'Do Not Sit on Grass'.",
+      "visual_gag": "A stray dog sniffing the CEO's briefcase while he types on a calculator.",
+      "scores": {
+        "funny": 7,
+        "relatable": 7,
+        "originality": 7,
+        "visual": 8,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2027-01-01T07:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls answering a wrong number call an unsolicited inbound lead qualification session",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "I treat every inbound query with the same level of high-stakes executive focus.",
+      "setup": "He claims to be vetting a potential strategic partner for a cross-vertical integration.",
+      "twist": "He is explaining his vision to a confused stranger who called a wrong number looking for a plumber.",
+      "visual_gag": "The phone screen shows 'Unknown Number' while he speaks into it with extreme gravity.",
+      "scores": {
+        "funny": 7,
+        "relatable": 6,
+        "originality": 8,
+        "visual": 6,
+        "twist": 8
+      },
+      "language": "hi",
+      "added": "2027-01-01T07:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls standing near the mall exit watching shoppers a deep-dive consumer sentiment and exit-intent analysis",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "I don't trust paid market reports; I prefer real-time, raw consumer sentiment data.",
+      "setup": "He talks about monitoring high-intent purchasing behavior to refine his product-market fit.",
+      "twist": "He is just standing outside a mall exit, staring intensely at people's shopping bags until they feel awkward.",
+      "visual_gag": "The CEO holding a clipboard, staring at a teenager carrying a bag of chips.",
+      "scores": {
+        "funny": 6,
+        "relatable": 7,
+        "originality": 8,
+        "visual": 7,
+        "twist": 7
+      },
+      "language": "hi",
+      "added": "2027-01-01T07:23+05:30"
     }
   ]
 }

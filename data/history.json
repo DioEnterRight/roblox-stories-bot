@@ -8607,6 +8607,33 @@
       "tag": "vid-20270101-020334-en-hiring-a-stray-cat",
       "status": "queued",
       "created": "2027-01-01T04:15+05:30"
+    },
+    {
+      "id": "20270101-050450-hi-ceo-calls-taking-out-trash-a",
+      "title": "Sustainability Ka CEO ♻️",
+      "topic": "CEO calls taking out trash a waste management initiative",
+      "canonical_en": "the CEO calls taking out the household trash a high-priority waste management and circular economy initiative",
+      "language": "hi",
+      "format": "ceo",
+      "category": "mummy calling to ask what he actually does",
+      "hook_line": "sustainability sirf ek shabd nahi hai; ye mere daily roadmap ka ek core pillar hai.",
+      "duration": 32.41,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 4.4,
+      "tag": "vid-20270101-050450-hi-ceo-calls-taking-out-trash-a",
+      "status": "queued",
+      "created": "2027-01-01T07:23+05:30"
     }
   ],
   "missed_slots": [
