@@ -55,5 +55,14 @@
       "fusion(gemini-3.1-flash-lite+openai/gpt-oss-120b+nvidia/nemotron-3-ultra-550b-a55b+Qwen3.6-27B -> nvidia/poolside/laguna-xs-2.1)": 1,
       "google/gemini-3.7-flash": 1
     }
+  },
+  "2027-01": {
+    "calls": 2,
+    "prompt_tokens": 4566,
+    "completion_tokens": 4169,
+    "by_model": {
+      "groq/openai/gpt-oss-120b": 1,
+      "google/gemini-3-flash-preview": 1
+    }
   }
 }
