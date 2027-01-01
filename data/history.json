@@ -8680,6 +8680,32 @@
       "tag": "vid-20270101-085839-hi-neighbor-s-wi-fi-as-a-strate",
       "status": "queued",
       "created": "2027-01-01T12:34+05:30"
+    },
+    {
+      "id": "20270101-123645-hi-the-jobless-ceo",
+      "title": "Fleet Bottleneck ki Kahani 🚲",
+      "topic": "the jobless CEO",
+      "canonical_en": "the CEO calls the society guard stopping his rusty bicycle a regulatory bottleneck in his fleet management",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "ek tier-one shahar coridor me logistics fleet chalana aasan nahi hai",
+      "duration": 29.95,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 5.3,
+      "tag": "vid-20270101-123645-hi-the-jobless-ceo",
+      "status": "queued",
+      "created": "2027-01-01T15:24+05:30"
     }
   ],
   "missed_slots": [

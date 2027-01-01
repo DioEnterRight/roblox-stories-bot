@@ -2448,6 +2448,15 @@
       "language": "hi",
       "video_id": "20270101-085839-hi-neighbor-s-wi-fi-as-a-strate",
       "created": "2027-01-01T12:34+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls the society guard stopping his rusty bicycle a regulatory bottleneck in his fleet management",
+      "category": "the housing society WhatsApp group",
+      "hook": "Operating a logistics fleet in a tier-one urban corridor involves navigating complex regulatory hurdles.",
+      "twist": "The society security guard is refusing to let him park his old, bell-less bicycle in the car section.",
+      "language": "hi",
+      "video_id": "20270101-123645-hi-the-jobless-ceo",
+      "created": "2027-01-01T15:24+05:30"
     }
   ],
   "backlog": [
@@ -2552,23 +2561,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls the society guard stopping his rusty bicycle a regulatory bottleneck in his fleet management",
-      "category": "the housing society WhatsApp group",
-      "hook": "Operating a logistics fleet in a tier-one urban corridor involves navigating complex regulatory hurdles.",
-      "setup": "He describes a standoff with a local enforcement agency regarding his enterprise's mobility assets.",
-      "twist": "The society security guard is refusing to let him park his old, bell-less bicycle in the car section.",
-      "visual_gag": "A frustrated security guard pointing at a 'No Parking' sign while the CEO stands proudly with a rusty cycle.",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 7,
-        "visual": 8,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2027-01-01T07:23+05:30"
     },
     {
       "canonical_en": "the CEO calls sitting on a public park bench an executive retreat to a biophilic co-working environment",
