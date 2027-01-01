@@ -2439,6 +2439,15 @@
       "language": "hi",
       "video_id": "20270101-050450-hi-ceo-calls-taking-out-trash-a",
       "created": "2027-01-01T07:23+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls using the neighbor's unsecured Wi-Fi a strategic cross-border resource sharing agreement",
+      "category": "jugaad fixes he calls innovation",
+      "hook": "Scaling doesn't require heavy infrastructure; it requires strategic alliances.",
+      "twist": "He is leaning awkwardly against his neighbor's apartment wall to catch a single bar of free Wi-Fi.",
+      "language": "hi",
+      "video_id": "20270101-085839-hi-neighbor-s-wi-fi-as-a-strate",
+      "created": "2027-01-01T12:34+05:30"
     }
   ],
   "backlog": [
@@ -2543,23 +2552,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls using the neighbor's unsecured Wi-Fi a strategic cross-border resource sharing agreement",
-      "category": "jugaad fixes he calls innovation",
-      "hook": "Scaling doesn't require heavy infrastructure; it requires strategic alliances.",
-      "setup": "He explains how his firm leverages existing local networks to maintain a zero-overhead data pipeline.",
-      "twist": "He is leaning awkwardly against his neighbor's apartment wall to catch a single bar of free Wi-Fi.",
-      "visual_gag": "The CEO sitting on the floor of the hallway next to a neighbor's doorbell, holding a laptop.",
-      "scores": {
-        "funny": 8,
-        "relatable": 8,
-        "originality": 9,
-        "visual": 9,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2027-01-01T07:23+05:30"
     },
     {
       "canonical_en": "the CEO calls the society guard stopping his rusty bicycle a regulatory bottleneck in his fleet management",

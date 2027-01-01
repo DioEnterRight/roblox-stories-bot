@@ -8647,6 +8647,33 @@
       "tag": "vid-20270101-050450-hi-ceo-calls-taking-out-trash-a",
       "status": "queued",
       "created": "2027-01-01T07:23+05:30"
+    },
+    {
+      "id": "20270101-085839-hi-neighbor-s-wi-fi-as-a-strate",
+      "title": "Zero Cost Wi-Fi Strategy 📶",
+      "topic": "Neighbor's Wi-Fi as a strategic asset",
+      "canonical_en": "the CEO calls using the neighbor's unsecured Wi-Fi a strategic cross-border resource sharing agreement",
+      "language": "hi",
+      "format": "ceo",
+      "category": "jugaad fixes he calls innovation",
+      "hook_line": "scaling ke liye bhaari infrastructure ki zaroorat nahi hoti sirf strategic alliance chahiye",
+      "duration": 32.0,
+      "look": {
+        "main": "apartment",
+        "main_mood": "night",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "street",
+          "boardroom"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 6.0,
+      "tag": "vid-20270101-085839-hi-neighbor-s-wi-fi-as-a-strate",
+      "status": "queued",
+      "created": "2027-01-01T12:34+05:30"
     }
   ],
   "missed_slots": [
