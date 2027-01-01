@@ -5171,7 +5171,8 @@
       "ig_media_id": "18022943531968301",
       "ig_link": "https://www.instagram.com/reel/DhFmY4YhXga/",
       "ig_state": "posted",
-      "published_at": "2026-12-18T16:33+05:30"
+      "published_at": "2026-12-18T16:33+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261218-111850-hi-phone-payments",
@@ -5203,7 +5204,8 @@
       "ig_media_id": "18385357960212950",
       "ig_link": "https://www.instagram.com/reel/DhF62qaMI9i/",
       "ig_state": "posted",
-      "published_at": "2026-12-18T19:32+05:30"
+      "published_at": "2026-12-18T19:32+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261218-135851-hi-custom-hardware-optimization",
@@ -8709,8 +8711,13 @@
       "critic_score": 7.0,
       "studio_score": 5.3,
       "tag": "vid-20270101-123645-hi-the-jobless-ceo",
-      "status": "queued",
-      "created": "2027-01-01T15:24+05:30"
+      "status": "published",
+      "created": "2027-01-01T15:24+05:30",
+      "slot": "2027-01-01 19:30",
+      "ig_media_id": "18196367332363186",
+      "ig_link": "https://www.instagram.com/reel/Dhp-C3qg9yz/",
+      "ig_state": "posted",
+      "published_at": "2027-01-01T19:32+05:30"
     },
     {
       "id": "20270101-152639-hi-the-park-bench-headquarters",
