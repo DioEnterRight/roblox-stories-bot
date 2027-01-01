@@ -8775,6 +8775,32 @@
       "tag": "vid-20270101-181829-en-vacation-and-leave",
       "status": "queued",
       "created": "2027-01-01T20:46+05:30"
+    },
+    {
+      "id": "20270101-204812-en-series-b-vending-machine",
+      "title": "How I Secured My Series B Funding 🥤",
+      "topic": "Series B Vending Machine",
+      "canonical_en": "He says a vending machine gave him a Series B capital injection.",
+      "language": "en",
+      "format": "ceo",
+      "category": "investors and funding",
+      "hook_line": "I just closed a major Series B funding round in under thirty seconds.",
+      "duration": 27.35,
+      "look": {
+        "main": "cafe",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#7CFF6B",
+        "locations": [
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20270101-204812-en-series-b-vending-machine",
+      "status": "queued",
+      "created": "2027-01-01T23:11+05:30"
     }
   ],
   "missed_slots": [

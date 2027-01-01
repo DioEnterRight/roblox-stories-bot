@@ -2475,6 +2475,15 @@
       "language": "en",
       "video_id": "20270101-181829-en-vacation-and-leave",
       "created": "2027-01-01T20:46+05:30"
+    },
+    {
+      "canonical_en": "He says a vending machine gave him a Series B capital injection.",
+      "category": "investors and funding",
+      "hook": "We just closed a Series B with a strategic partner delivering ten thousand units of capital.",
+      "twist": "the partner is a soda vending machine dispensing a drink",
+      "language": "en",
+      "video_id": "20270101-204812-en-series-b-vending-machine",
+      "created": "2027-01-01T23:11+05:30"
     }
   ],
   "backlog": [
@@ -2613,23 +2622,6 @@
       },
       "language": "hi",
       "added": "2027-01-01T07:23+05:30"
-    },
-    {
-      "canonical_en": "He says a vending machine gave him a Series B capital injection.",
-      "category": "investors and funding",
-      "hook": "We just closed a Series B with a strategic partner delivering ten thousand units of capital.",
-      "setup": "claims a Series B with a strategic partner delivering 10k units",
-      "twist": "the partner is a soda vending machine dispensing a drink",
-      "visual_gag": "soda can labeled \"Series B\" in his hand",
-      "scores": {
-        "funny": 8,
-        "relatable": 6,
-        "originality": 7,
-        "visual": 8,
-        "twist": 8
-      },
-      "language": "en",
-      "added": "2027-01-01T20:46+05:30"
     },
     {
       "canonical_en": "He calls snoozing his alarm a power meditation that aligns market vectors.",
