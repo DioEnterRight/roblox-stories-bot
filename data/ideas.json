@@ -2502,6 +2502,15 @@
       "language": "en",
       "video_id": "20270102-014756-en-standup-meetings",
       "created": "2027-01-02T03:33+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls answering a wrong number call an unsolicited inbound lead qualification session",
+      "category": "relatives calling to ask about his job and salary",
+      "hook": "I treat every inbound query with the same level of high-stakes executive focus.",
+      "twist": "He is explaining his vision to a confused stranger who called a wrong number looking for a plumber.",
+      "language": "hi",
+      "video_id": "20270102-050645-hi-wrong-number-lead",
+      "created": "2027-01-02T09:04+05:30"
     }
   ],
   "backlog": [
@@ -2606,23 +2615,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls answering a wrong number call an unsolicited inbound lead qualification session",
-      "category": "relatives calling to ask about his job and salary",
-      "hook": "I treat every inbound query with the same level of high-stakes executive focus.",
-      "setup": "He claims to be vetting a potential strategic partner for a cross-vertical integration.",
-      "twist": "He is explaining his vision to a confused stranger who called a wrong number looking for a plumber.",
-      "visual_gag": "The phone screen shows 'Unknown Number' while he speaks into it with extreme gravity.",
-      "scores": {
-        "funny": 7,
-        "relatable": 6,
-        "originality": 8,
-        "visual": 6,
-        "twist": 8
-      },
-      "language": "hi",
-      "added": "2027-01-01T07:23+05:30"
     },
     {
       "canonical_en": "the CEO calls standing near the mall exit watching shoppers a deep-dive consumer sentiment and exit-intent analysis",

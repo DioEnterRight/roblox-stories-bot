@@ -8873,6 +8873,32 @@
       "tag": "vid-20270102-014756-en-standup-meetings",
       "status": "queued",
       "created": "2027-01-02T03:33+05:30"
+    },
+    {
+      "id": "20270102-050645-hi-wrong-number-lead",
+      "title": "Wrong Number Lead Qualification 🤯",
+      "topic": "Wrong Number Lead",
+      "canonical_en": "the CEO calls answering a wrong number call an unsolicited inbound lead qualification session",
+      "language": "hi",
+      "format": "ceo",
+      "category": "relatives calling to ask about his job and salary",
+      "hook_line": "jab poori duniya soti hai main apni agli badi deal close karta hoon",
+      "duration": 35.52,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "corporate",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20270102-050645-hi-wrong-number-lead",
+      "status": "queued",
+      "created": "2027-01-02T09:04+05:30"
     }
   ],
   "missed_slots": [
