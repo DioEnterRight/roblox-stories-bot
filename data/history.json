@@ -9035,6 +9035,33 @@
       "tag": "vid-20270102-183312-en-salary-and-payday",
       "status": "queued",
       "created": "2027-01-02T20:39+05:30"
+    },
+    {
+      "id": "20270102-204201-en-linkedin-flex",
+      "title": "CEO's LinkedIn Likes Live on My Fridge 🤯",
+      "topic": "LinkedIn Flex",
+      "canonical_en": "His LinkedIn ‘likes’ are thumb‑up stickers on his fridge, not online reactions.",
+      "language": "en",
+      "format": "ceo",
+      "category": "social media flexing",
+      "hook_line": "My LinkedIn engagement hit ten thousand likes after my latest thoughtleadership post.",
+      "duration": 27.71,
+      "look": {
+        "main": "cafe",
+        "main_mood": "morning",
+        "music_style": "lofi",
+        "accent": "#FFD400",
+        "locations": [
+          "cafe",
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 5.0,
+      "tag": "vid-20270102-204201-en-linkedin-flex",
+      "status": "queued",
+      "created": "2027-01-02T23:12+05:30"
     }
   ],
   "missed_slots": [
