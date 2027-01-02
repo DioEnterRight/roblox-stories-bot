@@ -5464,7 +5464,8 @@
       "ig_media_id": "17984891727140053",
       "ig_link": "https://www.instagram.com/reel/DhIhJ8XirHU/",
       "ig_state": "posted",
-      "published_at": "2026-12-19T19:44+05:30"
+      "published_at": "2026-12-19T19:44+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261219-135720-hi-auto-negotiation",
@@ -9000,8 +9001,13 @@
       "critic_score": 4.0,
       "studio_score": 5.9,
       "tag": "vid-20270102-155917-hi-society-audit",
-      "status": "queued",
-      "created": "2027-01-02T18:31+05:30"
+      "status": "published",
+      "created": "2027-01-02T18:31+05:30",
+      "slot": "2027-01-02 22:30",
+      "ig_media_id": "18015584222781206",
+      "ig_link": "https://www.instagram.com/reel/Dhs3YM2TCZz/",
+      "ig_state": "posted",
+      "published_at": "2027-01-02T22:31+05:30"
     },
     {
       "id": "20270102-183312-en-salary-and-payday",
