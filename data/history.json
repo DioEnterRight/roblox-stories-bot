@@ -8969,8 +8969,13 @@
       "critic_score": 8.0,
       "studio_score": 5.8,
       "tag": "vid-20270102-121649-hi-rishta-deck",
-      "status": "queued",
-      "created": "2027-01-02T15:29+05:30"
+      "status": "published",
+      "created": "2027-01-02T15:29+05:30",
+      "slot": "2027-01-02 19:30",
+      "ig_media_id": "18047234522845806",
+      "ig_link": "https://www.instagram.com/reel/Dhsi1T1MmID/",
+      "ig_state": "posted",
+      "published_at": "2027-01-02T19:32+05:30"
     },
     {
       "id": "20270102-155917-hi-society-audit",
