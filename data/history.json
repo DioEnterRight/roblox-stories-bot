@@ -5399,7 +5399,8 @@
       "ig_media_id": "18136335764486595",
       "ig_link": "https://www.instagram.com/reel/DhH2bssxUY0/",
       "ig_state": "posted",
-      "published_at": "2026-12-19T13:31+05:30"
+      "published_at": "2026-12-19T13:31+05:30",
+      "release_deleted": true
     },
     {
       "id": "20261219-075013-hi-practicing-a-pitch-to-a-pill",
@@ -8904,8 +8905,13 @@
       "critic_score": 6.0,
       "studio_score": 5.0,
       "tag": "vid-20270102-050645-hi-wrong-number-lead",
-      "status": "queued",
-      "created": "2027-01-02T09:04+05:30"
+      "status": "published",
+      "created": "2027-01-02T09:04+05:30",
+      "slot": "2027-01-02 13:30",
+      "ig_media_id": "18106478564387207",
+      "ig_link": "https://www.instagram.com/reel/Dhr5qkMNYR2/",
+      "ig_state": "posted",
+      "published_at": "2027-01-02T13:32+05:30"
     },
     {
       "id": "20270102-095857-hi-consumer-insight-skit",
