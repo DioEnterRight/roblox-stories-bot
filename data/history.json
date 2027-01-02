@@ -8906,6 +8906,33 @@
       "tag": "vid-20270102-050645-hi-wrong-number-lead",
       "status": "queued",
       "created": "2027-01-02T09:04+05:30"
+    },
+    {
+      "id": "20270102-095857-hi-consumer-insight-skit",
+      "title": "Mall Exit से Data Dive 📊",
+      "topic": "consumer insight skit",
+      "canonical_en": "the CEO calls standing near the mall exit watching shoppers a deep-dive consumer sentiment and exit-intent analysis",
+      "language": "hi",
+      "format": "ceo",
+      "category": "practising his startup reality show pitch in his room",
+      "hook_line": "main market reports par bharosa nahi karta, real-time customer sentiment data pasand karta hoon",
+      "duration": 35.48,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "evening",
+        "music_style": "lofi",
+        "accent": "#5CE1FF",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "street"
+        ]
+      },
+      "critic_score": 6.0,
+      "studio_score": 6.0,
+      "tag": "vid-20270102-095857-hi-consumer-insight-skit",
+      "status": "queued",
+      "created": "2027-01-02T12:14+05:30"
     }
   ],
   "missed_slots": [

@@ -2511,6 +2511,15 @@
       "language": "hi",
       "video_id": "20270102-050645-hi-wrong-number-lead",
       "created": "2027-01-02T09:04+05:30"
+    },
+    {
+      "canonical_en": "the CEO calls standing near the mall exit watching shoppers a deep-dive consumer sentiment and exit-intent analysis",
+      "category": "practising his startup reality show pitch in his room",
+      "hook": "I don't trust paid market reports; I prefer real-time, raw consumer sentiment data.",
+      "twist": "He is just standing outside a mall exit, staring intensely at people's shopping bags until they feel awkward.",
+      "language": "hi",
+      "video_id": "20270102-095857-hi-consumer-insight-skit",
+      "created": "2027-01-02T12:14+05:30"
     }
   ],
   "backlog": [
@@ -2615,23 +2624,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "the CEO calls standing near the mall exit watching shoppers a deep-dive consumer sentiment and exit-intent analysis",
-      "category": "practising his startup reality show pitch in his room",
-      "hook": "I don't trust paid market reports; I prefer real-time, raw consumer sentiment data.",
-      "setup": "He talks about monitoring high-intent purchasing behavior to refine his product-market fit.",
-      "twist": "He is just standing outside a mall exit, staring intensely at people's shopping bags until they feel awkward.",
-      "visual_gag": "The CEO holding a clipboard, staring at a teenager carrying a bag of chips.",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 8,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "hi",
-      "added": "2027-01-01T07:23+05:30"
     },
     {
       "canonical_en": "He pays his team with chocolate coins he dubs gold‑standard tokens.",
