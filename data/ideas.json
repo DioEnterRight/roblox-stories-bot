@@ -2538,6 +2538,15 @@
       "language": "hi",
       "video_id": "20270102-155917-hi-society-audit",
       "created": "2027-01-02T18:31+05:30"
+    },
+    {
+      "canonical_en": "He pays his team with chocolate coins he dubs gold‑standard tokens.",
+      "category": "salary and payday",
+      "hook": "Payroll just hit my account – I’m paying the team in gold‑standard tokens.",
+      "twist": "tokens are chocolate coins",
+      "language": "en",
+      "video_id": "20270102-183312-en-salary-and-payday",
+      "created": "2027-01-02T20:39+05:30"
     }
   ],
   "backlog": [
@@ -2642,23 +2651,6 @@
       },
       "language": "en",
       "added": "2026-12-24T04:15+05:30"
-    },
-    {
-      "canonical_en": "He pays his team with chocolate coins he dubs gold‑standard tokens.",
-      "category": "salary and payday",
-      "hook": "Payroll just hit my account – I’m paying the team in gold‑standard tokens.",
-      "setup": "claims paying team with gold‑standard tokens",
-      "twist": "tokens are chocolate coins",
-      "visual_gag": "hand holding chocolate coins labeled \"gold\"",
-      "scores": {
-        "funny": 7,
-        "relatable": 8,
-        "originality": 6,
-        "visual": 7,
-        "twist": 7
-      },
-      "language": "en",
-      "added": "2027-01-01T20:46+05:30"
     },
     {
       "canonical_en": "His LinkedIn ‘likes’ are thumb‑up stickers on his fridge, not online reactions.",

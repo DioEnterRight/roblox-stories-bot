@@ -9002,6 +9002,33 @@
       "tag": "vid-20270102-155917-hi-society-audit",
       "status": "queued",
       "created": "2027-01-02T18:31+05:30"
+    },
+    {
+      "id": "20270102-183312-en-salary-and-payday",
+      "title": "Paying My Team in Real Gold Tokens 🪙",
+      "topic": "salary and payday",
+      "canonical_en": "He pays his team with chocolate coins he dubs gold‑standard tokens.",
+      "language": "en",
+      "format": "ceo",
+      "category": "salary and payday",
+      "hook_line": "I just locked in payday and I'm paying my team in real gold tokens.",
+      "duration": 25.22,
+      "look": {
+        "main": "boardroom",
+        "main_mood": "night",
+        "music_style": "keys",
+        "accent": "#FFD400",
+        "locations": [
+          "boardroom",
+          "cafe",
+          "nook"
+        ]
+      },
+      "critic_score": 7.0,
+      "studio_score": 4.5,
+      "tag": "vid-20270102-183312-en-salary-and-payday",
+      "status": "queued",
+      "created": "2027-01-02T20:39+05:30"
     }
   ],
   "missed_slots": [
