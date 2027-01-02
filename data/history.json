@@ -8939,6 +8939,32 @@
       "tag": "vid-20270102-095857-hi-consumer-insight-skit",
       "status": "queued",
       "created": "2027-01-02T12:14+05:30"
+    },
+    {
+      "id": "20270102-121649-hi-rishta-deck",
+      "title": "CEO ka Rishta Deck 💍",
+      "topic": "rishta deck",
+      "canonical_en": "Rishta deck pitch",
+      "language": "hi",
+      "format": "ceo",
+      "category": "his marriage biodata sent by the rishta aunty on WhatsApp",
+      "hook_line": "main 4 baje uthta hoon kyunki market khulne ka intezaar nahi karta",
+      "duration": 30.1,
+      "look": {
+        "main": "apartment",
+        "main_mood": "rain",
+        "music_style": "funk",
+        "accent": "#FFD400",
+        "locations": [
+          "apartment",
+          "boardroom"
+        ]
+      },
+      "critic_score": 8.0,
+      "studio_score": 5.8,
+      "tag": "vid-20270102-121649-hi-rishta-deck",
+      "status": "queued",
+      "created": "2027-01-02T15:29+05:30"
     }
   ],
   "missed_slots": [
