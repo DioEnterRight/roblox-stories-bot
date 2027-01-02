@@ -2529,6 +2529,15 @@
       "language": "hi",
       "video_id": "20270102-121649-hi-rishta-deck",
       "created": "2027-01-02T15:29+05:30"
+    },
+    {
+      "canonical_en": "Society audit alert",
+      "category": "the housing society WhatsApp group",
+      "hook": "Our community is executing a zero‑latency operational audit",
+      "twist": "The group chat is just a meme about the broken lift and a request for Wi‑Fi password",
+      "language": "hi",
+      "video_id": "20270102-155917-hi-society-audit",
+      "created": "2027-01-02T18:31+05:30"
     }
   ],
   "backlog": [
@@ -2684,23 +2693,6 @@
       },
       "language": "en",
       "added": "2027-01-01T20:46+05:30"
-    },
-    {
-      "canonical_en": "Society audit alert",
-      "category": "the housing society WhatsApp group",
-      "hook": "Our community is executing a zero‑latency operational audit",
-      "setup": "He says the society is optimizing cash flow and security protocols",
-      "twist": "The group chat is just a meme about the broken lift and a request for Wi‑Fi password",
-      "visual_gag": "Phone screen with a group chat titled ‘Society Ops’ filled with memes and a broken lift photo",
-      "scores": {
-        "funny": 6,
-        "relatable": 7,
-        "originality": 6,
-        "visual": 6,
-        "twist": 6
-      },
-      "language": "hi",
-      "added": "2027-01-02T15:29+05:30"
     }
   ]
 }

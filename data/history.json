@@ -8971,6 +8971,32 @@
       "tag": "vid-20270102-121649-hi-rishta-deck",
       "status": "queued",
       "created": "2027-01-02T15:29+05:30"
+    },
+    {
+      "id": "20270102-155917-hi-society-audit",
+      "title": "CEO of Empty Society Ops 🚀",
+      "topic": "society audit",
+      "canonical_en": "Society audit alert",
+      "language": "hi",
+      "format": "ceo",
+      "category": "the housing society WhatsApp group",
+      "hook_line": "main 5 baje uthta hoon kyunki mere employee nahi lekin mera employee-dashboard 24/7 chalta hai",
+      "duration": 27.31,
+      "look": {
+        "main": "street",
+        "main_mood": "golden",
+        "music_style": "suspense",
+        "accent": "#FFD400",
+        "locations": [
+          "street",
+          "apartment"
+        ]
+      },
+      "critic_score": 4.0,
+      "studio_score": 5.9,
+      "tag": "vid-20270102-155917-hi-society-audit",
+      "status": "queued",
+      "created": "2027-01-02T18:31+05:30"
     }
   ],
   "missed_slots": [
